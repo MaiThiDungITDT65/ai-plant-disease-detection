@@ -1,0 +1,41 @@
+{
+  "verified_at_utc": "2026-12-14T07:16:48.921739+00:00",
+  "verification_split": "val_only_batch_8",
+  "checkpoints": [
+    {
+      "checkpoint_path": "models/mobilenet_v3_small_best.pt",
+      "checkpoint_sha256": "038a59c326667e0387ae8fbbf857550d8611c1a4129abca41909990d8b097af5",
+      "architecture": "mobilenet_v3_small",
+      "input_size": 224,
+      "training_stage": "finetune",
+      "best_epoch": 7,
+      "best_val_macro_f1": 0.969898,
+      "eval_mode_verified": true,
+      "output_shape": [
+        8,
+        10
+      ],
+      "all_logits_finite": true,
+      "reload_max_abs_diff": 0.0,
+      "class_mapping_len": 10
+    },
+    {
+      "checkpoint_path": "models/custom_cnn_best.pt",
+      "checkpoint_sha256": "1b55ec1e745bc9e764fb27bf36947a6c8ae8b51f175063d55063f7847b350127",
+      "architecture": "custom_cnn",
+      "input_size": 160,
+      "training_stage": "scratch",
+      "best_epoch": 15,
+      "best_val_macro_f1": 0.959528,
+      "eval_mode_verified": true,
+      "output_shape": [
+        8,
+        10
+      ],
+      "all_logits_finite": true,
+      "reload_max_abs_diff": 0.0,
+      "class_mapping_len": 10
+    }
+  ],
+  "all_verified": true
+}

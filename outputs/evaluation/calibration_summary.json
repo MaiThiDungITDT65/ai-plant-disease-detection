@@ -1,0 +1,326 @@
+{
+  "generated_at_utc": "2026-12-14T10:10:43.485394+00:00",
+  "note": "Raw Softmax scores ('Điểm dự đoán của mô hình') evaluated without fitting post-hoc calibration on held-out test data. High scores do not guarantee correctness.",
+  "mobilenet_v3_small": {
+    "unweighted_nll": 0.057168,
+    "num_bins": 15,
+    "n_samples": 2723,
+    "ece": 0.005626,
+    "mean_top1_score_all": 0.979546,
+    "mean_top1_score_correct": 0.984352,
+    "mean_top1_score_incorrect": 0.72776,
+    "bins": [
+      {
+        "bin_index": 0,
+        "bin_lower": 0.0,
+        "bin_upper": 0.066667,
+        "bin_midpoint": 0.033333,
+        "count": 0,
+        "accuracy": null,
+        "mean_score": null,
+        "abs_gap": null
+      },
+      {
+        "bin_index": 1,
+        "bin_lower": 0.066667,
+        "bin_upper": 0.133333,
+        "bin_midpoint": 0.1,
+        "count": 0,
+        "accuracy": null,
+        "mean_score": null,
+        "abs_gap": null
+      },
+      {
+        "bin_index": 2,
+        "bin_lower": 0.133333,
+        "bin_upper": 0.2,
+        "bin_midpoint": 0.166667,
+        "count": 0,
+        "accuracy": null,
+        "mean_score": null,
+        "abs_gap": null
+      },
+      {
+        "bin_index": 3,
+        "bin_lower": 0.2,
+        "bin_upper": 0.266667,
+        "bin_midpoint": 0.233333,
+        "count": 0,
+        "accuracy": null,
+        "mean_score": null,
+        "abs_gap": null
+      },
+      {
+        "bin_index": 4,
+        "bin_lower": 0.266667,
+        "bin_upper": 0.333333,
+        "bin_midpoint": 0.3,
+        "count": 0,
+        "accuracy": null,
+        "mean_score": null,
+        "abs_gap": null
+      },
+      {
+        "bin_index": 5,
+        "bin_lower": 0.333333,
+        "bin_upper": 0.4,
+        "bin_midpoint": 0.366667,
+        "count": 1,
+        "accuracy": 0.0,
+        "mean_score": 0.378831,
+        "abs_gap": 0.378831
+      },
+      {
+        "bin_index": 6,
+        "bin_lower": 0.4,
+        "bin_upper": 0.466667,
+        "bin_midpoint": 0.433333,
+        "count": 1,
+        "accuracy": 1.0,
+        "mean_score": 0.426457,
+        "abs_gap": 0.573543
+      },
+      {
+        "bin_index": 7,
+        "bin_lower": 0.466667,
+        "bin_upper": 0.533333,
+        "bin_midpoint": 0.5,
+        "count": 10,
+        "accuracy": 0.8,
+        "mean_score": 0.503304,
+        "abs_gap": 0.296696
+      },
+      {
+        "bin_index": 8,
+        "bin_lower": 0.533333,
+        "bin_upper": 0.6,
+        "bin_midpoint": 0.566667,
+        "count": 25,
+        "accuracy": 0.48,
+        "mean_score": 0.570283,
+        "abs_gap": 0.090283
+      },
+      {
+        "bin_index": 9,
+        "bin_lower": 0.6,
+        "bin_upper": 0.666667,
+        "bin_midpoint": 0.633333,
+        "count": 14,
+        "accuracy": 0.642857,
+        "mean_score": 0.629569,
+        "abs_gap": 0.013288
+      },
+      {
+        "bin_index": 10,
+        "bin_lower": 0.666667,
+        "bin_upper": 0.733333,
+        "bin_midpoint": 0.7,
+        "count": 22,
+        "accuracy": 0.772727,
+        "mean_score": 0.699711,
+        "abs_gap": 0.073017
+      },
+      {
+        "bin_index": 11,
+        "bin_lower": 0.733333,
+        "bin_upper": 0.8,
+        "bin_midpoint": 0.766667,
+        "count": 30,
+        "accuracy": 0.7,
+        "mean_score": 0.771701,
+        "abs_gap": 0.071701
+      },
+      {
+        "bin_index": 12,
+        "bin_lower": 0.8,
+        "bin_upper": 0.866667,
+        "bin_midpoint": 0.833333,
+        "count": 28,
+        "accuracy": 0.821429,
+        "mean_score": 0.840142,
+        "abs_gap": 0.018714
+      },
+      {
+        "bin_index": 13,
+        "bin_lower": 0.866667,
+        "bin_upper": 0.933333,
+        "bin_midpoint": 0.9,
+        "count": 81,
+        "accuracy": 0.925926,
+        "mean_score": 0.90352,
+        "abs_gap": 0.022406
+      },
+      {
+        "bin_index": 14,
+        "bin_lower": 0.933333,
+        "bin_upper": 1.0,
+        "bin_midpoint": 0.966667,
+        "count": 2511,
+        "accuracy": 0.998009,
+        "mean_score": 0.99687,
+        "abs_gap": 0.001139
+      }
+    ]
+  },
+  "custom_cnn": {
+    "unweighted_nll": 0.110072,
+    "num_bins": 15,
+    "n_samples": 2723,
+    "ece": 0.021394,
+    "mean_top1_score_all": 0.94609,
+    "mean_top1_score_correct": 0.955251,
+    "mean_top1_score_incorrect": 0.674961,
+    "bins": [
+      {
+        "bin_index": 0,
+        "bin_lower": 0.0,
+        "bin_upper": 0.066667,
+        "bin_midpoint": 0.033333,
+        "count": 0,
+        "accuracy": null,
+        "mean_score": null,
+        "abs_gap": null
+      },
+      {
+        "bin_index": 1,
+        "bin_lower": 0.066667,
+        "bin_upper": 0.133333,
+        "bin_midpoint": 0.1,
+        "count": 0,
+        "accuracy": null,
+        "mean_score": null,
+        "abs_gap": null
+      },
+      {
+        "bin_index": 2,
+        "bin_lower": 0.133333,
+        "bin_upper": 0.2,
+        "bin_midpoint": 0.166667,
+        "count": 0,
+        "accuracy": null,
+        "mean_score": null,
+        "abs_gap": null
+      },
+      {
+        "bin_index": 3,
+        "bin_lower": 0.2,
+        "bin_upper": 0.266667,
+        "bin_midpoint": 0.233333,
+        "count": 1,
+        "accuracy": 0.0,
+        "mean_score": 0.228853,
+        "abs_gap": 0.228853
+      },
+      {
+        "bin_index": 4,
+        "bin_lower": 0.266667,
+        "bin_upper": 0.333333,
+        "bin_midpoint": 0.3,
+        "count": 0,
+        "accuracy": null,
+        "mean_score": null,
+        "abs_gap": null
+      },
+      {
+        "bin_index": 5,
+        "bin_lower": 0.333333,
+        "bin_upper": 0.4,
+        "bin_midpoint": 0.366667,
+        "count": 4,
+        "accuracy": 0.75,
+        "mean_score": 0.369316,
+        "abs_gap": 0.380684
+      },
+      {
+        "bin_index": 6,
+        "bin_lower": 0.4,
+        "bin_upper": 0.466667,
+        "bin_midpoint": 0.433333,
+        "count": 17,
+        "accuracy": 0.470588,
+        "mean_score": 0.440383,
+        "abs_gap": 0.030205
+      },
+      {
+        "bin_index": 7,
+        "bin_lower": 0.466667,
+        "bin_upper": 0.533333,
+        "bin_midpoint": 0.5,
+        "count": 29,
+        "accuracy": 0.517241,
+        "mean_score": 0.509966,
+        "abs_gap": 0.007275
+      },
+      {
+        "bin_index": 8,
+        "bin_lower": 0.533333,
+        "bin_upper": 0.6,
+        "bin_midpoint": 0.566667,
+        "count": 39,
+        "accuracy": 0.769231,
+        "mean_score": 0.572152,
+        "abs_gap": 0.197079
+      },
+      {
+        "bin_index": 9,
+        "bin_lower": 0.6,
+        "bin_upper": 0.666667,
+        "bin_midpoint": 0.633333,
+        "count": 43,
+        "accuracy": 0.697674,
+        "mean_score": 0.636851,
+        "abs_gap": 0.060824
+      },
+      {
+        "bin_index": 10,
+        "bin_lower": 0.666667,
+        "bin_upper": 0.733333,
+        "bin_midpoint": 0.7,
+        "count": 42,
+        "accuracy": 0.809524,
+        "mean_score": 0.697229,
+        "abs_gap": 0.112295
+      },
+      {
+        "bin_index": 11,
+        "bin_lower": 0.733333,
+        "bin_upper": 0.8,
+        "bin_midpoint": 0.766667,
+        "count": 78,
+        "accuracy": 0.884615,
+        "mean_score": 0.771534,
+        "abs_gap": 0.113081
+      },
+      {
+        "bin_index": 12,
+        "bin_lower": 0.8,
+        "bin_upper": 0.866667,
+        "bin_midpoint": 0.833333,
+        "count": 98,
+        "accuracy": 0.897959,
+        "mean_score": 0.835357,
+        "abs_gap": 0.062602
+      },
+      {
+        "bin_index": 13,
+        "bin_lower": 0.866667,
+        "bin_upper": 0.933333,
+        "bin_midpoint": 0.9,
+        "count": 200,
+        "accuracy": 0.97,
+        "mean_score": 0.903948,
+        "abs_gap": 0.066052
+      },
+      {
+        "bin_index": 14,
+        "bin_lower": 0.933333,
+        "bin_upper": 1.0,
+        "bin_midpoint": 0.966667,
+        "count": 2172,
+        "accuracy": 0.995856,
+        "mean_score": 0.990057,
+        "abs_gap": 0.005799
+      }
+    ]
+  }
+}

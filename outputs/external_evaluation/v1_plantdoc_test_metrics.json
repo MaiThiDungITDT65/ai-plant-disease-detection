@@ -1,0 +1,262 @@
+{
+  "evaluated_at_utc": "2026-12-14T14:01:22.190882+00:00",
+  "v1_checkpoint_sha256": "038a59c326667e0387ae8fbbf857550d8611c1a4129abca41909990d8b097af5",
+  "external_test_manifest_sha256": "9f31b804cd10fe69ae6474d85571a6f8c2e664501b16cd77e93fccda97b001df",
+  "external_image_count": 68,
+  "supported_external_classes": [
+    {
+      "class_index": 0,
+      "label_en": "Bacterial Spot"
+    },
+    {
+      "class_index": 1,
+      "label_en": "Early Blight"
+    },
+    {
+      "class_index": 2,
+      "label_en": "Late Blight"
+    },
+    {
+      "class_index": 3,
+      "label_en": "Leaf Mold"
+    },
+    {
+      "class_index": 4,
+      "label_en": "Septoria Leaf Spot"
+    },
+    {
+      "class_index": 7,
+      "label_en": "Tomato Yellow Leaf Curl Virus"
+    },
+    {
+      "class_index": 8,
+      "label_en": "Tomato Mosaic Virus"
+    },
+    {
+      "class_index": 9,
+      "label_en": "Healthy"
+    }
+  ],
+  "absent_model_classes": [
+    {
+      "class_index": 5,
+      "label_en": "Spider Mites"
+    },
+    {
+      "class_index": 6,
+      "label_en": "Target Spot"
+    }
+  ],
+  "output_space_policy": "Unmasked full 10-class output (0..9); probabilities were NOT masked or renormalized.",
+  "macro_metric_definition": "Primary macro metrics average precision/recall/F1 equally across the 8 ground-truth-supported external classes (zero_division=0), while unmasked predictions falling into absent classes 5 or 6 still reduce recall and overall accuracy. Secondary 10-class macro metrics divide by all 10 classes (where absent classes contribute 0.0 F1).",
+  "metrics_supported_8_classes": {
+    "accuracy": 0.308824,
+    "top3_accuracy": 0.529412,
+    "macro_precision": 0.136983,
+    "macro_recall": 0.267929,
+    "macro_f1": 0.169298,
+    "weighted_f1": 0.199985,
+    "unweighted_nll": 8.762336,
+    "ece_15_bins": 0.563937,
+    "mean_top1_score_all": 0.87276,
+    "mean_top1_score_correct": 0.931853,
+    "mean_top1_score_incorrect": 0.846357
+  },
+  "metrics_all_10_classes_zero_for_absent": {
+    "macro_precision_10": 0.109586,
+    "macro_recall_10": 0.214343,
+    "macro_f1_10": 0.135439
+  },
+  "absent_class_predictions_spillover": {
+    "total_count": 0,
+    "share_pct": 0.0,
+    "by_class": {
+      "Spider Mites": 0,
+      "Target Spot": 0
+    }
+  },
+  "per_class_report": [
+    {
+      "class_index": 0,
+      "canonical_label_en": "Bacterial Spot",
+      "display_label_vi": "Đốm vi khuẩn",
+      "in_external_ground_truth": true,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 8,
+      "predicted_count": 0
+    },
+    {
+      "class_index": 1,
+      "canonical_label_en": "Early Blight",
+      "display_label_vi": "Bệnh cháy lá sớm",
+      "in_external_ground_truth": true,
+      "precision": 0.275862,
+      "recall": 0.888889,
+      "f1_score": 0.421053,
+      "support": 9,
+      "predicted_count": 29
+    },
+    {
+      "class_index": 2,
+      "canonical_label_en": "Late Blight",
+      "display_label_vi": "Bệnh mốc sương",
+      "in_external_ground_truth": true,
+      "precision": 0.32,
+      "recall": 0.8,
+      "f1_score": 0.457143,
+      "support": 10,
+      "predicted_count": 25
+    },
+    {
+      "class_index": 3,
+      "canonical_label_en": "Leaf Mold",
+      "display_label_vi": "Bệnh mốc lá",
+      "in_external_ground_truth": true,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 6,
+      "predicted_count": 2
+    },
+    {
+      "class_index": 4,
+      "canonical_label_en": "Septoria Leaf Spot",
+      "display_label_vi": "Đốm lá Septoria",
+      "in_external_ground_truth": true,
+      "precision": 0.5,
+      "recall": 0.454545,
+      "f1_score": 0.47619,
+      "support": 11,
+      "predicted_count": 10
+    },
+    {
+      "class_index": 5,
+      "canonical_label_en": "Spider Mites",
+      "display_label_vi": "Tổn thương do nhện đỏ",
+      "in_external_ground_truth": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 0,
+      "predicted_count": 0
+    },
+    {
+      "class_index": 6,
+      "canonical_label_en": "Target Spot",
+      "display_label_vi": "Bệnh đốm vòng",
+      "in_external_ground_truth": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 0,
+      "predicted_count": 0
+    },
+    {
+      "class_index": 7,
+      "canonical_label_en": "Tomato Yellow Leaf Curl Virus",
+      "display_label_vi": "Virus xoăn vàng lá cà chua",
+      "in_external_ground_truth": true,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 6,
+      "predicted_count": 1
+    },
+    {
+      "class_index": 8,
+      "canonical_label_en": "Tomato Mosaic Virus",
+      "display_label_vi": "Virus khảm cà chua",
+      "in_external_ground_truth": true,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 10,
+      "predicted_count": 0
+    },
+    {
+      "class_index": 9,
+      "canonical_label_en": "Healthy",
+      "display_label_vi": "Lá khỏe mạnh",
+      "in_external_ground_truth": true,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 8,
+      "predicted_count": 1
+    }
+  ],
+  "top_confusion_pairs": [
+    {
+      "true_class_index": 4,
+      "true_label_en": "Septoria Leaf Spot",
+      "pred_class_index": 1,
+      "pred_label_en": "Early Blight",
+      "count": 5
+    },
+    {
+      "true_class_index": 9,
+      "true_label_en": "Healthy",
+      "pred_class_index": 2,
+      "pred_label_en": "Late Blight",
+      "count": 5
+    },
+    {
+      "true_class_index": 0,
+      "true_label_en": "Bacterial Spot",
+      "pred_class_index": 1,
+      "pred_label_en": "Early Blight",
+      "count": 4
+    },
+    {
+      "true_class_index": 3,
+      "true_label_en": "Leaf Mold",
+      "pred_class_index": 2,
+      "pred_label_en": "Late Blight",
+      "count": 4
+    },
+    {
+      "true_class_index": 8,
+      "true_label_en": "Tomato Mosaic Virus",
+      "pred_class_index": 1,
+      "pred_label_en": "Early Blight",
+      "count": 4
+    },
+    {
+      "true_class_index": 7,
+      "true_label_en": "Tomato Yellow Leaf Curl Virus",
+      "pred_class_index": 1,
+      "pred_label_en": "Early Blight",
+      "count": 3
+    },
+    {
+      "true_class_index": 0,
+      "true_label_en": "Bacterial Spot",
+      "pred_class_index": 2,
+      "pred_label_en": "Late Blight",
+      "count": 2
+    },
+    {
+      "true_class_index": 0,
+      "true_label_en": "Bacterial Spot",
+      "pred_class_index": 4,
+      "pred_label_en": "Septoria Leaf Spot",
+      "count": 2
+    },
+    {
+      "true_class_index": 2,
+      "true_label_en": "Late Blight",
+      "pred_class_index": 1,
+      "pred_label_en": "Early Blight",
+      "count": 2
+    },
+    {
+      "true_class_index": 7,
+      "true_label_en": "Tomato Yellow Leaf Curl Virus",
+      "pred_class_index": 2,
+      "pred_label_en": "Late Blight",
+      "count": 2
+    }
+  ]
+}

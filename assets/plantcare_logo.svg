@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="PlantCare AI Logo">
+  <rect width="64" height="64" rx="14" fill="#14532D"/>
+  <path d="M47 16C31 16 18 25 17 41c-0.3 4.5 1.8 7.5 1.8 7.5s3-0.1 6.5-1.2C39 43.2 47 31 47 16Z" fill="#22C55E"/>
+  <path d="M18 47C25 38 34 30 44 21" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M27 37c-2-3.5-2-7-1-10M33 31c3.5 1 6.5 0.5 9-1" stroke="#DCFCE7" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+</svg>

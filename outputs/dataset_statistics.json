@@ -1,0 +1,439 @@
+{
+  "generated_at_utc": "2026-12-14T04:13:27.178278+00:00",
+  "original_total_images": 18160,
+  "clean_retained_images": 18146,
+  "excluded_images": 14,
+  "num_classes": 10,
+  "imbalance_ratio_original": 14.36,
+  "imbalance_ratio_clean": 14.36,
+  "image_dimensions_distribution": {
+    "256x256": 18160
+  },
+  "color_modes_distribution": {
+    "RGB": 18160
+  },
+  "file_size_kb_stats": {
+    "min": 3.36,
+    "p25": 11.67,
+    "median": 15.51,
+    "mean": 15.49,
+    "p75": 19.11,
+    "max": 28.1
+  },
+  "unified_group_stats": {
+    "total_groups": 8035,
+    "singleton_groups": 4498,
+    "multi_image_groups": 3537,
+    "median_size": 1.0,
+    "mean_size": 2.26,
+    "max_size": 17
+  },
+  "split_summary": {
+    "train": {
+      "count": 12699,
+      "pct": 69.98,
+      "unified_groups": 5624
+    },
+    "val": {
+      "count": 2724,
+      "pct": 15.01,
+      "unified_groups": 1207
+    },
+    "test": {
+      "count": 2723,
+      "pct": 15.01,
+      "unified_groups": 1204
+    }
+  },
+  "train_rgb_normalization_stats": {
+    "computed_on_split": "train_only",
+    "num_train_images": 12699,
+    "total_pixels_per_channel": 832241664,
+    "rgb_mean": [
+      0.449731,
+      0.465768,
+      0.400526
+    ],
+    "rgb_std": [
+      0.184137,
+      0.16298,
+      0.199935
+    ]
+  },
+  "class_distribution": [
+    {
+      "class_index": 0,
+      "raw_dir_name": "Tomato___Bacterial_spot",
+      "canonical_label_en": "Bacterial Spot",
+      "display_label_vi": "Đốm vi khuẩn",
+      "original_count": 2127,
+      "excluded_count": 0,
+      "clean_retained_count": 2127,
+      "clean_share_pct": 11.72
+    },
+    {
+      "class_index": 1,
+      "raw_dir_name": "Tomato___Early_blight",
+      "canonical_label_en": "Early Blight",
+      "display_label_vi": "Bệnh cháy lá sớm",
+      "original_count": 1000,
+      "excluded_count": 0,
+      "clean_retained_count": 1000,
+      "clean_share_pct": 5.51
+    },
+    {
+      "class_index": 2,
+      "raw_dir_name": "Tomato___Late_blight",
+      "canonical_label_en": "Late Blight",
+      "display_label_vi": "Bệnh mốc sương",
+      "original_count": 1909,
+      "excluded_count": 8,
+      "clean_retained_count": 1901,
+      "clean_share_pct": 10.48
+    },
+    {
+      "class_index": 3,
+      "raw_dir_name": "Tomato___Leaf_Mold",
+      "canonical_label_en": "Leaf Mold",
+      "display_label_vi": "Bệnh mốc lá",
+      "original_count": 952,
+      "excluded_count": 0,
+      "clean_retained_count": 952,
+      "clean_share_pct": 5.25
+    },
+    {
+      "class_index": 4,
+      "raw_dir_name": "Tomato___Septoria_leaf_spot",
+      "canonical_label_en": "Septoria Leaf Spot",
+      "display_label_vi": "Đốm lá Septoria",
+      "original_count": 1771,
+      "excluded_count": 0,
+      "clean_retained_count": 1771,
+      "clean_share_pct": 9.76
+    },
+    {
+      "class_index": 5,
+      "raw_dir_name": "Tomato___Spider_mites Two-spotted_spider_mite",
+      "canonical_label_en": "Spider Mites",
+      "display_label_vi": "Tổn thương do nhện đỏ",
+      "original_count": 1676,
+      "excluded_count": 0,
+      "clean_retained_count": 1676,
+      "clean_share_pct": 9.24
+    },
+    {
+      "class_index": 6,
+      "raw_dir_name": "Tomato___Target_Spot",
+      "canonical_label_en": "Target Spot",
+      "display_label_vi": "Bệnh đốm vòng",
+      "original_count": 1404,
+      "excluded_count": 0,
+      "clean_retained_count": 1404,
+      "clean_share_pct": 7.74
+    },
+    {
+      "class_index": 7,
+      "raw_dir_name": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "canonical_label_en": "Tomato Yellow Leaf Curl Virus",
+      "display_label_vi": "Virus xoăn vàng lá cà chua",
+      "original_count": 5357,
+      "excluded_count": 0,
+      "clean_retained_count": 5357,
+      "clean_share_pct": 29.52
+    },
+    {
+      "class_index": 8,
+      "raw_dir_name": "Tomato___Tomato_mosaic_virus",
+      "canonical_label_en": "Tomato Mosaic Virus",
+      "display_label_vi": "Virus khảm cà chua",
+      "original_count": 373,
+      "excluded_count": 0,
+      "clean_retained_count": 373,
+      "clean_share_pct": 2.06
+    },
+    {
+      "class_index": 9,
+      "raw_dir_name": "Tomato___healthy",
+      "canonical_label_en": "Healthy",
+      "display_label_vi": "Lá khỏe mạnh",
+      "original_count": 1591,
+      "excluded_count": 6,
+      "clean_retained_count": 1585,
+      "clean_share_pct": 8.73
+    }
+  ],
+  "split_distribution": [
+    {
+      "class_index": 0,
+      "raw_dir_name": "Tomato___Bacterial_spot",
+      "canonical_label_en": "Bacterial Spot",
+      "display_label_vi": "Đốm vi khuẩn",
+      "train_count": 1488,
+      "val_count": 319,
+      "test_count": 320,
+      "total_clean": 2127,
+      "train_pct": 69.96,
+      "val_pct": 15.0,
+      "test_pct": 15.04
+    },
+    {
+      "class_index": 1,
+      "raw_dir_name": "Tomato___Early_blight",
+      "canonical_label_en": "Early Blight",
+      "display_label_vi": "Bệnh cháy lá sớm",
+      "train_count": 701,
+      "val_count": 151,
+      "test_count": 148,
+      "total_clean": 1000,
+      "train_pct": 70.1,
+      "val_pct": 15.1,
+      "test_pct": 14.8
+    },
+    {
+      "class_index": 2,
+      "raw_dir_name": "Tomato___Late_blight",
+      "canonical_label_en": "Late Blight",
+      "display_label_vi": "Bệnh mốc sương",
+      "train_count": 1331,
+      "val_count": 285,
+      "test_count": 285,
+      "total_clean": 1901,
+      "train_pct": 70.02,
+      "val_pct": 14.99,
+      "test_pct": 14.99
+    },
+    {
+      "class_index": 3,
+      "raw_dir_name": "Tomato___Leaf_Mold",
+      "canonical_label_en": "Leaf Mold",
+      "display_label_vi": "Bệnh mốc lá",
+      "train_count": 664,
+      "val_count": 144,
+      "test_count": 144,
+      "total_clean": 952,
+      "train_pct": 69.75,
+      "val_pct": 15.13,
+      "test_pct": 15.13
+    },
+    {
+      "class_index": 4,
+      "raw_dir_name": "Tomato___Septoria_leaf_spot",
+      "canonical_label_en": "Septoria Leaf Spot",
+      "display_label_vi": "Đốm lá Septoria",
+      "train_count": 1241,
+      "val_count": 265,
+      "test_count": 265,
+      "total_clean": 1771,
+      "train_pct": 70.07,
+      "val_pct": 14.96,
+      "test_pct": 14.96
+    },
+    {
+      "class_index": 5,
+      "raw_dir_name": "Tomato___Spider_mites Two-spotted_spider_mite",
+      "canonical_label_en": "Spider Mites",
+      "display_label_vi": "Tổn thương do nhện đỏ",
+      "train_count": 1172,
+      "val_count": 252,
+      "test_count": 252,
+      "total_clean": 1676,
+      "train_pct": 69.93,
+      "val_pct": 15.04,
+      "test_pct": 15.04
+    },
+    {
+      "class_index": 6,
+      "raw_dir_name": "Tomato___Target_Spot",
+      "canonical_label_en": "Target Spot",
+      "display_label_vi": "Bệnh đốm vòng",
+      "train_count": 980,
+      "val_count": 212,
+      "test_count": 212,
+      "total_clean": 1404,
+      "train_pct": 69.8,
+      "val_pct": 15.1,
+      "test_pct": 15.1
+    },
+    {
+      "class_index": 7,
+      "raw_dir_name": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "canonical_label_en": "Tomato Yellow Leaf Curl Virus",
+      "display_label_vi": "Virus xoăn vàng lá cà chua",
+      "train_count": 3751,
+      "val_count": 803,
+      "test_count": 803,
+      "total_clean": 5357,
+      "train_pct": 70.02,
+      "val_pct": 14.99,
+      "test_pct": 14.99
+    },
+    {
+      "class_index": 8,
+      "raw_dir_name": "Tomato___Tomato_mosaic_virus",
+      "canonical_label_en": "Tomato Mosaic Virus",
+      "display_label_vi": "Virus khảm cà chua",
+      "train_count": 261,
+      "val_count": 56,
+      "test_count": 56,
+      "total_clean": 373,
+      "train_pct": 69.97,
+      "val_pct": 15.01,
+      "test_pct": 15.01
+    },
+    {
+      "class_index": 9,
+      "raw_dir_name": "Tomato___healthy",
+      "canonical_label_en": "Healthy",
+      "display_label_vi": "Lá khỏe mạnh",
+      "train_count": 1110,
+      "val_count": 237,
+      "test_count": 238,
+      "total_clean": 1585,
+      "train_pct": 70.03,
+      "val_pct": 14.95,
+      "test_pct": 15.02
+    }
+  ],
+  "metadata_coverage": [
+    {
+      "class_index": 0,
+      "raw_dir_name": "Tomato___Bacterial_spot",
+      "canonical_label_en": "Bacterial Spot",
+      "original_count": 2127,
+      "direct_leaf_map": 2127,
+      "verified_alias": 0,
+      "verified_csv": 0,
+      "verified_filename_group": 0,
+      "unresolved": 0,
+      "resolved_total": 2127,
+      "resolved_pct": 100.0,
+      "distinct_leaf_groups": 532
+    },
+    {
+      "class_index": 1,
+      "raw_dir_name": "Tomato___Early_blight",
+      "canonical_label_en": "Early Blight",
+      "original_count": 1000,
+      "direct_leaf_map": 999,
+      "verified_alias": 1,
+      "verified_csv": 0,
+      "verified_filename_group": 0,
+      "unresolved": 0,
+      "resolved_total": 1000,
+      "resolved_pct": 100.0,
+      "distinct_leaf_groups": 250
+    },
+    {
+      "class_index": 2,
+      "raw_dir_name": "Tomato___Late_blight",
+      "canonical_label_en": "Late Blight",
+      "original_count": 1909,
+      "direct_leaf_map": 920,
+      "verified_alias": 0,
+      "verified_csv": 0,
+      "verified_filename_group": 989,
+      "unresolved": 0,
+      "resolved_total": 1909,
+      "resolved_pct": 100.0,
+      "distinct_leaf_groups": 942
+    },
+    {
+      "class_index": 3,
+      "raw_dir_name": "Tomato___Leaf_Mold",
+      "canonical_label_en": "Leaf Mold",
+      "original_count": 952,
+      "direct_leaf_map": 952,
+      "verified_alias": 0,
+      "verified_csv": 0,
+      "verified_filename_group": 0,
+      "unresolved": 0,
+      "resolved_total": 952,
+      "resolved_pct": 100.0,
+      "distinct_leaf_groups": 238
+    },
+    {
+      "class_index": 4,
+      "raw_dir_name": "Tomato___Septoria_leaf_spot",
+      "canonical_label_en": "Septoria Leaf Spot",
+      "original_count": 1771,
+      "direct_leaf_map": 1000,
+      "verified_alias": 0,
+      "verified_csv": 0,
+      "verified_filename_group": 0,
+      "unresolved": 771,
+      "resolved_total": 1000,
+      "resolved_pct": 56.47,
+      "distinct_leaf_groups": 250
+    },
+    {
+      "class_index": 5,
+      "raw_dir_name": "Tomato___Spider_mites Two-spotted_spider_mite",
+      "canonical_label_en": "Spider Mites",
+      "original_count": 1676,
+      "direct_leaf_map": 1676,
+      "verified_alias": 0,
+      "verified_csv": 0,
+      "verified_filename_group": 0,
+      "unresolved": 0,
+      "resolved_total": 1676,
+      "resolved_pct": 100.0,
+      "distinct_leaf_groups": 419
+    },
+    {
+      "class_index": 6,
+      "raw_dir_name": "Tomato___Target_Spot",
+      "canonical_label_en": "Target Spot",
+      "original_count": 1404,
+      "direct_leaf_map": 0,
+      "verified_alias": 1404,
+      "verified_csv": 0,
+      "verified_filename_group": 0,
+      "unresolved": 0,
+      "resolved_total": 1404,
+      "resolved_pct": 100.0,
+      "distinct_leaf_groups": 351
+    },
+    {
+      "class_index": 7,
+      "raw_dir_name": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "canonical_label_en": "Tomato Yellow Leaf Curl Virus",
+      "original_count": 5357,
+      "direct_leaf_map": 2738,
+      "verified_alias": 0,
+      "verified_csv": 0,
+      "verified_filename_group": 0,
+      "unresolved": 2619,
+      "resolved_total": 2738,
+      "resolved_pct": 51.11,
+      "distinct_leaf_groups": 685
+    },
+    {
+      "class_index": 8,
+      "raw_dir_name": "Tomato___Tomato_mosaic_virus",
+      "canonical_label_en": "Tomato Mosaic Virus",
+      "original_count": 373,
+      "direct_leaf_map": 0,
+      "verified_alias": 0,
+      "verified_csv": 0,
+      "verified_filename_group": 0,
+      "unresolved": 373,
+      "resolved_total": 0,
+      "resolved_pct": 0.0,
+      "distinct_leaf_groups": 0
+    },
+    {
+      "class_index": 9,
+      "raw_dir_name": "Tomato___healthy",
+      "canonical_label_en": "Healthy",
+      "original_count": 1591,
+      "direct_leaf_map": 999,
+      "verified_alias": 0,
+      "verified_csv": 0,
+      "verified_filename_group": 590,
+      "unresolved": 2,
+      "resolved_total": 1589,
+      "resolved_pct": 99.87,
+      "distinct_leaf_groups": 610
+    }
+  ]
+}

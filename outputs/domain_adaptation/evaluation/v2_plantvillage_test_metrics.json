@@ -1,0 +1,293 @@
+{
+  "domain": "plantvillage_test",
+  "evaluated_at_utc": "2026-12-14T11:38:21.348826+00:00",
+  "manifest_sha256": "aba8da249e756a2a5f1a71854752ddc94d299bb824309aff244bc82eacbecebe",
+  "n_samples": 2723,
+  "supported_class_count": 10,
+  "correct_count": 2634,
+  "incorrect_count": 89,
+  "accuracy": 0.967315,
+  "accuracy_wilson_95ci": [
+    0.959951,
+    0.973363
+  ],
+  "top3_accuracy": 0.999633,
+  "macro_precision_supported": 0.949832,
+  "macro_recall_supported": 0.96352,
+  "macro_f1_supported": 0.956219,
+  "weighted_f1": 0.967424,
+  "macro_precision_all10": 0.949832,
+  "macro_recall_all10": 0.96352,
+  "macro_f1_all10": 0.956219,
+  "unweighted_nll": 0.096268,
+  "ece_15_bins": 0.007658,
+  "mean_top1_score_all": 0.9606,
+  "mean_top1_score_correct": 0.969713,
+  "mean_top1_score_incorrect": 0.690913,
+  "score_correctness_auroc": 0.947676,
+  "absent_class_spillover": {},
+  "per_class_report": [
+    {
+      "class_index": 0,
+      "canonical_label_en": "Bacterial Spot",
+      "display_label_vi": "Đốm vi khuẩn",
+      "in_ground_truth": true,
+      "precision": 0.962264,
+      "recall": 0.95625,
+      "f1_score": 0.959248,
+      "support": 320,
+      "predicted_count": 318
+    },
+    {
+      "class_index": 1,
+      "canonical_label_en": "Early Blight",
+      "display_label_vi": "Bệnh cháy lá sớm",
+      "in_ground_truth": true,
+      "precision": 0.891892,
+      "recall": 0.891892,
+      "f1_score": 0.891892,
+      "support": 148,
+      "predicted_count": 148
+    },
+    {
+      "class_index": 2,
+      "canonical_label_en": "Late Blight",
+      "display_label_vi": "Bệnh mốc sương",
+      "in_ground_truth": true,
+      "precision": 0.971631,
+      "recall": 0.961404,
+      "f1_score": 0.96649,
+      "support": 285,
+      "predicted_count": 282
+    },
+    {
+      "class_index": 3,
+      "canonical_label_en": "Leaf Mold",
+      "display_label_vi": "Bệnh mốc lá",
+      "in_ground_truth": true,
+      "precision": 0.928571,
+      "recall": 0.993056,
+      "f1_score": 0.959732,
+      "support": 144,
+      "predicted_count": 154
+    },
+    {
+      "class_index": 4,
+      "canonical_label_en": "Septoria Leaf Spot",
+      "display_label_vi": "Đốm lá Septoria",
+      "in_ground_truth": true,
+      "precision": 0.955224,
+      "recall": 0.966038,
+      "f1_score": 0.9606,
+      "support": 265,
+      "predicted_count": 268
+    },
+    {
+      "class_index": 5,
+      "canonical_label_en": "Spider Mites",
+      "display_label_vi": "Tổn thương do nhện đỏ",
+      "in_ground_truth": true,
+      "precision": 0.960317,
+      "recall": 0.960317,
+      "f1_score": 0.960317,
+      "support": 252,
+      "predicted_count": 252
+    },
+    {
+      "class_index": 6,
+      "canonical_label_en": "Target Spot",
+      "display_label_vi": "Bệnh đốm vòng",
+      "in_ground_truth": true,
+      "precision": 0.948113,
+      "recall": 0.948113,
+      "f1_score": 0.948113,
+      "support": 212,
+      "predicted_count": 212
+    },
+    {
+      "class_index": 7,
+      "canonical_label_en": "Tomato Yellow Leaf Curl Virus",
+      "display_label_vi": "Virus xoăn vàng lá cà chua",
+      "in_ground_truth": true,
+      "precision": 1.0,
+      "recall": 0.987547,
+      "f1_score": 0.993734,
+      "support": 803,
+      "predicted_count": 793
+    },
+    {
+      "class_index": 8,
+      "canonical_label_en": "Tomato Mosaic Virus",
+      "display_label_vi": "Virus khảm cà chua",
+      "in_ground_truth": true,
+      "precision": 0.888889,
+      "recall": 1.0,
+      "f1_score": 0.941176,
+      "support": 56,
+      "predicted_count": 63
+    },
+    {
+      "class_index": 9,
+      "canonical_label_en": "Healthy",
+      "display_label_vi": "Lá khỏe mạnh",
+      "in_ground_truth": true,
+      "precision": 0.991416,
+      "recall": 0.970588,
+      "f1_score": 0.980892,
+      "support": 238,
+      "predicted_count": 233
+    }
+  ],
+  "calibration_bins": [
+    {
+      "bin_index": 0,
+      "bin_lower": 0.0,
+      "bin_upper": 0.066667,
+      "bin_midpoint": 0.033333,
+      "count": 0,
+      "accuracy": null,
+      "mean_score": null,
+      "abs_gap": null
+    },
+    {
+      "bin_index": 1,
+      "bin_lower": 0.066667,
+      "bin_upper": 0.133333,
+      "bin_midpoint": 0.1,
+      "count": 0,
+      "accuracy": null,
+      "mean_score": null,
+      "abs_gap": null
+    },
+    {
+      "bin_index": 2,
+      "bin_lower": 0.133333,
+      "bin_upper": 0.2,
+      "bin_midpoint": 0.166667,
+      "count": 0,
+      "accuracy": null,
+      "mean_score": null,
+      "abs_gap": null
+    },
+    {
+      "bin_index": 3,
+      "bin_lower": 0.2,
+      "bin_upper": 0.266667,
+      "bin_midpoint": 0.233333,
+      "count": 1,
+      "accuracy": 0.0,
+      "mean_score": 0.232827,
+      "abs_gap": 0.232827
+    },
+    {
+      "bin_index": 4,
+      "bin_lower": 0.266667,
+      "bin_upper": 0.333333,
+      "bin_midpoint": 0.3,
+      "count": 0,
+      "accuracy": null,
+      "mean_score": null,
+      "abs_gap": null
+    },
+    {
+      "bin_index": 5,
+      "bin_lower": 0.333333,
+      "bin_upper": 0.4,
+      "bin_midpoint": 0.366667,
+      "count": 5,
+      "accuracy": 0.2,
+      "mean_score": 0.380992,
+      "abs_gap": 0.180992
+    },
+    {
+      "bin_index": 6,
+      "bin_lower": 0.4,
+      "bin_upper": 0.466667,
+      "bin_midpoint": 0.433333,
+      "count": 10,
+      "accuracy": 0.6,
+      "mean_score": 0.434488,
+      "abs_gap": 0.165512
+    },
+    {
+      "bin_index": 7,
+      "bin_lower": 0.466667,
+      "bin_upper": 0.533333,
+      "bin_midpoint": 0.5,
+      "count": 18,
+      "accuracy": 0.5,
+      "mean_score": 0.507775,
+      "abs_gap": 0.007775
+    },
+    {
+      "bin_index": 8,
+      "bin_lower": 0.533333,
+      "bin_upper": 0.6,
+      "bin_midpoint": 0.566667,
+      "count": 35,
+      "accuracy": 0.685714,
+      "mean_score": 0.56714,
+      "abs_gap": 0.118574
+    },
+    {
+      "bin_index": 9,
+      "bin_lower": 0.6,
+      "bin_upper": 0.666667,
+      "bin_midpoint": 0.633333,
+      "count": 35,
+      "accuracy": 0.657143,
+      "mean_score": 0.641362,
+      "abs_gap": 0.015781
+    },
+    {
+      "bin_index": 10,
+      "bin_lower": 0.666667,
+      "bin_upper": 0.733333,
+      "bin_midpoint": 0.7,
+      "count": 43,
+      "accuracy": 0.697674,
+      "mean_score": 0.697811,
+      "abs_gap": 0.000137
+    },
+    {
+      "bin_index": 11,
+      "bin_lower": 0.733333,
+      "bin_upper": 0.8,
+      "bin_midpoint": 0.766667,
+      "count": 51,
+      "accuracy": 0.803922,
+      "mean_score": 0.769247,
+      "abs_gap": 0.034674
+    },
+    {
+      "bin_index": 12,
+      "bin_lower": 0.8,
+      "bin_upper": 0.866667,
+      "bin_midpoint": 0.833333,
+      "count": 71,
+      "accuracy": 0.873239,
+      "mean_score": 0.839328,
+      "abs_gap": 0.033912
+    },
+    {
+      "bin_index": 13,
+      "bin_lower": 0.866667,
+      "bin_upper": 0.933333,
+      "bin_midpoint": 0.9,
+      "count": 119,
+      "accuracy": 0.941176,
+      "mean_score": 0.905983,
+      "abs_gap": 0.035193
+    },
+    {
+      "bin_index": 14,
+      "bin_lower": 0.933333,
+      "bin_upper": 1.0,
+      "bin_midpoint": 0.966667,
+      "count": 2335,
+      "accuracy": 0.996146,
+      "mean_score": 0.99407,
+      "abs_gap": 0.002076
+    }
+  ]
+}

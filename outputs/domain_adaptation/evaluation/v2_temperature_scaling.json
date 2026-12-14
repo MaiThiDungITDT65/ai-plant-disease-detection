@@ -1,0 +1,46 @@
+{
+  "generated_at_utc": "2026-12-14T11:38:38.103729+00:00",
+  "fitted_on": "Balanced Validation Sets Only (0.5 * NLL(PV_Val) + 0.5 * NLL(PD_Val)); test sets untouched",
+  "fitted_temperature": 1.858669,
+  "plantvillage_val": {
+    "raw": {
+      "nll": 0.105483,
+      "ece_15_bins": 0.01041
+    },
+    "temp_scaled": {
+      "nll": 0.164302,
+      "ece_15_bins": 0.076723
+    }
+  },
+  "plantdoc_val": {
+    "raw": {
+      "nll": 1.761039,
+      "ece_15_bins": 0.275164
+    },
+    "temp_scaled": {
+      "nll": 1.394195,
+      "ece_15_bins": 0.103994
+    }
+  },
+  "plantvillage_test_retrospective": {
+    "raw": {
+      "nll": 0.096268,
+      "ece_15_bins": 0.007658
+    },
+    "temp_scaled": {
+      "nll": 0.156412,
+      "ece_15_bins": 0.074119
+    }
+  },
+  "plantdoc_test_retrospective": {
+    "raw": {
+      "nll": 1.879654,
+      "ece_15_bins": 0.217445
+    },
+    "temp_scaled": {
+      "nll": 1.468095,
+      "ece_15_bins": 0.146935
+    }
+  },
+  "disclaimer": "Temperature scaling does not alter argmax predictions or detect OOD images; uncalibrated raw Softmax metrics remain primary."
+}

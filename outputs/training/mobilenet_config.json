@@ -1,0 +1,84 @@
+{
+  "run_name": "mobilenet_finetune",
+  "model_name": "mobilenet_v3_small",
+  "stage": "finetune",
+  "cli_command": "python train.py --model mobilenet_v3_small --stage finetune --epochs 10 --batch-size 32 --num-workers 2 --threads 8 --backbone-lr 0.0001 --classifier-lr 0.0003 --weight-decay 0.0001 --patience 3 --seed 42",
+  "device": "cpu",
+  "cpu_threads": 8,
+  "num_workers": 2,
+  "batch_size": 32,
+  "epochs_budget": 10,
+  "backbone_lr": 0.0001,
+  "classifier_lr": 0.0003,
+  "weight_decay": 0.0001,
+  "patience": 3,
+  "min_delta": 0.001,
+  "lr_scheduler": "ReduceLROnPlateau(mode='max', factor=0.5, patience=1)",
+  "loss_function": "Weighted CrossEntropyLoss(reduction='mean') aggregated with exact batch weight sums",
+  "seed": 42,
+  "init_from": "models/mobilenet_v3_small_stage1_best.pt",
+  "architecture_metadata": {
+    "architecture": "mobilenet_v3_small",
+    "input_shape": [
+      3,
+      224,
+      224
+    ],
+    "output_shape": [
+      10
+    ],
+    "training_stage": "finetune",
+    "gradcam_target_layer": "backbone.features.12",
+    "total_feature_blocks": 13,
+    "unfrozen_feature_blocks": [
+      10,
+      11,
+      12
+    ],
+    "total_params": 1528106,
+    "trainable_params": 1245738,
+    "frozen_params": 282368
+  },
+  "normalization": {
+    "source": "imagenet_official",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "manifest_checksums": {
+    "class_mapping.json": "ef54117848f22c514b13da50028a10fa247b6e1231386d9cd784af1a349ba8fe",
+    "train.csv": "fbc50c0b68f994abfa5e06c75de304a8f05643b23375f8be55f421e89892115e",
+    "val.csv": "aef760994215a8e386386f20a92ea5dd75f940df663502043f40de426b62b99c",
+    "test.csv": "aba8da249e756a2a5f1a71854752ddc94d299bb824309aff244bc82eacbecebe"
+  },
+  "started_at_utc": "2026-12-14T06:28:18.170946+00:00",
+  "completed_summary": {
+    "run_name": "mobilenet_finetune",
+    "model_name": "mobilenet_v3_small",
+    "stage": "finetune",
+    "completed_epochs": 10,
+    "early_stopped": true,
+    "best_epoch": 7,
+    "best_val_macro_f1": 0.969898,
+    "best_val_loss": 0.102104,
+    "best_val_metrics": {
+      "loss": 0.102104,
+      "accuracy": 0.97467,
+      "macro_precision": 0.967616,
+      "macro_recall": 0.972552,
+      "macro_f1": 0.969898,
+      "weighted_f1": 0.974827
+    },
+    "total_duration_s": 575.91,
+    "best_checkpoint_path": "models/mobilenet_v3_small_stage2_best.pt",
+    "best_checkpoint_size_mb": 5.9562,
+    "history_csv_path": "outputs/training/mobilenet_finetune_history.csv"
+  }
+}

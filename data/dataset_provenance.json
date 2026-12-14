@@ -1,0 +1,184 @@
+{
+  "dataset_name": "PlantVillage (Tomato RGB Subset)",
+  "license_note": "CC BY-SA 3.0 (per upstream README_HF.md; repository root has no standalone LICENSE file)",
+  "citation_doi": "10.3389/fpls.2016.01419",
+  "acquisition": {
+    "status": "downloaded",
+    "repo_url": "https://github.com/spMohanty/PlantVillage-Dataset.git",
+    "branch": "master",
+    "commit_sha": "7f7ecc7e1eaca78107e3affe7cb5abd9427e139a",
+    "acquired_at_utc": "2026-12-14T03:59:23.781637+00:00"
+  },
+  "inventory_generated_at_utc": "2026-12-14T04:00:48.817348+00:00",
+  "inventory": {
+    "num_class_directories": 10,
+    "actual_class_names": [
+      "Tomato___Bacterial_spot",
+      "Tomato___Early_blight",
+      "Tomato___Late_blight",
+      "Tomato___Leaf_Mold",
+      "Tomato___Septoria_leaf_spot",
+      "Tomato___Spider_mites Two-spotted_spider_mite",
+      "Tomato___Target_Spot",
+      "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "Tomato___Tomato_mosaic_virus",
+      "Tomato___healthy"
+    ],
+    "missing_expected_classes": [],
+    "unexpected_classes": [],
+    "class_image_counts": {
+      "Tomato___Bacterial_spot": 2127,
+      "Tomato___Early_blight": 1000,
+      "Tomato___Late_blight": 1909,
+      "Tomato___Leaf_Mold": 952,
+      "Tomato___Septoria_leaf_spot": 1771,
+      "Tomato___Spider_mites Two-spotted_spider_mite": 1676,
+      "Tomato___Target_Spot": 1404,
+      "Tomato___Tomato_Yellow_Leaf_Curl_Virus": 5357,
+      "Tomato___Tomato_mosaic_virus": 373,
+      "Tomato___healthy": 1591
+    },
+    "total_images": 18160,
+    "total_size_bytes": 287949515,
+    "total_size_mb": 274.61,
+    "file_extensions": {
+      ".JPG": 18006,
+      ".jpeg": 1,
+      ".jpg": 153
+    },
+    "representative_readability_check": {
+      "sample_seed": 42,
+      "sample_per_class_target": 30,
+      "images_checked": 300,
+      "read_errors_count": 0,
+      "read_errors": [],
+      "dimensions_distribution": {
+        "256x256": 300
+      },
+      "color_modes_distribution": {
+        "RGB": 300
+      }
+    },
+    "leaf_group_metadata": {
+      "leaf_map_json_present": true,
+      "leaf_map_total_entries": 40328,
+      "total_tomato_images_exact_matched": 11411,
+      "total_tomato_images_alias_matched": 1404,
+      "total_tomato_images_matched_with_alias": 12815,
+      "total_tomato_images_unmatched": 5345,
+      "exact_coverage_pct": 62.84,
+      "overall_coverage_with_alias_pct": 70.57,
+      "total_distinct_tomato_leaf_groups": 3250,
+      "filtered_leafmap_csvs": [
+        "Tomato___Bacterial_spot.csv",
+        "Tomato___Early_blight.csv",
+        "Tomato___Late_blight.csv",
+        "Tomato___Leaf_Mold.csv",
+        "Tomato___Septoria_leaf_spot.csv",
+        "Tomato___Spider_mites Two-spotted_spider_mite.csv",
+        "Tomato___Target_Spot.csv",
+        "Tomato___Tomato_Yellow_Leaf_Curl_Virus.csv",
+        "Tomato___healthy.csv"
+      ],
+      "coverage_by_class": {
+        "Tomato___Bacterial_spot": {
+          "total_images": 2127,
+          "exact_stem_matched": 2127,
+          "normalized_alias_matched": 0,
+          "total_matched_with_alias": 2127,
+          "unmatched_in_leaf_map": 0,
+          "coverage_pct": 100.0,
+          "distinct_leaf_groups": 532
+        },
+        "Tomato___Early_blight": {
+          "total_images": 1000,
+          "exact_stem_matched": 999,
+          "normalized_alias_matched": 0,
+          "total_matched_with_alias": 999,
+          "unmatched_in_leaf_map": 1,
+          "coverage_pct": 99.9,
+          "distinct_leaf_groups": 250
+        },
+        "Tomato___Late_blight": {
+          "total_images": 1909,
+          "exact_stem_matched": 920,
+          "normalized_alias_matched": 0,
+          "total_matched_with_alias": 920,
+          "unmatched_in_leaf_map": 989,
+          "coverage_pct": 48.19,
+          "distinct_leaf_groups": 230
+        },
+        "Tomato___Leaf_Mold": {
+          "total_images": 952,
+          "exact_stem_matched": 952,
+          "normalized_alias_matched": 0,
+          "total_matched_with_alias": 952,
+          "unmatched_in_leaf_map": 0,
+          "coverage_pct": 100.0,
+          "distinct_leaf_groups": 238
+        },
+        "Tomato___Septoria_leaf_spot": {
+          "total_images": 1771,
+          "exact_stem_matched": 1000,
+          "normalized_alias_matched": 0,
+          "total_matched_with_alias": 1000,
+          "unmatched_in_leaf_map": 771,
+          "coverage_pct": 56.47,
+          "distinct_leaf_groups": 250
+        },
+        "Tomato___Spider_mites Two-spotted_spider_mite": {
+          "total_images": 1676,
+          "exact_stem_matched": 1676,
+          "normalized_alias_matched": 0,
+          "total_matched_with_alias": 1676,
+          "unmatched_in_leaf_map": 0,
+          "coverage_pct": 100.0,
+          "distinct_leaf_groups": 419
+        },
+        "Tomato___Target_Spot": {
+          "total_images": 1404,
+          "exact_stem_matched": 0,
+          "normalized_alias_matched": 1404,
+          "total_matched_with_alias": 1404,
+          "unmatched_in_leaf_map": 0,
+          "coverage_pct": 100.0,
+          "distinct_leaf_groups": 351
+        },
+        "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+          "total_images": 5357,
+          "exact_stem_matched": 2738,
+          "normalized_alias_matched": 0,
+          "total_matched_with_alias": 2738,
+          "unmatched_in_leaf_map": 2619,
+          "coverage_pct": 51.11,
+          "distinct_leaf_groups": 685
+        },
+        "Tomato___Tomato_mosaic_virus": {
+          "total_images": 373,
+          "exact_stem_matched": 0,
+          "normalized_alias_matched": 0,
+          "total_matched_with_alias": 0,
+          "unmatched_in_leaf_map": 373,
+          "coverage_pct": 0.0,
+          "distinct_leaf_groups": 0
+        },
+        "Tomato___healthy": {
+          "total_images": 1591,
+          "exact_stem_matched": 999,
+          "normalized_alias_matched": 0,
+          "total_matched_with_alias": 999,
+          "unmatched_in_leaf_map": 592,
+          "coverage_pct": 62.79,
+          "distinct_leaf_groups": 295
+        }
+      }
+    },
+    "original_train_test_manifests_in_raw_tomato_subset": false,
+    "metadata_sha256": {
+      "leaf-map.json": "3b4b253683c6911744959a3870a92509b1faa1ee34e9f8585e21d0fe6337a25b",
+      "CITATION.cff": "f3f5f112ef9d6b24b095c413d3e3e4364ee33384775de5d21fd199fa6f682ad3",
+      "README.md": "2a034a168ceae23facb6869b7309a255f2b4e5204ca4ae7431ad5f7fe4f64e1e",
+      "README_HF.md": "dc70d48f21e142ae9f82070607a6cbf9f761c91446c3edc4b0a752737115be02"
+    }
+  }
+}

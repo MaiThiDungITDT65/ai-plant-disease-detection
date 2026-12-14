@@ -1,0 +1,96 @@
+{
+  "dataset": "PlantDoc Tomato Classification Subset",
+  "target_model_output_space": "10 original PlantVillage classes (0..9)",
+  "mappings": [
+    {
+      "external_folder_name": "Tomato leaf bacterial spot",
+      "class_index": 0,
+      "plantvillage_raw_dir": "Tomato___Bacterial_spot",
+      "canonical_label_en": "Bacterial Spot",
+      "display_label_vi": "Đốm vi khuẩn",
+      "mapping_confidence": "direct",
+      "notes": "Direct disease match; PlantDoc contains field-style web images with possible noisy background or label ambiguity."
+    },
+    {
+      "external_folder_name": "Tomato Early blight leaf",
+      "class_index": 1,
+      "plantvillage_raw_dir": "Tomato___Early_blight",
+      "canonical_label_en": "Early Blight",
+      "display_label_vi": "Bệnh cháy lá sớm",
+      "mapping_confidence": "direct",
+      "notes": "Direct disease match."
+    },
+    {
+      "external_folder_name": "Tomato leaf late blight",
+      "class_index": 2,
+      "plantvillage_raw_dir": "Tomato___Late_blight",
+      "canonical_label_en": "Late Blight",
+      "display_label_vi": "Bệnh mốc sương",
+      "mapping_confidence": "direct",
+      "notes": "Direct disease match."
+    },
+    {
+      "external_folder_name": "Tomato mold leaf",
+      "class_index": 3,
+      "plantvillage_raw_dir": "Tomato___Leaf_Mold",
+      "canonical_label_en": "Leaf Mold",
+      "display_label_vi": "Bệnh mốc lá",
+      "mapping_confidence": "high_confidence_alias",
+      "notes": "PlantDoc naming 'Tomato mold leaf' corresponds to Tomato Leaf Mold (Passalora fulva / Fulvia fulva)."
+    },
+    {
+      "external_folder_name": "Tomato Septoria leaf spot",
+      "class_index": 4,
+      "plantvillage_raw_dir": "Tomato___Septoria_leaf_spot",
+      "canonical_label_en": "Septoria Leaf Spot",
+      "display_label_vi": "Đốm lá Septoria",
+      "mapping_confidence": "direct",
+      "notes": "Direct disease match."
+    },
+    {
+      "external_folder_name": "Tomato two spotted spider mites leaf",
+      "class_index": 5,
+      "plantvillage_raw_dir": "Tomato___Spider_mites Two-spotted_spider_mite",
+      "canonical_label_en": "Spider Mites",
+      "display_label_vi": "Tổn thương do nhện đỏ",
+      "mapping_confidence": "direct",
+      "notes": "Only 2 images in PlantDoc train/ and 0 images in PlantDoc test/."
+    },
+    {
+      "external_folder_name": null,
+      "class_index": 6,
+      "plantvillage_raw_dir": "Tomato___Target_Spot",
+      "canonical_label_en": "Target Spot",
+      "display_label_vi": "Bệnh đốm vòng",
+      "mapping_confidence": "absent_in_plantdoc",
+      "notes": "No Target Spot folder exists in PlantDoc (0 train, 0 test)."
+    },
+    {
+      "external_folder_name": "Tomato leaf yellow virus",
+      "class_index": 7,
+      "plantvillage_raw_dir": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "canonical_label_en": "Tomato Yellow Leaf Curl Virus",
+      "display_label_vi": "Virus xoăn vàng lá cà chua",
+      "mapping_confidence": "high_confidence_alias",
+      "notes": "PlantDoc 'Tomato leaf yellow virus' maps to Tomato Yellow Leaf Curl Virus (naming shortened in PlantDoc)."
+    },
+    {
+      "external_folder_name": "Tomato leaf mosaic virus",
+      "class_index": 8,
+      "plantvillage_raw_dir": "Tomato___Tomato_mosaic_virus",
+      "canonical_label_en": "Tomato Mosaic Virus",
+      "display_label_vi": "Virus khảm cà chua",
+      "mapping_confidence": "direct",
+      "notes": "Direct disease match."
+    },
+    {
+      "external_folder_name": "Tomato leaf",
+      "class_index": 9,
+      "plantvillage_raw_dir": "Tomato___healthy",
+      "canonical_label_en": "Healthy",
+      "display_label_vi": "Lá khỏe mạnh",
+      "mapping_confidence": "convention_alias_with_caveat",
+      "notes": "PlantDoc 'Tomato leaf' represents healthy tomato leaves per PlantDoc paper/table convention; some web photos may show background fruit/soil or minor blemishes."
+    }
+  ]
+}

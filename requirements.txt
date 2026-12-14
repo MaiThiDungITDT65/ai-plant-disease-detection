@@ -1,0 +1,23 @@
+# AI Plant Disease Detection — Core Dependencies
+# Tested on Python 3.12.10 (Windows 11, CPU-only environment)
+#
+# Default PyTorch wheel source: official PyTorch CPU index.
+# To reproduce on a CUDA-capable GPU machine instead, replace the extra-index-url
+# with the CUDA wheel index recommended at https://pytorch.org/get-started/locally/
+# (for example: --extra-index-url https://download.pytorch.org/whl/cu126).
+
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+torch>=2.15.0,<3.0.0
+torchvision>=0.29.0,<1.0.0
+numpy>=2.5.0,<3.0.0
+pandas>=3.1.0,<4.0.0
+Pillow>=13.0.0,<14.0.0
+scikit-learn>=1.10.0,<2.0.0
+matplotlib>=3.11.0,<4.0.0
+plotly>=7.2.0,<8.0.0
+streamlit>=1.68.0,<2.0.0
+opencv-python-headless>=5.1.0,<6.0.0
+pytest>=9.2.0,<10.0.0
+tqdm>=4.70.0,<5.0.0
+ImageHash>=5.0.0,<6.0.0

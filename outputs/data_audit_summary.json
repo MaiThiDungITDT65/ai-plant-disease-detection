@@ -1,0 +1,305 @@
+{
+  "generated_at_utc": "2026-12-14T04:13:27.171276+00:00",
+  "original_image_count": 18160,
+  "readable_image_count": 18160,
+  "corrupted_or_invalid_image_count": 0,
+  "exact_file_sha256_duplicate_excess_count": 14,
+  "decoded_pixel_hash_duplicate_excess_count": 14,
+  "removed_exact_duplicate_count": 14,
+  "conflicting_label_exclusions": 0,
+  "total_excluded_images": 14,
+  "near_duplicate_candidate_count_phash_le8": 2119,
+  "accepted_near_duplicate_relationships": 6,
+  "near_duplicate_thresholds_used": {
+    "phash": 4,
+    "dhash": 6
+  },
+  "near_duplicate_threshold_sweep": [
+    {
+      "preset": "strict_0_2",
+      "max_phash_dist": 0,
+      "max_dhash_dist": 2,
+      "total_pairs": 0,
+      "same_class_pairs": 0,
+      "cross_class_pairs": 0,
+      "near_dup_clusters_count": 0,
+      "largest_near_dup_cluster_size": 1
+    },
+    {
+      "preset": "high_2_4",
+      "max_phash_dist": 2,
+      "max_dhash_dist": 4,
+      "total_pairs": 0,
+      "same_class_pairs": 0,
+      "cross_class_pairs": 0,
+      "near_dup_clusters_count": 0,
+      "largest_near_dup_cluster_size": 1
+    },
+    {
+      "preset": "high_4_6",
+      "max_phash_dist": 4,
+      "max_dhash_dist": 6,
+      "total_pairs": 6,
+      "same_class_pairs": 6,
+      "cross_class_pairs": 0,
+      "near_dup_clusters_count": 6,
+      "largest_near_dup_cluster_size": 2
+    },
+    {
+      "preset": "moderate_6_8",
+      "max_phash_dist": 6,
+      "max_dhash_dist": 8,
+      "total_pairs": 61,
+      "same_class_pairs": 60,
+      "cross_class_pairs": 1,
+      "near_dup_clusters_count": 58,
+      "largest_near_dup_cluster_size": 3
+    },
+    {
+      "preset": "broad_8_10",
+      "max_phash_dist": 8,
+      "max_dhash_dist": 10,
+      "total_pairs": 241,
+      "same_class_pairs": 225,
+      "cross_class_pairs": 16,
+      "near_dup_clusters_count": 204,
+      "largest_near_dup_cluster_size": 7
+    }
+  ],
+  "metadata_reconciliation": {
+    "leaf_map_json_present": true,
+    "leaf_map_total_keys": 40328,
+    "multi_crop_keys_touching_tomato": 321,
+    "csv_files_loaded": [
+      "Tomato___Bacterial_spot.csv",
+      "Tomato___Early_blight.csv",
+      "Tomato___healthy.csv",
+      "Tomato___Late_blight.csv",
+      "Tomato___Leaf_Mold.csv",
+      "Tomato___Septoria_leaf_spot.csv",
+      "Tomato___Spider_mites Two-spotted_spider_mite.csv",
+      "Tomato___Target_Spot.csv",
+      "Tomato___Tomato_Yellow_Leaf_Curl_Virus.csv"
+    ],
+    "csv_total_rows": 12820,
+    "csv_extra_not_in_json": 0,
+    "csv_json_conflicts": 0
+  },
+  "verified_metadata_coverage": {
+    "method_image_counts": {
+      "direct_leaf_map": 11411,
+      "verified_alias": 1405,
+      "verified_filename_group": 1579,
+      "unresolved": 3765
+    },
+    "method_unique_group_counts": {
+      "direct_leaf_map": 2854,
+      "verified_alias": 352,
+      "verified_csv": 0,
+      "verified_filename_group": 1070
+    },
+    "resolved_images_count": 14395,
+    "resolved_coverage_pct": 79.27,
+    "unresolved_image_count": 3765,
+    "alias_collisions_detected": 0,
+    "contradictory_assignments_detected": 0
+  },
+  "unified_grouping": {
+    "retained_images_count": 18146,
+    "final_unified_groups_count": 8035,
+    "distinct_verified_leaf_groups_retained": 4275,
+    "accepted_near_duplicate_edges": 6,
+    "cross_class_accepted_near_duplicate_edges": 0,
+    "group_counts_by_origin": {
+      "verified_leaf_group": 4274,
+      "unresolved_singleton": 3755,
+      "duplicate_derived_group": 5,
+      "mixed_leaf_and_duplicate": 1
+    },
+    "sample_counts_by_origin": {
+      "verified_leaf_group": 14378,
+      "unresolved_singleton": 3755,
+      "duplicate_derived_group": 10,
+      "mixed_leaf_and_duplicate": 3
+    },
+    "largest_unified_group_size": 17,
+    "top_15_largest_groups": [
+      {
+        "unified_group_id": "UG_00796",
+        "size": 17,
+        "origin": "verified_leaf_group",
+        "classes": [
+          "Tomato___Late_blight"
+        ]
+      },
+      {
+        "unified_group_id": "UG_00931",
+        "size": 15,
+        "origin": "verified_leaf_group",
+        "classes": [
+          "Tomato___Late_blight"
+        ]
+      },
+      {
+        "unified_group_id": "UG_01128",
+        "size": 14,
+        "origin": "verified_leaf_group",
+        "classes": [
+          "Tomato___Late_blight"
+        ]
+      },
+      {
+        "unified_group_id": "UG_00916",
+        "size": 13,
+        "origin": "verified_leaf_group",
+        "classes": [
+          "Tomato___Late_blight"
+        ]
+      },
+      {
+        "unified_group_id": "UG_00850",
+        "size": 10,
+        "origin": "verified_leaf_group",
+        "classes": [
+          "Tomato___Late_blight"
+        ]
+      },
+      {
+        "unified_group_id": "UG_00923",
+        "size": 10,
+        "origin": "verified_leaf_group",
+        "classes": [
+          "Tomato___Late_blight"
+        ]
+      },
+      {
+        "unified_group_id": "UG_00928",
+        "size": 9,
+        "origin": "verified_leaf_group",
+        "classes": [
+          "Tomato___Late_blight"
+        ]
+      },
+      {
+        "unified_group_id": "UG_00913",
+        "size": 7,
+        "origin": "verified_leaf_group",
+        "classes": [
+          "Tomato___Late_blight"
+        ]
+      },
+      {
+        "unified_group_id": "UG_00962",
+        "size": 7,
+        "origin": "verified_leaf_group",
+        "classes": [
+          "Tomato___Late_blight"
+        ]
+      },
+      {
+        "unified_group_id": "UG_01065",
+        "size": 7,
+        "origin": "verified_leaf_group",
+        "classes": [
+          "Tomato___Late_blight"
+        ]
+      },
+      {
+        "unified_group_id": "UG_00919",
+        "size": 6,
+        "origin": "verified_leaf_group",
+        "classes": [
+          "Tomato___Late_blight"
+        ]
+      },
+      {
+        "unified_group_id": "UG_00592",
+        "size": 5,
+        "origin": "verified_leaf_group",
+        "classes": [
+          "Tomato___Early_blight"
+        ]
+      },
+      {
+        "unified_group_id": "UG_00798",
+        "size": 5,
+        "origin": "verified_leaf_group",
+        "classes": [
+          "Tomato___Late_blight"
+        ]
+      },
+      {
+        "unified_group_id": "UG_00921",
+        "size": 5,
+        "origin": "verified_leaf_group",
+        "classes": [
+          "Tomato___Late_blight"
+        ]
+      },
+      {
+        "unified_group_id": "UG_01213",
+        "size": 5,
+        "origin": "verified_leaf_group",
+        "classes": [
+          "Tomato___Late_blight"
+        ]
+      }
+    ],
+    "cross_class_unified_groups_count": 2,
+    "cross_class_unified_groups": [
+      {
+        "unified_group_id": "UG_01609",
+        "size": 2,
+        "origin": "verified_leaf_group",
+        "classes": [
+          "Tomato___Late_blight",
+          "Tomato___healthy"
+        ],
+        "sample_ids": [
+          "PV_TOM_04638",
+          "PV_TOM_16695"
+        ]
+      },
+      {
+        "unified_group_id": "UG_01638",
+        "size": 2,
+        "origin": "verified_leaf_group",
+        "classes": [
+          "Tomato___Late_blight",
+          "Tomato___healthy"
+        ],
+        "sample_ids": [
+          "PV_TOM_04731",
+          "PV_TOM_17439"
+        ]
+      }
+    ]
+  },
+  "clean_retained_dataset_size": 18146,
+  "retained_counts_per_class": {
+    "Tomato___Bacterial_spot": 2127,
+    "Tomato___Early_blight": 1000,
+    "Tomato___Late_blight": 1901,
+    "Tomato___Leaf_Mold": 952,
+    "Tomato___Septoria_leaf_spot": 1771,
+    "Tomato___Spider_mites Two-spotted_spider_mite": 1676,
+    "Tomato___Target_Spot": 1404,
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus": 5357,
+    "Tomato___Tomato_mosaic_virus": 373,
+    "Tomato___healthy": 1585
+  },
+  "original_counts_per_class": {
+    "Tomato___Bacterial_spot": 2127,
+    "Tomato___Early_blight": 1000,
+    "Tomato___Late_blight": 1909,
+    "Tomato___Leaf_Mold": 952,
+    "Tomato___Septoria_leaf_spot": 1771,
+    "Tomato___Spider_mites Two-spotted_spider_mite": 1676,
+    "Tomato___Target_Spot": 1404,
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus": 5357,
+    "Tomato___Tomato_mosaic_virus": 373,
+    "Tomato___healthy": 1591
+  },
+  "imbalance_ratio_original": 14.36,
+  "imbalance_ratio_clean": 14.36
+}

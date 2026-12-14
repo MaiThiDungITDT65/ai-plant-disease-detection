@@ -1,0 +1,5 @@
+domain,model_version,accuracy,macro_f1_supported,macro_f1_all10,weighted_f1,top3_accuracy,ece_15_bins,nll,correct_count,incorrect_count
+"PlantVillage Held-Out Test (n=2,723, 10 classes)",V1,0.981271,0.976825,0.976825,0.981391,0.999266,0.005626,0.057168,2672,51
+"PlantVillage Held-Out Test (n=2,723, 10 classes)",V2,0.967315,0.956219,0.956219,0.967424,0.999633,0.007658,0.096268,2634,89
+"PlantDoc Held-Out Test (n=68, 8 ground-truth classes, unmasked)",V1,0.308824,0.169298,0.135439,0.199985,0.529412,0.563937,8.762336,21,47
+"PlantDoc Held-Out Test (n=68, 8 ground-truth classes, unmasked)",V2,0.5,0.486918,0.389535,0.489288,0.764706,0.217445,1.879654,34,34

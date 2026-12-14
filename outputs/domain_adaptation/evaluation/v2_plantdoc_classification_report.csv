@@ -1,0 +1,11 @@
+class_index,canonical_label_en,display_label_vi,in_ground_truth,precision,recall,f1_score,support,predicted_count
+0,Bacterial Spot,Đốm vi khuẩn,True,0.2,0.375,0.26087,8,15
+1,Early Blight,Bệnh cháy lá sớm,True,0.714286,0.555556,0.625,9,7
+2,Late Blight,Bệnh mốc sương,True,0.538462,0.7,0.608696,10,13
+3,Leaf Mold,Bệnh mốc lá,True,0.285714,0.333333,0.307692,6,7
+4,Septoria Leaf Spot,Đốm lá Septoria,True,0.666667,0.727273,0.695652,11,12
+5,Spider Mites,Tổn thương do nhện đỏ,False,0.0,0.0,0.0,0,0
+6,Target Spot,Bệnh đốm vòng,False,0.0,0.0,0.0,0,0
+7,Tomato Yellow Leaf Curl Virus,Virus xoăn vàng lá cà chua,True,0.714286,0.833333,0.769231,6,7
+8,Tomato Mosaic Virus,Virus khảm cà chua,True,0.5,0.1,0.166667,10,2
+9,Healthy,Lá khỏe mạnh,True,0.6,0.375,0.461538,8,5

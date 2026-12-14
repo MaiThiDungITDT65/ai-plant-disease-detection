@@ -1,0 +1,98 @@
+{
+  "generated_at_utc": "2026-12-14T10:10:52.645109+00:00",
+  "device": "cpu",
+  "cpu_threads": 8,
+  "warmup_iterations": {
+    "bs1_cls": 10,
+    "bs1_gradcam": 5,
+    "bs32_fwd": 5
+  },
+  "cold_checkpoint_load_ms": {
+    "mobilenet_v3_small": 75.31,
+    "custom_cnn": 8.91
+  },
+  "mobilenet_v3_small": {
+    "decode_preprocess_bs1": {
+      "iterations": 50,
+      "batch_size": 1,
+      "mean_ms": 1.56,
+      "median_ms": 1.49,
+      "p95_ms": 1.808,
+      "throughput_img_per_s": 641.01
+    },
+    "model_forward_bs1": {
+      "iterations": 50,
+      "batch_size": 1,
+      "mean_ms": 6.114,
+      "median_ms": 6.135,
+      "p95_ms": 6.567,
+      "throughput_img_per_s": 163.55
+    },
+    "end_to_end_classification_bs1": {
+      "iterations": 50,
+      "batch_size": 1,
+      "mean_ms": 10.17,
+      "median_ms": 9.738,
+      "p95_ms": 12.583,
+      "throughput_img_per_s": 98.33
+    },
+    "gradcam_explain_only_bs1": {
+      "iterations": 30,
+      "batch_size": 1,
+      "mean_ms": 11.162,
+      "median_ms": 10.6,
+      "p95_ms": 14.257,
+      "throughput_img_per_s": 89.59
+    },
+    "end_to_end_with_gradcam_bs1": {
+      "iterations": 30,
+      "batch_size": 1,
+      "mean_ms": 21.308,
+      "median_ms": 20.367,
+      "p95_ms": 25.467,
+      "throughput_img_per_s": 46.93
+    },
+    "model_forward_bs32": {
+      "iterations": 15,
+      "batch_size": 32,
+      "mean_ms": 60.135,
+      "median_ms": 51.891,
+      "p95_ms": 91.533,
+      "throughput_img_per_s": 532.14
+    }
+  },
+  "custom_cnn": {
+    "decode_preprocess_bs1": {
+      "iterations": 50,
+      "batch_size": 1,
+      "mean_ms": 1.239,
+      "median_ms": 1.228,
+      "p95_ms": 1.293,
+      "throughput_img_per_s": 807.2
+    },
+    "model_forward_bs1": {
+      "iterations": 50,
+      "batch_size": 1,
+      "mean_ms": 3.607,
+      "median_ms": 3.571,
+      "p95_ms": 3.901,
+      "throughput_img_per_s": 277.22
+    },
+    "end_to_end_classification_bs1": {
+      "iterations": 50,
+      "batch_size": 1,
+      "mean_ms": 6.486,
+      "median_ms": 6.187,
+      "p95_ms": 7.607,
+      "throughput_img_per_s": 154.18
+    },
+    "model_forward_bs32": {
+      "iterations": 15,
+      "batch_size": 32,
+      "mean_ms": 126.329,
+      "median_ms": 124.114,
+      "p95_ms": 136.495,
+      "throughput_img_per_s": 253.31
+    }
+  }
+}

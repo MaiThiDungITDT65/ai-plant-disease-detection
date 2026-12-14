@@ -1,0 +1,28 @@
+{
+  "generated_at_utc": "2026-12-14T11:22:13.720190+00:00",
+  "device": "cpu",
+  "cpu_threads": 8,
+  "batch_size": 32,
+  "epoch_draws": 6400,
+  "worker_benchmarks": [
+    {
+      "num_workers": 0,
+      "measured_batches": 20,
+      "mean_batch_s": 0.1135,
+      "throughput_img_per_s": 281.94,
+      "estimated_epoch_train_s": 22.7,
+      "estimated_epoch_total_s": 34.7,
+      "estimated_10_epochs_min": 5.78
+    },
+    {
+      "num_workers": 2,
+      "measured_batches": 20,
+      "mean_batch_s": 0.102,
+      "throughput_img_per_s": 313.58,
+      "estimated_epoch_train_s": 20.4,
+      "estimated_epoch_total_s": 32.4,
+      "estimated_10_epochs_min": 5.4
+    }
+  ],
+  "recommended_num_workers": 2
+}

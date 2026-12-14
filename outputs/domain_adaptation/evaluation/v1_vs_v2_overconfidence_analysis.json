@@ -1,0 +1,227 @@
+{
+  "generated_at_utc": "2026-12-14T11:38:26.146834+00:00",
+  "plantvillage": {
+    "v1": {
+      "n_samples": 2723,
+      "n_correct": 2672,
+      "n_incorrect": 51,
+      "score_correctness_auroc": 0.960388,
+      "thresholds": [
+        {
+          "threshold": 0.7,
+          "incorrect_above_or_equal": 28,
+          "incorrect_missed_pct": 54.9,
+          "correct_below": 38,
+          "coverage_pct": 97.76,
+          "accepted_count": 2662,
+          "accepted_accuracy": 0.989482
+        },
+        {
+          "threshold": 0.85,
+          "incorrect_above_or_equal": 12,
+          "incorrect_missed_pct": 23.53,
+          "correct_below": 81,
+          "coverage_pct": 95.59,
+          "accepted_count": 2603,
+          "accepted_accuracy": 0.99539
+        },
+        {
+          "threshold": 0.9,
+          "incorrect_above_or_equal": 10,
+          "incorrect_missed_pct": 19.61,
+          "correct_below": 125,
+          "coverage_pct": 93.9,
+          "accepted_count": 2557,
+          "accepted_accuracy": 0.996089
+        },
+        {
+          "threshold": 0.95,
+          "incorrect_above_or_equal": 5,
+          "incorrect_missed_pct": 9.8,
+          "correct_below": 183,
+          "coverage_pct": 91.59,
+          "accepted_count": 2494,
+          "accepted_accuracy": 0.997995
+        },
+        {
+          "threshold": 0.99,
+          "incorrect_above_or_equal": 2,
+          "incorrect_missed_pct": 3.92,
+          "correct_below": 392,
+          "coverage_pct": 83.8,
+          "accepted_count": 2282,
+          "accepted_accuracy": 0.999124
+        }
+      ],
+      "ece_15_bins": 0.005626,
+      "nll": 0.057168
+    },
+    "v2": {
+      "n_samples": 2723,
+      "n_correct": 2634,
+      "n_incorrect": 89,
+      "score_correctness_auroc": 0.947676,
+      "thresholds": [
+        {
+          "threshold": 0.7,
+          "incorrect_above_or_equal": 40,
+          "incorrect_missed_pct": 44.94,
+          "correct_below": 77,
+          "coverage_pct": 95.37,
+          "accepted_count": 2597,
+          "accepted_accuracy": 0.984598
+        },
+        {
+          "threshold": 0.85,
+          "incorrect_above_or_equal": 22,
+          "incorrect_missed_pct": 24.72,
+          "correct_below": 174,
+          "coverage_pct": 91.15,
+          "accepted_count": 2482,
+          "accepted_accuracy": 0.991136
+        },
+        {
+          "threshold": 0.9,
+          "incorrect_above_or_equal": 12,
+          "incorrect_missed_pct": 13.48,
+          "correct_below": 238,
+          "coverage_pct": 88.43,
+          "accepted_count": 2408,
+          "accepted_accuracy": 0.995017
+        },
+        {
+          "threshold": 0.95,
+          "incorrect_above_or_equal": 9,
+          "incorrect_missed_pct": 10.11,
+          "correct_below": 363,
+          "coverage_pct": 83.73,
+          "accepted_count": 2280,
+          "accepted_accuracy": 0.996053
+        },
+        {
+          "threshold": 0.99,
+          "incorrect_above_or_equal": 1,
+          "incorrect_missed_pct": 1.12,
+          "correct_below": 687,
+          "coverage_pct": 71.54,
+          "accepted_count": 1948,
+          "accepted_accuracy": 0.999487
+        }
+      ],
+      "ece_15_bins": 0.007658,
+      "nll": 0.096268
+    }
+  },
+  "plantdoc": {
+    "v1": {
+      "n_samples": 68,
+      "n_correct": 21,
+      "n_incorrect": 47,
+      "score_correctness_auroc": 0.574468,
+      "thresholds": [
+        {
+          "threshold": 0.7,
+          "incorrect_above_or_equal": 34,
+          "incorrect_missed_pct": 72.34,
+          "correct_below": 2,
+          "coverage_pct": 77.94,
+          "accepted_count": 53,
+          "accepted_accuracy": 0.358491
+        },
+        {
+          "threshold": 0.85,
+          "incorrect_above_or_equal": 29,
+          "incorrect_missed_pct": 61.7,
+          "correct_below": 4,
+          "coverage_pct": 67.65,
+          "accepted_count": 46,
+          "accepted_accuracy": 0.369565
+        },
+        {
+          "threshold": 0.9,
+          "incorrect_above_or_equal": 28,
+          "incorrect_missed_pct": 59.57,
+          "correct_below": 4,
+          "coverage_pct": 66.18,
+          "accepted_count": 45,
+          "accepted_accuracy": 0.377778
+        },
+        {
+          "threshold": 0.95,
+          "incorrect_above_or_equal": 22,
+          "incorrect_missed_pct": 46.81,
+          "correct_below": 6,
+          "coverage_pct": 54.41,
+          "accepted_count": 37,
+          "accepted_accuracy": 0.405405
+        },
+        {
+          "threshold": 0.99,
+          "incorrect_above_or_equal": 17,
+          "incorrect_missed_pct": 36.17,
+          "correct_below": 12,
+          "coverage_pct": 38.24,
+          "accepted_count": 26,
+          "accepted_accuracy": 0.346154
+        }
+      ],
+      "ece_15_bins": 0.563937,
+      "nll": 8.762336
+    },
+    "v2": {
+      "n_samples": 68,
+      "n_correct": 34,
+      "n_incorrect": 34,
+      "score_correctness_auroc": 0.766436,
+      "thresholds": [
+        {
+          "threshold": 0.7,
+          "incorrect_above_or_equal": 11,
+          "incorrect_missed_pct": 32.35,
+          "correct_below": 9,
+          "coverage_pct": 52.94,
+          "accepted_count": 36,
+          "accepted_accuracy": 0.694444
+        },
+        {
+          "threshold": 0.85,
+          "incorrect_above_or_equal": 6,
+          "incorrect_missed_pct": 17.65,
+          "correct_below": 15,
+          "coverage_pct": 36.76,
+          "accepted_count": 25,
+          "accepted_accuracy": 0.76
+        },
+        {
+          "threshold": 0.9,
+          "incorrect_above_or_equal": 5,
+          "incorrect_missed_pct": 14.71,
+          "correct_below": 17,
+          "coverage_pct": 32.35,
+          "accepted_count": 22,
+          "accepted_accuracy": 0.772727
+        },
+        {
+          "threshold": 0.95,
+          "incorrect_above_or_equal": 5,
+          "incorrect_missed_pct": 14.71,
+          "correct_below": 21,
+          "coverage_pct": 26.47,
+          "accepted_count": 18,
+          "accepted_accuracy": 0.722222
+        },
+        {
+          "threshold": 0.99,
+          "incorrect_above_or_equal": 1,
+          "incorrect_missed_pct": 2.94,
+          "correct_below": 27,
+          "coverage_pct": 11.76,
+          "accepted_count": 8,
+          "accepted_accuracy": 0.875
+        }
+      ],
+      "ece_15_bins": 0.217445,
+      "nll": 1.879654
+    }
+  }
+}

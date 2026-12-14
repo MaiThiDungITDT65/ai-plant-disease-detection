@@ -1,0 +1,161 @@
+{
+  "dataset_name": "PlantDoc (Tomato Classification Subset)",
+  "source_repository": "https://github.com/pratikkayal/PlantDoc-Dataset",
+  "pinned_commit_sha": "5467f6012d78d1c446145d5f582da6096f852ae8",
+  "acquired_at_utc": "2026-12-14T14:00:55.993755+00:00",
+  "license": "CC-BY-4.0 (Creative Commons Attribution 4.0 International)",
+  "citation": "Singh, D., Jain, N., Jain, P., Kayal, P., Kumawat, S., & Batra, N. (2020). PlantDoc: A Dataset for Visual Plant Disease Detection. ACM India CoDS-COMAD 2020.",
+  "metadata_checksums_sha256": {
+    "LICENSE.txt": "95df2e9564862e51d69683a899b6dcc8218d577057bdf67322880769ff85f29e",
+    "README.md": "e7853bccf8dffc20e7f10def12aa6adfe23358ee351a285a4ccb776db7456abd"
+  },
+  "raw_counts_by_split_and_folder": {
+    "train": {
+      "Tomato Early blight leaf": 79,
+      "Tomato Septoria leaf spot": 140,
+      "Tomato leaf bacterial spot": 101,
+      "Tomato leaf late blight": 101,
+      "Tomato leaf mosaic virus": 44,
+      "Tomato leaf yellow virus": 70,
+      "Tomato leaf": 55,
+      "Tomato mold leaf": 85,
+      "Tomato two spotted spider mites leaf": 2
+    },
+    "test": {
+      "Tomato Early blight leaf": 9,
+      "Tomato Septoria leaf spot": 11,
+      "Tomato leaf bacterial spot": 9,
+      "Tomato leaf late blight": 10,
+      "Tomato leaf mosaic virus": 10,
+      "Tomato leaf yellow virus": 6,
+      "Tomato leaf": 8,
+      "Tomato mold leaf": 6
+    }
+  },
+  "total_train_files": 677,
+  "total_test_files": 69,
+  "total_files": 746,
+  "windows_sanitized_filename_count": 20,
+  "windows_sanitized_files": [
+    {
+      "original_repo_path": "train/Tomato Early blight leaf/1058_0.jpeg?itok=OQkdtxgv.jpg",
+      "local_relative_path": "data/external/plantdoc/train/Tomato Early blight leaf/1058_0.jpeg_itok=OQkdtxgv__1fef1f82.jpg",
+      "git_blob_sha1": "1fef1f829db88fb58d4d07729c4d16d348960933",
+      "file_sha256": "76768246f4d25f6a8acb5ca05f3c5e2f0bfe4804f8ec61ab7d5948d2e4419ab9"
+    },
+    {
+      "original_repo_path": "train/Tomato Early blight leaf/Early_blight_1.jpg?1376579808.jpg",
+      "local_relative_path": "data/external/plantdoc/train/Tomato Early blight leaf/Early_blight_1.jpg_1376579808__819829b2.jpg",
+      "git_blob_sha1": "819829b2d2297f0181b5a7fc8af141d89be926e1",
+      "file_sha256": "c1f5d68c2bc5aaf510a4bec559182542013b7ca1acc253dd5881a2fd5c1db1d0"
+    },
+    {
+      "original_repo_path": "train/Tomato Early blight leaf/early%20blight%20%283%29.jpg?itok=UMYWI0xr.jpg",
+      "local_relative_path": "data/external/plantdoc/train/Tomato Early blight leaf/early%20blight%20%283%29.jpg_itok=UMYWI0xr__93ee56ef.jpg",
+      "git_blob_sha1": "93ee56ef4081e0c77cd2e1c7781388279af543ce",
+      "file_sha256": "64f828f8665c1884762025bba8feeaa41ef5c87651ace0cdb821e7f1981419cd"
+    },
+    {
+      "original_repo_path": "train/Tomato Early blight leaf/early%20blight%20%284%29.jpg?itok=gfK5C193.jpg",
+      "local_relative_path": "data/external/plantdoc/train/Tomato Early blight leaf/early%20blight%20%284%29.jpg_itok=gfK5C193__2ece168f.jpg",
+      "git_blob_sha1": "2ece168fbe58cdc19a38ed38d385812512362e51",
+      "file_sha256": "b7ac78d7589165e470a569e7a383325e5d8f204c50d615382dc180663ddebbdb"
+    },
+    {
+      "original_repo_path": "train/Tomato Septoria leaf spot/IMG_4452_1500x1500%253E.JPG?1407883119.jpg",
+      "local_relative_path": "data/external/plantdoc/train/Tomato Septoria leaf spot/IMG_4452_1500x1500%253E.JPG_1407883119__bdf02585.jpg",
+      "git_blob_sha1": "bdf0258595c113bf8b3b7f94c67bb73ac16aaac0",
+      "file_sha256": "0a96b9d5f955b40b19f23257bc6bf16ab4ac3fa09dc0726f715157a36c4134e9"
+    },
+    {
+      "original_repo_path": "train/Tomato Septoria leaf spot/TomatoDisease_IMG_2744_2016Jul01_original.JPG?1472858324.jpg",
+      "local_relative_path": "data/external/plantdoc/train/Tomato Septoria leaf spot/TomatoDisease_IMG_2744_2016Jul01_original.JPG_1472858324__c9f1f466.jpg",
+      "git_blob_sha1": "c9f1f4662b1c5e648608cedc6030e3ec51928a86",
+      "file_sha256": "e3e94ea07f305a84b93b7f7e57a23348b0da059268cc369181fee32b6774d55a"
+    },
+    {
+      "original_repo_path": "train/Tomato leaf bacterial spot/250?cb=20100819110637.jpg",
+      "local_relative_path": "data/external/plantdoc/train/Tomato leaf bacterial spot/250_cb=20100819110637__a48f1648.jpg",
+      "git_blob_sha1": "a48f164856991ce86921974677f8f67266a4a3e0",
+      "file_sha256": "2d25dc83d793494f55bd1174b7f196ea0dd8ea9a2750ff1f58ceb6ccd4ed73d8"
+    },
+    {
+      "original_repo_path": "train/Tomato leaf bacterial spot/Tomato2_original.JPG?1472597932.jpg",
+      "local_relative_path": "data/external/plantdoc/train/Tomato leaf bacterial spot/Tomato2_original.JPG_1472597932__87a10ec8.jpg",
+      "git_blob_sha1": "87a10ec857e7556b1f551695ed767b816581e0c3",
+      "file_sha256": "e2ce8eb4ef573f2b1f2fbec16267623d84081cea140f08baf1cf5ec6800e55ae"
+    },
+    {
+      "original_repo_path": "train/Tomato leaf bacterial spot/image3_original.JPG?1472755422.jpg",
+      "local_relative_path": "data/external/plantdoc/train/Tomato leaf bacterial spot/image3_original.JPG_1472755422__ae1fd0bf.jpg",
+      "git_blob_sha1": "ae1fd0bf7d37a3bdf0cd361e002ea13972ded58c",
+      "file_sha256": "e8b2babe7522e6b57b4783f7d13bfcaac72285a5e54894e3de88bf391fe1d8af"
+    },
+    {
+      "original_repo_path": "train/Tomato leaf bacterial spot/image5_300x300%2523.JPG?1472755422.jpg",
+      "local_relative_path": "data/external/plantdoc/train/Tomato leaf bacterial spot/image5_300x300%2523.JPG_1472755422__ca50b2f7.jpg",
+      "git_blob_sha1": "ca50b2f774e8ea8b875b4568b4385fced3042e03",
+      "file_sha256": "6a50d7db4690347c6ff4aab895988b40398c87190840f05645b2256a1405f0ee"
+    },
+    {
+      "original_repo_path": "train/Tomato leaf bacterial spot/latest?cb=20100808132744.jpg",
+      "local_relative_path": "data/external/plantdoc/train/Tomato leaf bacterial spot/latest_cb=20100808132744__42e2c8f7.jpg",
+      "git_blob_sha1": "42e2c8f77e4b7cf09e30e58462f4584d3bf3ad98",
+      "file_sha256": "594c664a38ad8def80b045c23495b6cc8d07178c34ade276ae3f1fe9919cdb2d"
+    },
+    {
+      "original_repo_path": "train/Tomato leaf late blight/tomato-late-blight-sporulation-on-a-tomato-leaflet-picture-id81781370?s=612x612.jpg",
+      "local_relative_path": "data/external/plantdoc/train/Tomato leaf late blight/tomato-late-blight-sporulation-on-a-tomato-leaflet-picture-id81781370_s=612x612__a5d35032.jpg",
+      "git_blob_sha1": "a5d35032c33bf682a14ffea78620ec3baaf6ea3d",
+      "file_sha256": "69494f416ce4803218604f78256ac454df38b990df9c97398f276a387e9fe99e"
+    },
+    {
+      "original_repo_path": "train/Tomato leaf yellow virus/latest?cb=20100719124603.jpg",
+      "local_relative_path": "data/external/plantdoc/train/Tomato leaf yellow virus/latest_cb=20100719124603__afa71641.jpg",
+      "git_blob_sha1": "afa71641971d286096c00b3184f1403c1e1fa88f",
+      "file_sha256": "2992b5bd1a6b448a617f3450ffb27320dc5e2c3f4e0c40b820aed9f98d82e6aa"
+    },
+    {
+      "original_repo_path": "train/Tomato leaf/single-a-green-leaf-of-tomato-picture-id496662675?k=6&m=496662675&s=612x612&w=0&h=6zKfv022H_9cLQSIR_kpcOAlTeg1eIVtLBbc80PQA7Y=.jpg",
+      "local_relative_path": "data/external/plantdoc/train/Tomato leaf/single-a-green-leaf-of-tomato-picture-id496662675_k=6&m=496662675&s=612x612&w=0&__e77ef931.jpg",
+      "git_blob_sha1": "e77ef931afc4871fe13eb3171f9b60d8215a9ebd",
+      "file_sha256": "91a7140dcd6cf50ee2e7e89095b4b10da2554276c751bef20363a543e60172a7"
+    },
+    {
+      "original_repo_path": "train/Tomato mold leaf/ArticleImage.aspx?imgid=4987.jpg",
+      "local_relative_path": "data/external/plantdoc/train/Tomato mold leaf/ArticleImage.aspx_imgid=4987__54051342.jpg",
+      "git_blob_sha1": "54051342a1a1c3cb2ce932dd60fe9e9b679894f1",
+      "file_sha256": "c81f4ee8a9fa52b6f1a94d8e9dd82f177be1ae447398f9d64e5c2f6f88d90684"
+    },
+    {
+      "original_repo_path": "train/Tomato mold leaf/black%20leaf%20mold%20%283%29.JPG?itok=u5TDHCSM.jpg",
+      "local_relative_path": "data/external/plantdoc/train/Tomato mold leaf/black%20leaf%20mold%20%283%29.JPG_itok=u5TDHCSM__0a97ef52.jpg",
+      "git_blob_sha1": "0a97ef529ebeabb75933ed904561ffd6e56a7655",
+      "file_sha256": "60979ca4de88782d17424fd35b7db021b4f3a15fbdb2e853acd2fff5a2b26fef"
+    },
+    {
+      "original_repo_path": "train/Tomato mold leaf/black%20leaf%20mold%20%284%29.JPG?itok=DIIUw9JU.jpg",
+      "local_relative_path": "data/external/plantdoc/train/Tomato mold leaf/black%20leaf%20mold%20%284%29.JPG_itok=DIIUw9JU__06ac43ab.jpg",
+      "git_blob_sha1": "06ac43abd36689bf4a3c24e8a40e04a60c2c971a",
+      "file_sha256": "9842b35b7947f1baf3f83dffad190623eee14370e1096da7635bc5025d835eba"
+    },
+    {
+      "original_repo_path": "train/Tomato mold leaf/latest?cb=20100723105221.jpg",
+      "local_relative_path": "data/external/plantdoc/train/Tomato mold leaf/latest_cb=20100723105221__5a66a797.jpg",
+      "git_blob_sha1": "5a66a797b052f55c37bcf33acf153068a3daeced",
+      "file_sha256": "7d3ed42716ff74a095ae06f4883e7005181da08a413eae0a94aadf4bc0324f6d"
+    },
+    {
+      "original_repo_path": "train/Tomato mold leaf/tomato-leaf-mold-infection-on-a-leaf-top-and-underside-picture-id81781575?s=612x612.jpg",
+      "local_relative_path": "data/external/plantdoc/train/Tomato mold leaf/tomato-leaf-mold-infection-on-a-leaf-top-and-underside-picture-id81781575_s=612x__6124a75d.jpg",
+      "git_blob_sha1": "6124a75d044a2bb3e7cc9bfe6111a6b07338a4c0",
+      "file_sha256": "bbb2ec3496b2433272adb4b62518f2907d2247b1a8d130a056155867c936123b"
+    },
+    {
+      "original_repo_path": "train/Tomato mold leaf/tomato_plants_1_original.JPG?1407178095.jpg",
+      "local_relative_path": "data/external/plantdoc/train/Tomato mold leaf/tomato_plants_1_original.JPG_1407178095__d8215f30.jpg",
+      "git_blob_sha1": "d8215f30d92752623ab57d604df870581e8d8b35",
+      "file_sha256": "d78bd086224aaca5a9f1862d8496177888cae14ce27dd42b4aaf83a0cfae4794"
+    }
+  ]
+}

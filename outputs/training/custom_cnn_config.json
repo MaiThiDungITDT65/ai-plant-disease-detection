@@ -1,0 +1,85 @@
+{
+  "run_name": "custom_cnn",
+  "model_name": "custom_cnn",
+  "stage": "scratch",
+  "cli_command": "python train.py --model custom_cnn --stage scratch --epochs 15 --batch-size 32 --num-workers 2 --threads 8 --learning-rate 0.001 --weight-decay 0.0001 --patience 4 --seed 42",
+  "device": "cpu",
+  "cpu_threads": 8,
+  "num_workers": 2,
+  "batch_size": 32,
+  "epochs_budget": 15,
+  "backbone_lr": 0.001,
+  "classifier_lr": 0.001,
+  "weight_decay": 0.0001,
+  "patience": 4,
+  "min_delta": 0.001,
+  "lr_scheduler": "ReduceLROnPlateau(mode='max', factor=0.5, patience=1)",
+  "loss_function": "Weighted CrossEntropyLoss(reduction='mean') aggregated with exact batch weight sums",
+  "seed": 42,
+  "init_from": null,
+  "architecture_metadata": {
+    "architecture": "custom_cnn",
+    "input_shape": [
+      3,
+      160,
+      160
+    ],
+    "output_shape": [
+      10
+    ],
+    "gradcam_target_layer": "block4",
+    "layers": [
+      "block1: Conv2d(3->32, 3x3, pad=1, no_bias) + BatchNorm2d(32) + ReLU + MaxPool2d(2)",
+      "block2: Conv2d(32->64, 3x3, pad=1, no_bias) + BatchNorm2d(64) + ReLU + MaxPool2d(2)",
+      "block3: Conv2d(64->128, 3x3, pad=1, no_bias) + BatchNorm2d(128) + ReLU + MaxPool2d(2)",
+      "block4: Conv2d(128->256, 3x3, pad=1, no_bias) + BatchNorm2d(256) + ReLU",
+      "pool: AdaptiveAvgPool2d((1, 1))",
+      "classifier: Flatten + Dropout(p=0.3) + Linear(256->10)"
+    ],
+    "total_params": 391466,
+    "trainable_params": 391466,
+    "frozen_params": 0
+  },
+  "normalization": {
+    "source": "train_only_rgb_stats",
+    "mean": [
+      0.449731,
+      0.465768,
+      0.400526
+    ],
+    "std": [
+      0.184137,
+      0.16298,
+      0.199935
+    ]
+  },
+  "manifest_checksums": {
+    "class_mapping.json": "ef54117848f22c514b13da50028a10fa247b6e1231386d9cd784af1a349ba8fe",
+    "train.csv": "fbc50c0b68f994abfa5e06c75de304a8f05643b23375f8be55f421e89892115e",
+    "val.csv": "aef760994215a8e386386f20a92ea5dd75f940df663502043f40de426b62b99c",
+    "test.csv": "aba8da249e756a2a5f1a71854752ddc94d299bb824309aff244bc82eacbecebe"
+  },
+  "started_at_utc": "2026-12-14T06:38:21.522070+00:00",
+  "completed_summary": {
+    "run_name": "custom_cnn",
+    "model_name": "custom_cnn",
+    "stage": "scratch",
+    "completed_epochs": 15,
+    "early_stopped": false,
+    "best_epoch": 15,
+    "best_val_macro_f1": 0.959528,
+    "best_val_loss": 0.148408,
+    "best_val_metrics": {
+      "loss": 0.148408,
+      "accuracy": 0.967327,
+      "macro_precision": 0.958965,
+      "macro_recall": 0.962352,
+      "macro_f1": 0.959528,
+      "weighted_f1": 0.967392
+    },
+    "total_duration_s": 2281.99,
+    "best_checkpoint_path": "models/custom_cnn_best.pt",
+    "best_checkpoint_size_mb": 1.5077,
+    "history_csv_path": "outputs/training/custom_cnn_history.csv"
+  }
+}

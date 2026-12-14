@@ -1,0 +1,681 @@
+{
+  "architecture": "custom_cnn",
+  "checkpoint_path": "models/custom_cnn_best.pt",
+  "checkpoint_sha256": "1b55ec1e745bc9e764fb27bf36947a6c8ae8b51f175063d55063f7847b350127",
+  "checkpoint_size_mb": 1.5077,
+  "parameter_counts": {
+    "total_params": 391466,
+    "trainable_params": 391466,
+    "frozen_params": 0
+  },
+  "input_size": 160,
+  "training_stage": "scratch",
+  "best_epoch": 15,
+  "evaluated_split": "test",
+  "n_test": 2723,
+  "total_correct": 2634,
+  "total_incorrect": 89,
+  "test_metrics": {
+    "accuracy": 0.967315,
+    "macro_precision": 0.957775,
+    "macro_recall": 0.963158,
+    "macro_f1": 0.95979,
+    "weighted_f1": 0.96739,
+    "top3_accuracy": 0.998531,
+    "unweighted_cross_entropy_nll": 0.110072,
+    "weighted_cross_entropy": 0.125675
+  },
+  "per_class_metrics": [
+    {
+      "class_index": 0,
+      "raw_dir_name": "Tomato___Bacterial_spot",
+      "canonical_label_en": "Bacterial Spot",
+      "display_label_vi": "Đốm vi khuẩn",
+      "precision": 0.993631,
+      "recall": 0.975,
+      "f1_score": 0.984227,
+      "support": 320,
+      "predicted_count": 314
+    },
+    {
+      "class_index": 1,
+      "raw_dir_name": "Tomato___Early_blight",
+      "canonical_label_en": "Early Blight",
+      "display_label_vi": "Bệnh cháy lá sớm",
+      "precision": 0.836364,
+      "recall": 0.932432,
+      "f1_score": 0.881789,
+      "support": 148,
+      "predicted_count": 165
+    },
+    {
+      "class_index": 2,
+      "raw_dir_name": "Tomato___Late_blight",
+      "canonical_label_en": "Late Blight",
+      "display_label_vi": "Bệnh mốc sương",
+      "precision": 0.948339,
+      "recall": 0.901754,
+      "f1_score": 0.92446,
+      "support": 285,
+      "predicted_count": 271
+    },
+    {
+      "class_index": 3,
+      "raw_dir_name": "Tomato___Leaf_Mold",
+      "canonical_label_en": "Leaf Mold",
+      "display_label_vi": "Bệnh mốc lá",
+      "precision": 0.941176,
+      "recall": 1.0,
+      "f1_score": 0.969697,
+      "support": 144,
+      "predicted_count": 153
+    },
+    {
+      "class_index": 4,
+      "raw_dir_name": "Tomato___Septoria_leaf_spot",
+      "canonical_label_en": "Septoria Leaf Spot",
+      "display_label_vi": "Đốm lá Septoria",
+      "precision": 1.0,
+      "recall": 0.932075,
+      "f1_score": 0.964844,
+      "support": 265,
+      "predicted_count": 247
+    },
+    {
+      "class_index": 5,
+      "raw_dir_name": "Tomato___Spider_mites Two-spotted_spider_mite",
+      "canonical_label_en": "Spider Mites",
+      "display_label_vi": "Tổn thương do nhện đỏ",
+      "precision": 0.942748,
+      "recall": 0.980159,
+      "f1_score": 0.961089,
+      "support": 252,
+      "predicted_count": 262
+    },
+    {
+      "class_index": 6,
+      "raw_dir_name": "Tomato___Target_Spot",
+      "canonical_label_en": "Target Spot",
+      "display_label_vi": "Bệnh đốm vòng",
+      "precision": 0.970149,
+      "recall": 0.919811,
+      "f1_score": 0.94431,
+      "support": 212,
+      "predicted_count": 201
+    },
+    {
+      "class_index": 7,
+      "raw_dir_name": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "canonical_label_en": "Tomato Yellow Leaf Curl Virus",
+      "display_label_vi": "Virus xoăn vàng lá cà chua",
+      "precision": 0.984049,
+      "recall": 0.998755,
+      "f1_score": 0.991347,
+      "support": 803,
+      "predicted_count": 815
+    },
+    {
+      "class_index": 8,
+      "raw_dir_name": "Tomato___Tomato_mosaic_virus",
+      "canonical_label_en": "Tomato Mosaic Virus",
+      "display_label_vi": "Virus khảm cà chua",
+      "precision": 0.965517,
+      "recall": 1.0,
+      "f1_score": 0.982456,
+      "support": 56,
+      "predicted_count": 58
+    },
+    {
+      "class_index": 9,
+      "raw_dir_name": "Tomato___healthy",
+      "canonical_label_en": "Healthy",
+      "display_label_vi": "Lá khỏe mạnh",
+      "precision": 0.995781,
+      "recall": 0.991597,
+      "f1_score": 0.993684,
+      "support": 238,
+      "predicted_count": 237
+    }
+  ],
+  "confusion_matrix_raw": [
+    [
+      312,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      6,
+      0,
+      0
+    ],
+    [
+      1,
+      138,
+      5,
+      0,
+      0,
+      0,
+      3,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      19,
+      257,
+      3,
+      0,
+      0,
+      0,
+      5,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      144,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      4,
+      8,
+      5,
+      247,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      247,
+      3,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      2,
+      0,
+      0,
+      0,
+      13,
+      195,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      802,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      56,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      236
+    ]
+  ],
+  "confusion_matrix_normalized": [
+    [
+      0.975,
+      0.003125,
+      0.003125,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.01875,
+      0.0,
+      0.0
+    ],
+    [
+      0.006757,
+      0.932432,
+      0.033784,
+      0.0,
+      0.0,
+      0.0,
+      0.02027,
+      0.006757,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.066667,
+      0.901754,
+      0.010526,
+      0.0,
+      0.0,
+      0.0,
+      0.017544,
+      0.0,
+      0.003509
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.015094,
+      0.030189,
+      0.018868,
+      0.932075,
+      0.0,
+      0.0,
+      0.0,
+      0.003774,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.003968,
+      0.0,
+      0.980159,
+      0.011905,
+      0.003968,
+      0.0,
+      0.0
+    ],
+    [
+      0.004717,
+      0.009434,
+      0.0,
+      0.0,
+      0.0,
+      0.061321,
+      0.919811,
+      0.0,
+      0.004717,
+      0.0
+    ],
+    [
+      0.0,
+      0.001245,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.998755,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.008403,
+      0.0,
+      0.0,
+      0.0,
+      0.991597
+    ]
+  ],
+  "top_confusion_pairs": [
+    {
+      "true_class_index": 2,
+      "true_label_en": "Late Blight",
+      "true_label_vi": "Bệnh mốc sương",
+      "pred_class_index": 1,
+      "pred_label_en": "Early Blight",
+      "pred_label_vi": "Bệnh cháy lá sớm",
+      "count": 19
+    },
+    {
+      "true_class_index": 6,
+      "true_label_en": "Target Spot",
+      "true_label_vi": "Bệnh đốm vòng",
+      "pred_class_index": 5,
+      "pred_label_en": "Spider Mites",
+      "pred_label_vi": "Tổn thương do nhện đỏ",
+      "count": 13
+    },
+    {
+      "true_class_index": 4,
+      "true_label_en": "Septoria Leaf Spot",
+      "true_label_vi": "Đốm lá Septoria",
+      "pred_class_index": 2,
+      "pred_label_en": "Late Blight",
+      "pred_label_vi": "Bệnh mốc sương",
+      "count": 8
+    },
+    {
+      "true_class_index": 0,
+      "true_label_en": "Bacterial Spot",
+      "true_label_vi": "Đốm vi khuẩn",
+      "pred_class_index": 7,
+      "pred_label_en": "Tomato Yellow Leaf Curl Virus",
+      "pred_label_vi": "Virus xoăn vàng lá cà chua",
+      "count": 6
+    },
+    {
+      "true_class_index": 1,
+      "true_label_en": "Early Blight",
+      "true_label_vi": "Bệnh cháy lá sớm",
+      "pred_class_index": 2,
+      "pred_label_en": "Late Blight",
+      "pred_label_vi": "Bệnh mốc sương",
+      "count": 5
+    },
+    {
+      "true_class_index": 2,
+      "true_label_en": "Late Blight",
+      "true_label_vi": "Bệnh mốc sương",
+      "pred_class_index": 7,
+      "pred_label_en": "Tomato Yellow Leaf Curl Virus",
+      "pred_label_vi": "Virus xoăn vàng lá cà chua",
+      "count": 5
+    },
+    {
+      "true_class_index": 4,
+      "true_label_en": "Septoria Leaf Spot",
+      "true_label_vi": "Đốm lá Septoria",
+      "pred_class_index": 3,
+      "pred_label_en": "Leaf Mold",
+      "pred_label_vi": "Bệnh mốc lá",
+      "count": 5
+    },
+    {
+      "true_class_index": 4,
+      "true_label_en": "Septoria Leaf Spot",
+      "true_label_vi": "Đốm lá Septoria",
+      "pred_class_index": 1,
+      "pred_label_en": "Early Blight",
+      "pred_label_vi": "Bệnh cháy lá sớm",
+      "count": 4
+    },
+    {
+      "true_class_index": 1,
+      "true_label_en": "Early Blight",
+      "true_label_vi": "Bệnh cháy lá sớm",
+      "pred_class_index": 6,
+      "pred_label_en": "Target Spot",
+      "pred_label_vi": "Bệnh đốm vòng",
+      "count": 3
+    },
+    {
+      "true_class_index": 2,
+      "true_label_en": "Late Blight",
+      "true_label_vi": "Bệnh mốc sương",
+      "pred_class_index": 3,
+      "pred_label_en": "Leaf Mold",
+      "pred_label_vi": "Bệnh mốc lá",
+      "count": 3
+    },
+    {
+      "true_class_index": 5,
+      "true_label_en": "Spider Mites",
+      "true_label_vi": "Tổn thương do nhện đỏ",
+      "pred_class_index": 6,
+      "pred_label_en": "Target Spot",
+      "pred_label_vi": "Bệnh đốm vòng",
+      "count": 3
+    },
+    {
+      "true_class_index": 6,
+      "true_label_en": "Target Spot",
+      "true_label_vi": "Bệnh đốm vòng",
+      "pred_class_index": 1,
+      "pred_label_en": "Early Blight",
+      "pred_label_vi": "Bệnh cháy lá sớm",
+      "count": 2
+    },
+    {
+      "true_class_index": 9,
+      "true_label_en": "Healthy",
+      "true_label_vi": "Lá khỏe mạnh",
+      "pred_class_index": 5,
+      "pred_label_en": "Spider Mites",
+      "pred_label_vi": "Tổn thương do nhện đỏ",
+      "count": 2
+    },
+    {
+      "true_class_index": 0,
+      "true_label_en": "Bacterial Spot",
+      "true_label_vi": "Đốm vi khuẩn",
+      "pred_class_index": 1,
+      "pred_label_en": "Early Blight",
+      "pred_label_vi": "Bệnh cháy lá sớm",
+      "count": 1
+    },
+    {
+      "true_class_index": 0,
+      "true_label_en": "Bacterial Spot",
+      "true_label_vi": "Đốm vi khuẩn",
+      "pred_class_index": 2,
+      "pred_label_en": "Late Blight",
+      "pred_label_vi": "Bệnh mốc sương",
+      "count": 1
+    }
+  ],
+  "calibration": {
+    "num_bins": 15,
+    "n_samples": 2723,
+    "ece": 0.021394,
+    "mean_top1_score_all": 0.94609,
+    "mean_top1_score_correct": 0.955251,
+    "mean_top1_score_incorrect": 0.674961,
+    "bins": [
+      {
+        "bin_index": 0,
+        "bin_lower": 0.0,
+        "bin_upper": 0.066667,
+        "bin_midpoint": 0.033333,
+        "count": 0,
+        "accuracy": null,
+        "mean_score": null,
+        "abs_gap": null
+      },
+      {
+        "bin_index": 1,
+        "bin_lower": 0.066667,
+        "bin_upper": 0.133333,
+        "bin_midpoint": 0.1,
+        "count": 0,
+        "accuracy": null,
+        "mean_score": null,
+        "abs_gap": null
+      },
+      {
+        "bin_index": 2,
+        "bin_lower": 0.133333,
+        "bin_upper": 0.2,
+        "bin_midpoint": 0.166667,
+        "count": 0,
+        "accuracy": null,
+        "mean_score": null,
+        "abs_gap": null
+      },
+      {
+        "bin_index": 3,
+        "bin_lower": 0.2,
+        "bin_upper": 0.266667,
+        "bin_midpoint": 0.233333,
+        "count": 1,
+        "accuracy": 0.0,
+        "mean_score": 0.228853,
+        "abs_gap": 0.228853
+      },
+      {
+        "bin_index": 4,
+        "bin_lower": 0.266667,
+        "bin_upper": 0.333333,
+        "bin_midpoint": 0.3,
+        "count": 0,
+        "accuracy": null,
+        "mean_score": null,
+        "abs_gap": null
+      },
+      {
+        "bin_index": 5,
+        "bin_lower": 0.333333,
+        "bin_upper": 0.4,
+        "bin_midpoint": 0.366667,
+        "count": 4,
+        "accuracy": 0.75,
+        "mean_score": 0.369316,
+        "abs_gap": 0.380684
+      },
+      {
+        "bin_index": 6,
+        "bin_lower": 0.4,
+        "bin_upper": 0.466667,
+        "bin_midpoint": 0.433333,
+        "count": 17,
+        "accuracy": 0.470588,
+        "mean_score": 0.440383,
+        "abs_gap": 0.030205
+      },
+      {
+        "bin_index": 7,
+        "bin_lower": 0.466667,
+        "bin_upper": 0.533333,
+        "bin_midpoint": 0.5,
+        "count": 29,
+        "accuracy": 0.517241,
+        "mean_score": 0.509966,
+        "abs_gap": 0.007275
+      },
+      {
+        "bin_index": 8,
+        "bin_lower": 0.533333,
+        "bin_upper": 0.6,
+        "bin_midpoint": 0.566667,
+        "count": 39,
+        "accuracy": 0.769231,
+        "mean_score": 0.572152,
+        "abs_gap": 0.197079
+      },
+      {
+        "bin_index": 9,
+        "bin_lower": 0.6,
+        "bin_upper": 0.666667,
+        "bin_midpoint": 0.633333,
+        "count": 43,
+        "accuracy": 0.697674,
+        "mean_score": 0.636851,
+        "abs_gap": 0.060824
+      },
+      {
+        "bin_index": 10,
+        "bin_lower": 0.666667,
+        "bin_upper": 0.733333,
+        "bin_midpoint": 0.7,
+        "count": 42,
+        "accuracy": 0.809524,
+        "mean_score": 0.697229,
+        "abs_gap": 0.112295
+      },
+      {
+        "bin_index": 11,
+        "bin_lower": 0.733333,
+        "bin_upper": 0.8,
+        "bin_midpoint": 0.766667,
+        "count": 78,
+        "accuracy": 0.884615,
+        "mean_score": 0.771534,
+        "abs_gap": 0.113081
+      },
+      {
+        "bin_index": 12,
+        "bin_lower": 0.8,
+        "bin_upper": 0.866667,
+        "bin_midpoint": 0.833333,
+        "count": 98,
+        "accuracy": 0.897959,
+        "mean_score": 0.835357,
+        "abs_gap": 0.062602
+      },
+      {
+        "bin_index": 13,
+        "bin_lower": 0.866667,
+        "bin_upper": 0.933333,
+        "bin_midpoint": 0.9,
+        "count": 200,
+        "accuracy": 0.97,
+        "mean_score": 0.903948,
+        "abs_gap": 0.066052
+      },
+      {
+        "bin_index": 14,
+        "bin_lower": 0.933333,
+        "bin_upper": 1.0,
+        "bin_midpoint": 0.966667,
+        "count": 2172,
+        "accuracy": 0.995856,
+        "mean_score": 0.990057,
+        "abs_gap": 0.005799
+      }
+    ]
+  }
+}

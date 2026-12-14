@@ -1,0 +1,461 @@
+{
+  "generated_at_utc": "2026-12-14T14:01:19.867096+00:00",
+  "random_seed": 42,
+  "raw_total_images": 746,
+  "readable_images": 746,
+  "unreadable_images": 0,
+  "plantvillage_exact_overlaps": 0,
+  "plantvillage_near_dup_strict_overlaps": 0,
+  "plantvillage_near_dup_phash_le6_candidates": 1,
+  "conflicting_label_exact_duplicates_removed": 4,
+  "same_label_exact_duplicates_within_split_removed": 2,
+  "exact_duplicates_crossing_official_test_removed": 2,
+  "near_duplicates_crossing_official_test_removed": 2,
+  "accepted_near_duplicate_edges_within_plantdoc": 18,
+  "ambiguous_phash_le6_pairs_within_plantdoc": 19,
+  "clean_retained_total": 736,
+  "total_unified_groups_retained": 720,
+  "splits": {
+    "external_train": {
+      "count": 534,
+      "unified_groups": 520
+    },
+    "external_val": {
+      "count": 134,
+      "unified_groups": 132
+    },
+    "external_test": {
+      "count": 68,
+      "unified_groups": 68
+    }
+  },
+  "integrity_checks": {
+    "sample_id_overlaps": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "relative_path_overlaps": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "file_sha256_overlaps": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "pixel_hash_overlaps": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "ext_group_id_overlaps": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "accepted_near_duplicate_cross_split_edges": 0
+  },
+  "checksums_sha256": {
+    "external_plantdoc_class_mapping.json": "2af942978e29d9c0cbc10b70bf742398e7caf68cb21bda18ae90ed7646abf636",
+    "external_plantdoc_manifest.csv": "72f5f4cb46bdb65daffabd8bb196e134fb43890722e5b53f8c0f593814606be1",
+    "external_plantdoc_train.csv": "92de2232a56b23d71476ffab4b1cba4c975f44fe3f75c8edd2396938e1abdb6a",
+    "external_plantdoc_val.csv": "65026e5007ed98ac255e545974146303517fe8eca6b0a6a404de1933ce093e3f",
+    "external_plantdoc_test.csv": "9f31b804cd10fe69ae6474d85571a6f8c2e664501b16cd77e93fccda97b001df"
+  },
+  "per_class_summary": [
+    {
+      "class_index": 0,
+      "external_folder_name": "Tomato leaf bacterial spot",
+      "canonical_label_en": "Bacterial Spot",
+      "display_label_vi": "Đốm vi khuẩn",
+      "official_train_raw": 101,
+      "official_test_raw": 9,
+      "external_train_clean": 81,
+      "external_val_clean": 19,
+      "external_test_clean": 8
+    },
+    {
+      "class_index": 1,
+      "external_folder_name": "Tomato Early blight leaf",
+      "canonical_label_en": "Early Blight",
+      "display_label_vi": "Bệnh cháy lá sớm",
+      "official_train_raw": 79,
+      "official_test_raw": 9,
+      "external_train_clean": 63,
+      "external_val_clean": 16,
+      "external_test_clean": 9
+    },
+    {
+      "class_index": 2,
+      "external_folder_name": "Tomato leaf late blight",
+      "canonical_label_en": "Late Blight",
+      "display_label_vi": "Bệnh mốc sương",
+      "official_train_raw": 101,
+      "official_test_raw": 10,
+      "external_train_clean": 79,
+      "external_val_clean": 20,
+      "external_test_clean": 10
+    },
+    {
+      "class_index": 3,
+      "external_folder_name": "Tomato mold leaf",
+      "canonical_label_en": "Leaf Mold",
+      "display_label_vi": "Bệnh mốc lá",
+      "official_train_raw": 85,
+      "official_test_raw": 6,
+      "external_train_clean": 67,
+      "external_val_clean": 17,
+      "external_test_clean": 6
+    },
+    {
+      "class_index": 4,
+      "external_folder_name": "Tomato Septoria leaf spot",
+      "canonical_label_en": "Septoria Leaf Spot",
+      "display_label_vi": "Đốm lá Septoria",
+      "official_train_raw": 140,
+      "official_test_raw": 11,
+      "external_train_clean": 109,
+      "external_val_clean": 28,
+      "external_test_clean": 11
+    },
+    {
+      "class_index": 5,
+      "external_folder_name": "Tomato two spotted spider mites leaf",
+      "canonical_label_en": "Spider Mites",
+      "display_label_vi": "Tổn thương do nhện đỏ",
+      "official_train_raw": 2,
+      "official_test_raw": 0,
+      "external_train_clean": 1,
+      "external_val_clean": 1,
+      "external_test_clean": 0
+    },
+    {
+      "class_index": 6,
+      "external_folder_name": null,
+      "canonical_label_en": "Target Spot",
+      "display_label_vi": "Bệnh đốm vòng",
+      "official_train_raw": 0,
+      "official_test_raw": 0,
+      "external_train_clean": 0,
+      "external_val_clean": 0,
+      "external_test_clean": 0
+    },
+    {
+      "class_index": 7,
+      "external_folder_name": "Tomato leaf yellow virus",
+      "canonical_label_en": "Tomato Yellow Leaf Curl Virus",
+      "display_label_vi": "Virus xoăn vàng lá cà chua",
+      "official_train_raw": 70,
+      "official_test_raw": 6,
+      "external_train_clean": 55,
+      "external_val_clean": 13,
+      "external_test_clean": 6
+    },
+    {
+      "class_index": 8,
+      "external_folder_name": "Tomato leaf mosaic virus",
+      "canonical_label_en": "Tomato Mosaic Virus",
+      "display_label_vi": "Virus khảm cà chua",
+      "official_train_raw": 44,
+      "official_test_raw": 10,
+      "external_train_clean": 35,
+      "external_val_clean": 9,
+      "external_test_clean": 10
+    },
+    {
+      "class_index": 9,
+      "external_folder_name": "Tomato leaf",
+      "canonical_label_en": "Healthy",
+      "display_label_vi": "Lá khỏe mạnh",
+      "official_train_raw": 55,
+      "official_test_raw": 8,
+      "external_train_clean": 44,
+      "external_val_clean": 11,
+      "external_test_clean": 8
+    }
+  ],
+  "image_characteristics_retained": {
+    "width_min": 115,
+    "width_median": 640.0,
+    "width_max": 6000,
+    "height_min": 69,
+    "height_median": 571.5,
+    "height_max": 6000,
+    "aspect_ratio_min": 0.4767,
+    "aspect_ratio_median": 1.3333,
+    "aspect_ratio_max": 2.8504,
+    "file_size_kb_median": 104.11,
+    "file_size_kb_max": 5690.43,
+    "exceeds_ui_10mb_count": 0,
+    "exceeds_ui_25mp_count": 0,
+    "formats": {
+      "JPEG": 735,
+      "PNG": 1
+    },
+    "color_modes": {
+      "RGB": 735,
+      "RGBA": 1
+    }
+  },
+  "plantvillage_near_overlap_pairs": [],
+  "exact_duplicate_clusters_sample": [
+    {
+      "pixel_hash": "82c8b136b8001c2514fc186cc10712f7135faf89d7d43c49f3928f30bc47280f",
+      "type": "same_label",
+      "kept_sample_id": "EXT_PD_0237",
+      "removed_sample_ids": [
+        "EXT_PD_0255"
+      ]
+    },
+    {
+      "pixel_hash": "a83a7cf21f6e0c23399117a53c7c3c3b2de774b8bf417ace02115a2fe20b5f39",
+      "type": "conflicting_label",
+      "sample_ids": [
+        "EXT_PD_0427",
+        "EXT_PD_0535"
+      ],
+      "classes": [
+        3,
+        7
+      ]
+    },
+    {
+      "pixel_hash": "3833455ba9dde5f8b75769c4ff68ec49b38412739185318e70fc41202dca3e0a",
+      "type": "same_label",
+      "kept_sample_id": "EXT_PD_0729",
+      "removed_sample_ids": [
+        "EXT_PD_0438"
+      ]
+    },
+    {
+      "pixel_hash": "0c4bd829bc90e5bc0d69128ebf78553584f7ed296867e284faad28ad365020c2",
+      "type": "same_label",
+      "kept_sample_id": "EXT_PD_0744",
+      "removed_sample_ids": [
+        "EXT_PD_0583"
+      ]
+    },
+    {
+      "pixel_hash": "88fff1dea3ec841fedc4627de360c74ad2d712724c594fc9ed57db601b839aea",
+      "type": "same_label",
+      "kept_sample_id": "EXT_PD_0586",
+      "removed_sample_ids": [
+        "EXT_PD_0675"
+      ]
+    },
+    {
+      "pixel_hash": "2c6e36b745ce86fb2bb03b2ab1ecf7ba02df95238c285d006ccb8a24f97bb683",
+      "type": "conflicting_label",
+      "sample_ids": [
+        "EXT_PD_0668",
+        "EXT_PD_0703"
+      ],
+      "classes": [
+        0,
+        4
+      ]
+    }
+  ],
+  "near_duplicate_edges": [
+    {
+      "sample_a": "EXT_PD_0010",
+      "sample_b": "EXT_PD_0035",
+      "split_a": "train",
+      "split_b": "train",
+      "class_a": 1,
+      "class_b": 1,
+      "phash_dist": 4,
+      "dhash_dist": 1,
+      "cross_official_split": false
+    },
+    {
+      "sample_a": "EXT_PD_0015",
+      "sample_b": "EXT_PD_0570",
+      "split_a": "train",
+      "split_b": "train",
+      "class_a": 1,
+      "class_b": 4,
+      "phash_dist": 0,
+      "dhash_dist": 0,
+      "cross_official_split": false
+    },
+    {
+      "sample_a": "EXT_PD_0018",
+      "sample_b": "EXT_PD_0073",
+      "split_a": "train",
+      "split_b": "train",
+      "class_a": 1,
+      "class_b": 1,
+      "phash_dist": 4,
+      "dhash_dist": 3,
+      "cross_official_split": false
+    },
+    {
+      "sample_a": "EXT_PD_0026",
+      "sample_b": "EXT_PD_0036",
+      "split_a": "train",
+      "split_b": "train",
+      "class_a": 1,
+      "class_b": 1,
+      "phash_dist": 0,
+      "dhash_dist": 0,
+      "cross_official_split": false
+    },
+    {
+      "sample_a": "EXT_PD_0049",
+      "sample_b": "EXT_PD_0077",
+      "split_a": "train",
+      "split_b": "train",
+      "class_a": 1,
+      "class_b": 1,
+      "phash_dist": 0,
+      "dhash_dist": 0,
+      "cross_official_split": false
+    },
+    {
+      "sample_a": "EXT_PD_0055",
+      "sample_b": "EXT_PD_0594",
+      "split_a": "train",
+      "split_b": "train",
+      "class_a": 1,
+      "class_b": 4,
+      "phash_dist": 0,
+      "dhash_dist": 0,
+      "cross_official_split": false
+    },
+    {
+      "sample_a": "EXT_PD_0058",
+      "sample_b": "EXT_PD_0332",
+      "split_a": "train",
+      "split_b": "train",
+      "class_a": 1,
+      "class_b": 2,
+      "phash_dist": 0,
+      "dhash_dist": 1,
+      "cross_official_split": false
+    },
+    {
+      "sample_a": "EXT_PD_0164",
+      "sample_b": "EXT_PD_0696",
+      "split_a": "train",
+      "split_b": "test",
+      "class_a": 0,
+      "class_b": 0,
+      "phash_dist": 0,
+      "dhash_dist": 0,
+      "cross_official_split": true
+    },
+    {
+      "sample_a": "EXT_PD_0189",
+      "sample_b": "EXT_PD_0190",
+      "split_a": "train",
+      "split_b": "train",
+      "class_a": 0,
+      "class_b": 0,
+      "phash_dist": 0,
+      "dhash_dist": 0,
+      "cross_official_split": false
+    },
+    {
+      "sample_a": "EXT_PD_0199",
+      "sample_b": "EXT_PD_0597",
+      "split_a": "train",
+      "split_b": "train",
+      "class_a": 0,
+      "class_b": 4,
+      "phash_dist": 0,
+      "dhash_dist": 2,
+      "cross_official_split": false
+    },
+    {
+      "sample_a": "EXT_PD_0222",
+      "sample_b": "EXT_PD_0640",
+      "split_a": "train",
+      "split_b": "train",
+      "class_a": 0,
+      "class_b": 4,
+      "phash_dist": 0,
+      "dhash_dist": 0,
+      "cross_official_split": false
+    },
+    {
+      "sample_a": "EXT_PD_0242",
+      "sample_b": "EXT_PD_0290",
+      "split_a": "train",
+      "split_b": "train",
+      "class_a": 2,
+      "class_b": 2,
+      "phash_dist": 0,
+      "dhash_dist": 0,
+      "cross_official_split": false
+    },
+    {
+      "sample_a": "EXT_PD_0271",
+      "sample_b": "EXT_PD_0705",
+      "split_a": "train",
+      "split_b": "test",
+      "class_a": 2,
+      "class_b": 2,
+      "phash_dist": 0,
+      "dhash_dist": 0,
+      "cross_official_split": true
+    },
+    {
+      "sample_a": "EXT_PD_0307",
+      "sample_b": "EXT_PD_0335",
+      "split_a": "train",
+      "split_b": "train",
+      "class_a": 2,
+      "class_b": 2,
+      "phash_dist": 0,
+      "dhash_dist": 0,
+      "cross_official_split": false
+    },
+    {
+      "sample_a": "EXT_PD_0342",
+      "sample_b": "EXT_PD_0434",
+      "split_a": "train",
+      "split_b": "train",
+      "class_a": 8,
+      "class_b": 7,
+      "phash_dist": 2,
+      "dhash_dist": 0,
+      "cross_official_split": false
+    },
+    {
+      "sample_a": "EXT_PD_0421",
+      "sample_b": "EXT_PD_0447",
+      "split_a": "train",
+      "split_b": "train",
+      "class_a": 7,
+      "class_b": 7,
+      "phash_dist": 2,
+      "dhash_dist": 0,
+      "cross_official_split": false
+    },
+    {
+      "sample_a": "EXT_PD_0562",
+      "sample_b": "EXT_PD_0584",
+      "split_a": "train",
+      "split_b": "train",
+      "class_a": 4,
+      "class_b": 4,
+      "phash_dist": 0,
+      "dhash_dist": 0,
+      "cross_official_split": false
+    },
+    {
+      "sample_a": "EXT_PD_0616",
+      "sample_b": "EXT_PD_0670",
+      "split_a": "train",
+      "split_b": "train",
+      "class_a": 4,
+      "class_b": 4,
+      "phash_dist": 2,
+      "dhash_dist": 0,
+      "cross_official_split": false
+    }
+  ]
+}

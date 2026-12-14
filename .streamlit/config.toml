@@ -1,0 +1,34 @@
+[theme]
+base = "light"
+primaryColor = "#14532D"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F0FDF4"
+textColor = "#0F172A"
+borderColor = "#E2E8F0"
+baseRadius = "0.5rem"
+chartCategoricalColors = [
+    "#14532D",
+    "#16A34A",
+    "#15803D",
+    "#22C55E",
+    "#0D9488",
+    "#B45309",
+    "#64748B",
+    "#047857",
+    "#65A30D",
+    "#475569",
+]
+
+[theme.sidebar]
+backgroundColor = "#F0FDF4"
+secondaryBackgroundColor = "#FFFFFF"
+borderColor = "#DCFCE7"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+address = "127.0.0.1"
+port = 8501
+headless = true
+maxUploadSize = 10

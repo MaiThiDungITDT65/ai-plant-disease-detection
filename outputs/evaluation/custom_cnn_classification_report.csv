@@ -1,0 +1,11 @@
+class_index,raw_dir_name,canonical_label_en,display_label_vi,precision,recall,f1_score,support,predicted_count
+0,Tomato___Bacterial_spot,Bacterial Spot,Đốm vi khuẩn,0.993631,0.975,0.984227,320,314
+1,Tomato___Early_blight,Early Blight,Bệnh cháy lá sớm,0.836364,0.932432,0.881789,148,165
+2,Tomato___Late_blight,Late Blight,Bệnh mốc sương,0.948339,0.901754,0.92446,285,271
+3,Tomato___Leaf_Mold,Leaf Mold,Bệnh mốc lá,0.941176,1.0,0.969697,144,153
+4,Tomato___Septoria_leaf_spot,Septoria Leaf Spot,Đốm lá Septoria,1.0,0.932075,0.964844,265,247
+5,Tomato___Spider_mites Two-spotted_spider_mite,Spider Mites,Tổn thương do nhện đỏ,0.942748,0.980159,0.961089,252,262
+6,Tomato___Target_Spot,Target Spot,Bệnh đốm vòng,0.970149,0.919811,0.94431,212,201
+7,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,Virus xoăn vàng lá cà chua,0.984049,0.998755,0.991347,803,815
+8,Tomato___Tomato_mosaic_virus,Tomato Mosaic Virus,Virus khảm cà chua,0.965517,1.0,0.982456,56,58
+9,Tomato___healthy,Healthy,Lá khỏe mạnh,0.995781,0.991597,0.993684,238,237

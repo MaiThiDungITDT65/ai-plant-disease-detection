@@ -1,0 +1,32 @@
+{
+  "generated_at_utc": "2026-12-14T11:38:24.289455+00:00",
+  "note": "Retrospective comparison on frozen test benchmarks (V1 test results were already observed in Phase 4/6.5A).",
+  "plantvillage_test": {
+    "n_samples": 2723,
+    "n_groups": 1204,
+    "n_bootstrap": 5000,
+    "both_correct": 2620,
+    "v1_wrong_v2_right": 14,
+    "v1_right_v2_wrong": 52,
+    "both_wrong": 37,
+    "accuracy_diff_v2_minus_v1": -0.013955,
+    "bootstrap_95ci_diff": [
+      -0.020726,
+      -0.007521
+    ]
+  },
+  "plantdoc_test": {
+    "n_samples": 68,
+    "n_groups": 68,
+    "n_bootstrap": 5000,
+    "both_correct": 16,
+    "v1_wrong_v2_right": 18,
+    "v1_right_v2_wrong": 5,
+    "both_wrong": 29,
+    "accuracy_diff_v2_minus_v1": 0.191176,
+    "bootstrap_95ci_diff": [
+      0.058824,
+      0.323529
+    ]
+  }
+}

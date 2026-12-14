@@ -1,0 +1,113 @@
+{
+  "verified_at_utc": "2026-12-14T10:10:46.299819+00:00",
+  "target_layer": "backbone.features.12",
+  "checks": {
+    "hooks_left_on_target_layer": 0,
+    "invalid_target_class_raises_value_error": true,
+    "zero_map_handled_safely": true,
+    "model_weights_unchanged": true,
+    "no_parameter_grad_accumulation": true
+  },
+  "examples": [
+    {
+      "category": "correct_diseased",
+      "sample_id": "PV_TOM_00305",
+      "relative_path": "data/raw/color/Tomato___Bacterial_spot/2622ba72-7a9b-4aa6-98c8-c35f2f186476___GCREC_Bact.Sp 5569.JPG",
+      "true_label_en": "Bacterial Spot",
+      "predicted_label_en": "Bacterial Spot",
+      "is_correct": true,
+      "top1_score": 1.0,
+      "target_layer_name": "backbone.features.12",
+      "activation_shape": [
+        1,
+        576,
+        7,
+        7
+      ],
+      "gradients_finite": true,
+      "heatmap_finite": true,
+      "is_nonzero_map": true,
+      "heatmap_range": [
+        0.0,
+        1.0
+      ],
+      "prediction_unchanged": true,
+      "panel_path": "outputs/gradcam/gradcam_correct_diseased_PV_TOM_00305.png"
+    },
+    {
+      "category": "incorrect_prediction",
+      "sample_id": "PV_TOM_04731",
+      "relative_path": "data/raw/color/Tomato___Late_blight/d674cbf6-0cdc-407a-97ea-c3f53f2c51e4___GH_HL Leaf 170.JPG",
+      "true_label_en": "Late Blight",
+      "predicted_label_en": "Healthy",
+      "is_correct": false,
+      "top1_score": 0.999992,
+      "target_layer_name": "backbone.features.12",
+      "activation_shape": [
+        1,
+        576,
+        7,
+        7
+      ],
+      "gradients_finite": true,
+      "heatmap_finite": true,
+      "is_nonzero_map": true,
+      "heatmap_range": [
+        0.0,
+        1.0
+      ],
+      "prediction_unchanged": true,
+      "panel_path": "outputs/gradcam/gradcam_incorrect_prediction_PV_TOM_04731.png"
+    },
+    {
+      "category": "minority_mosaic_virus",
+      "sample_id": "PV_TOM_16224",
+      "relative_path": "data/raw/color/Tomato___Tomato_mosaic_virus/1170f108-86a3-4bc6-8a06-c82e55178f91___PSU_CG 2327.JPG",
+      "true_label_en": "Tomato Mosaic Virus",
+      "predicted_label_en": "Tomato Mosaic Virus",
+      "is_correct": true,
+      "top1_score": 1.0,
+      "target_layer_name": "backbone.features.12",
+      "activation_shape": [
+        1,
+        576,
+        7,
+        7
+      ],
+      "gradients_finite": true,
+      "heatmap_finite": true,
+      "is_nonzero_map": true,
+      "heatmap_range": [
+        0.0,
+        1.0
+      ],
+      "prediction_unchanged": true,
+      "panel_path": "outputs/gradcam/gradcam_minority_mosaic_virus_PV_TOM_16224.png"
+    },
+    {
+      "category": "correct_healthy",
+      "sample_id": "PV_TOM_16808",
+      "relative_path": "data/raw/color/Tomato___healthy/264a08a7-74a4-4492-aff1-8a3ab8b35c46___GH_HL Leaf 314.1.JPG",
+      "true_label_en": "Healthy",
+      "predicted_label_en": "Healthy",
+      "is_correct": true,
+      "top1_score": 1.0,
+      "target_layer_name": "backbone.features.12",
+      "activation_shape": [
+        1,
+        576,
+        7,
+        7
+      ],
+      "gradients_finite": true,
+      "heatmap_finite": true,
+      "is_nonzero_map": true,
+      "heatmap_range": [
+        0.0,
+        1.0
+      ],
+      "prediction_unchanged": true,
+      "panel_path": "outputs/gradcam/gradcam_correct_healthy_PV_TOM_16808.png"
+    }
+  ]
+}

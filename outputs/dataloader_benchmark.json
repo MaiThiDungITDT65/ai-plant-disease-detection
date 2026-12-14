@@ -1,0 +1,89 @@
+{
+  "smoke_checks": {
+    "train_len": 12699,
+    "val_len": 2724,
+    "test_len": 2723,
+    "custom_cnn_batch_shape": [
+      32,
+      3,
+      160,
+      160
+    ],
+    "custom_cnn_dtype": "torch.float32",
+    "mobilenet_batch_shape": [
+      32,
+      3,
+      224,
+      224
+    ],
+    "mobilenet_dtype": "torch.float32",
+    "labels_min_max": [
+      0,
+      9
+    ],
+    "eval_transform_deterministic": true,
+    "train_augmentation_stochastic": true,
+    "class_weights_shape": [
+      10
+    ],
+    "weighted_ce_loss_smoke_value": 2.302585
+  },
+  "dataloader_benchmarks": [
+    {
+      "config": "custom_cnn_train_160",
+      "image_size": 160,
+      "batch_size": 32,
+      "num_workers": 0,
+      "warmup_batches": 2,
+      "timed_batches": 20,
+      "avg_batch_ms": 113.61,
+      "throughput_img_per_s": 281.66,
+      "est_12699_epoch_dataloader_only_s": 45.09
+    },
+    {
+      "config": "custom_cnn_train_160",
+      "image_size": 160,
+      "batch_size": 32,
+      "num_workers": 2,
+      "warmup_batches": 2,
+      "timed_batches": 20,
+      "avg_batch_ms": 58.24,
+      "throughput_img_per_s": 549.41,
+      "est_12699_epoch_dataloader_only_s": 23.11
+    },
+    {
+      "config": "mobilenet_train_224",
+      "image_size": 224,
+      "batch_size": 32,
+      "num_workers": 0,
+      "warmup_batches": 2,
+      "timed_batches": 20,
+      "avg_batch_ms": 166.9,
+      "throughput_img_per_s": 191.73,
+      "est_12699_epoch_dataloader_only_s": 66.23
+    },
+    {
+      "config": "mobilenet_train_224",
+      "image_size": 224,
+      "batch_size": 32,
+      "num_workers": 2,
+      "warmup_batches": 2,
+      "timed_batches": 20,
+      "avg_batch_ms": 92.34,
+      "throughput_img_per_s": 346.54,
+      "est_12699_epoch_dataloader_only_s": 36.65
+    },
+    {
+      "config": "mobilenet_val_224",
+      "image_size": 224,
+      "batch_size": 32,
+      "num_workers": 0,
+      "warmup_batches": 2,
+      "timed_batches": 20,
+      "avg_batch_ms": 54.09,
+      "throughput_img_per_s": 591.59,
+      "est_12699_epoch_dataloader_only_s": 21.47
+    }
+  ],
+  "note": "Measures real PIL JPEG decode + torchvision transform + batch collation time only (separate from model forward/backward compute time)."
+}

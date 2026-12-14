@@ -1,0 +1,253 @@
+{
+  "generated_at_utc": "2026-12-14T11:22:36.532779+00:00",
+  "cli_command": "python train_domain_adaptation.py --epochs 10 --batch-size 32 --threads 8 --num-workers 2 --seed 42 --backbone-lr 0.00005 --classifier-lr 0.00015 --weight-decay 0.0001 --patience 3",
+  "model_version": "v2",
+  "parent_checkpoint": "models/mobilenet_v3_small_best.pt",
+  "parent_checkpoint_sha256": "038a59c326667e0387ae8fbbf857550d8611c1a4129abca41909990d8b097af5",
+  "architecture_info": {
+    "architecture": "mobilenet_v3_small",
+    "input_shape": [
+      3,
+      224,
+      224
+    ],
+    "output_shape": [
+      10
+    ],
+    "training_stage": "finetune",
+    "gradcam_target_layer": "backbone.features.12",
+    "total_feature_blocks": 13,
+    "unfrozen_feature_blocks": [
+      10,
+      11,
+      12
+    ],
+    "total_params": 1528106,
+    "trainable_params": 1245738,
+    "frozen_params": 282368
+  },
+  "frozen_blocks": "backbone.features[0..9] (requires_grad=False, BatchNorm locked in eval())",
+  "unfrozen_blocks": "backbone.features[10..12] + backbone.classifier",
+  "epochs_max": 10,
+  "batch_size": 32,
+  "cpu_threads": 8,
+  "num_workers": 2,
+  "seed": 42,
+  "optimizer": "AdamW",
+  "backbone_lr": 5e-05,
+  "classifier_lr": 0.00015,
+  "weight_decay": 0.0001,
+  "early_stopping_patience": 3,
+  "pv_val_floor": 0.94,
+  "selection_formula": "S = 0.5 * PV_Val_MacroF1 + 0.5 * PD_Val_MacroF1 (eligible if PV_Val_MacroF1 >= 0.94)",
+  "sampling_policy": {
+    "pv_draws_per_epoch": 3200,
+    "pd_draws_per_epoch": 3200,
+    "pv_total_pool": 12699,
+    "pd_total_pool": 534
+  },
+  "class_weights": {
+    "formula": "moderated_w_c = normalize_mean1(clip(sqrt(N_draws / (K * E_c)), 0.5, 2.0))",
+    "rationale": "Prevents double-compensating class imbalance because PV draws are already stratified (320/class) and PlantDoc Spider Mites (1 train image) is capped at 2 draws.",
+    "total_epoch_draws": 6400,
+    "weights": [
+      {
+        "class_index": 0,
+        "canonical_label_en": "Bacterial Spot",
+        "pv_draws": 320,
+        "pd_draws": 486,
+        "total_effective_draws": 806,
+        "sampling_prob_pct": 12.59,
+        "raw_inverse_freq_weight": 0.794045,
+        "moderated_weight": 0.851856
+      },
+      {
+        "class_index": 1,
+        "canonical_label_en": "Early Blight",
+        "pv_draws": 320,
+        "pd_draws": 378,
+        "total_effective_draws": 698,
+        "sampling_prob_pct": 10.91,
+        "raw_inverse_freq_weight": 0.916905,
+        "moderated_weight": 0.91539
+      },
+      {
+        "class_index": 2,
+        "canonical_label_en": "Late Blight",
+        "pv_draws": 320,
+        "pd_draws": 474,
+        "total_effective_draws": 794,
+        "sampling_prob_pct": 12.41,
+        "raw_inverse_freq_weight": 0.806045,
+        "moderated_weight": 0.858269
+      },
+      {
+        "class_index": 3,
+        "canonical_label_en": "Leaf Mold",
+        "pv_draws": 320,
+        "pd_draws": 402,
+        "total_effective_draws": 722,
+        "sampling_prob_pct": 11.28,
+        "raw_inverse_freq_weight": 0.886427,
+        "moderated_weight": 0.900047
+      },
+      {
+        "class_index": 4,
+        "canonical_label_en": "Septoria Leaf Spot",
+        "pv_draws": 320,
+        "pd_draws": 654,
+        "total_effective_draws": 974,
+        "sampling_prob_pct": 15.22,
+        "raw_inverse_freq_weight": 0.657084,
+        "moderated_weight": 0.774915
+      },
+      {
+        "class_index": 5,
+        "canonical_label_en": "Spider Mites",
+        "pv_draws": 320,
+        "pd_draws": 2,
+        "total_effective_draws": 322,
+        "sampling_prob_pct": 5.03,
+        "raw_inverse_freq_weight": 1.987578,
+        "moderated_weight": 1.347739
+      },
+      {
+        "class_index": 6,
+        "canonical_label_en": "Target Spot",
+        "pv_draws": 320,
+        "pd_draws": 0,
+        "total_effective_draws": 320,
+        "sampling_prob_pct": 5.0,
+        "raw_inverse_freq_weight": 2.0,
+        "moderated_weight": 1.351944
+      },
+      {
+        "class_index": 7,
+        "canonical_label_en": "Tomato Yellow Leaf Curl Virus",
+        "pv_draws": 320,
+        "pd_draws": 330,
+        "total_effective_draws": 650,
+        "sampling_prob_pct": 10.16,
+        "raw_inverse_freq_weight": 0.984615,
+        "moderated_weight": 0.948587
+      },
+      {
+        "class_index": 8,
+        "canonical_label_en": "Tomato Mosaic Virus",
+        "pv_draws": 320,
+        "pd_draws": 210,
+        "total_effective_draws": 530,
+        "sampling_prob_pct": 8.28,
+        "raw_inverse_freq_weight": 1.207547,
+        "moderated_weight": 1.050499
+      },
+      {
+        "class_index": 9,
+        "canonical_label_en": "Healthy",
+        "pv_draws": 320,
+        "pd_draws": 264,
+        "total_effective_draws": 584,
+        "sampling_prob_pct": 9.12,
+        "raw_inverse_freq_weight": 1.09589,
+        "moderated_weight": 1.000754
+      }
+    ]
+  },
+  "augmentations": {
+    "plantvillage_train": {
+      "background_diversification_prob": 0.35,
+      "zoom_out_placement_prob": 0.45,
+      "zoom_out_scale_range": [
+        0.55,
+        0.88
+      ],
+      "random_resized_crop_scale": [
+        0.65,
+        1.0
+      ],
+      "random_resized_crop_ratio": [
+        0.82,
+        1.22
+      ],
+      "hflip_prob": 0.5,
+      "vflip_prob": 0.3,
+      "affine_degrees": 20,
+      "affine_translate": [
+        0.06,
+        0.06
+      ],
+      "perspective_distortion_prob": [
+        0.12,
+        0.25
+      ],
+      "color_jitter": {
+        "brightness": 0.22,
+        "contrast": 0.22,
+        "saturation": 0.15,
+        "hue": 0.02
+      },
+      "gaussian_blur_prob": 0.15,
+      "jpeg_compression_quality_prob": [
+        [
+          45,
+          95
+        ],
+        0.25
+      ]
+    },
+    "plantdoc_train": {
+      "random_resized_crop_scale": [
+        0.72,
+        1.0
+      ],
+      "random_resized_crop_ratio": [
+        0.82,
+        1.22
+      ],
+      "hflip_prob": 0.5,
+      "affine_degrees": 15,
+      "affine_translate": [
+        0.05,
+        0.05
+      ],
+      "perspective_distortion_prob": [
+        0.1,
+        0.2
+      ],
+      "color_jitter": {
+        "brightness": 0.18,
+        "contrast": 0.18,
+        "saturation": 0.12,
+        "hue": 0.015
+      },
+      "gaussian_blur_prob": 0.1,
+      "jpeg_compression_quality_prob": [
+        [
+          50,
+          95
+        ],
+        0.2
+      ]
+    },
+    "validation_and_test": "Deterministic Resize((224, 224)) + ToTensor + Normalize(IMAGENET_MEAN, IMAGENET_STD)"
+  },
+  "frozen_artifact_checksums": {
+    "verified_at_utc": "2026-12-14T11:22:35.126147+00:00",
+    "v1_checkpoint_sha256": "038a59c326667e0387ae8fbbf857550d8611c1a4129abca41909990d8b097af5",
+    "custom_cnn_checkpoint_sha256": "1b55ec1e745bc9e764fb27bf36947a6c8ae8b51f175063d55063f7847b350127",
+    "original_model_selection_sha256": "b14de781997f209b69174f038a18dbd4d431bd1b38fda4ccb6ba6ef8ea667290",
+    "plantvillage_checksums": {
+      "class_mapping.json": "ef54117848f22c514b13da50028a10fa247b6e1231386d9cd784af1a349ba8fe",
+      "train.csv": "fbc50c0b68f994abfa5e06c75de304a8f05643b23375f8be55f421e89892115e",
+      "val.csv": "aef760994215a8e386386f20a92ea5dd75f940df663502043f40de426b62b99c",
+      "test.csv": "aba8da249e756a2a5f1a71854752ddc94d299bb824309aff244bc82eacbecebe"
+    },
+    "plantdoc_checksums": {
+      "external_plantdoc_class_mapping.json": "2af942978e29d9c0cbc10b70bf742398e7caf68cb21bda18ae90ed7646abf636",
+      "external_plantdoc_manifest.csv": "72f5f4cb46bdb65daffabd8bb196e134fb43890722e5b53f8c0f593814606be1",
+      "external_plantdoc_train.csv": "92de2232a56b23d71476ffab4b1cba4c975f44fe3f75c8edd2396938e1abdb6a",
+      "external_plantdoc_val.csv": "65026e5007ed98ac255e545974146303517fe8eca6b0a6a404de1933ce093e3f",
+      "external_plantdoc_test.csv": "9f31b804cd10fe69ae6474d85571a6f8c2e664501b16cd77e93fccda97b001df"
+    }
+  }
+}

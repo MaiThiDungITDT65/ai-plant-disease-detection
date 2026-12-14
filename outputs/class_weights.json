@@ -1,0 +1,96 @@
+{
+  "formula": "weight_c = N_train / (K * N_train_c)",
+  "n_train": 12699,
+  "num_classes": 10,
+  "train_manifest_sha256": "fbc50c0b68f994abfa5e06c75de304a8f05643b23375f8be55f421e89892115e",
+  "majority_class_baseline": {
+    "class_index": 7,
+    "raw_dir_name": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "canonical_label_en": "Tomato Yellow Leaf Curl Virus",
+    "display_label_vi": "Virus xoăn vàng lá cà chua",
+    "train_count": 3751,
+    "train_prior_accuracy": 0.295378
+  },
+  "weights": [
+    {
+      "class_index": 0,
+      "raw_dir_name": "Tomato___Bacterial_spot",
+      "canonical_label_en": "Bacterial Spot",
+      "display_label_vi": "Đốm vi khuẩn",
+      "train_count": 1488,
+      "class_weight": 0.853427
+    },
+    {
+      "class_index": 1,
+      "raw_dir_name": "Tomato___Early_blight",
+      "canonical_label_en": "Early Blight",
+      "display_label_vi": "Bệnh cháy lá sớm",
+      "train_count": 701,
+      "class_weight": 1.811555
+    },
+    {
+      "class_index": 2,
+      "raw_dir_name": "Tomato___Late_blight",
+      "canonical_label_en": "Late Blight",
+      "display_label_vi": "Bệnh mốc sương",
+      "train_count": 1331,
+      "class_weight": 0.954095
+    },
+    {
+      "class_index": 3,
+      "raw_dir_name": "Tomato___Leaf_Mold",
+      "canonical_label_en": "Leaf Mold",
+      "display_label_vi": "Bệnh mốc lá",
+      "train_count": 664,
+      "class_weight": 1.9125
+    },
+    {
+      "class_index": 4,
+      "raw_dir_name": "Tomato___Septoria_leaf_spot",
+      "canonical_label_en": "Septoria Leaf Spot",
+      "display_label_vi": "Đốm lá Septoria",
+      "train_count": 1241,
+      "class_weight": 1.023288
+    },
+    {
+      "class_index": 5,
+      "raw_dir_name": "Tomato___Spider_mites Two-spotted_spider_mite",
+      "canonical_label_en": "Spider Mites",
+      "display_label_vi": "Tổn thương do nhện đỏ",
+      "train_count": 1172,
+      "class_weight": 1.083532
+    },
+    {
+      "class_index": 6,
+      "raw_dir_name": "Tomato___Target_Spot",
+      "canonical_label_en": "Target Spot",
+      "display_label_vi": "Bệnh đốm vòng",
+      "train_count": 980,
+      "class_weight": 1.295816
+    },
+    {
+      "class_index": 7,
+      "raw_dir_name": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "canonical_label_en": "Tomato Yellow Leaf Curl Virus",
+      "display_label_vi": "Virus xoăn vàng lá cà chua",
+      "train_count": 3751,
+      "class_weight": 0.33855
+    },
+    {
+      "class_index": 8,
+      "raw_dir_name": "Tomato___Tomato_mosaic_virus",
+      "canonical_label_en": "Tomato Mosaic Virus",
+      "display_label_vi": "Virus khảm cà chua",
+      "train_count": 261,
+      "class_weight": 4.865517
+    },
+    {
+      "class_index": 9,
+      "raw_dir_name": "Tomato___healthy",
+      "canonical_label_en": "Healthy",
+      "display_label_vi": "Lá khỏe mạnh",
+      "train_count": 1110,
+      "class_weight": 1.144054
+    }
+  ]
+}

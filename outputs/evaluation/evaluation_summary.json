@@ -1,0 +1,945 @@
+{
+  "generated_at_utc": "2026-12-14T10:10:53.000440+00:00",
+  "verification": {
+    "verified_at_utc": "2026-12-14T10:10:16.687152+00:00",
+    "manifest_checksums": {
+      "class_mapping.json": "ef54117848f22c514b13da50028a10fa247b6e1231386d9cd784af1a349ba8fe",
+      "train.csv": "fbc50c0b68f994abfa5e06c75de304a8f05643b23375f8be55f421e89892115e",
+      "val.csv": "aef760994215a8e386386f20a92ea5dd75f940df663502043f40de426b62b99c",
+      "test.csv": "aba8da249e756a2a5f1a71854752ddc94d299bb824309aff244bc82eacbecebe"
+    },
+    "class_weights_sha256": "e60c72f5b30186711b0ce8795fe35e99f1cf5ee30c498d619ad0589a502375fe",
+    "dataset_statistics_sha256": "26930ebe16eab4ce17516e97c0a8b7643d7a4fb94abb4e1c175992da3731a775",
+    "model_selection_sha256": "b14de781997f209b69174f038a18dbd4d431bd1b38fda4ccb6ba6ef8ea667290",
+    "checkpoint_checksums": {
+      "mobilenet_v3_small_best.pt": "038a59c326667e0387ae8fbbf857550d8611c1a4129abca41909990d8b097af5",
+      "custom_cnn_best.pt": "1b55ec1e745bc9e764fb27bf36947a6c8ae8b51f175063d55063f7847b350127"
+    },
+    "selection_verified": {
+      "selected_architecture": "mobilenet_v3_small",
+      "selection_metric": "validation_macro_f1",
+      "best_val_macro_f1": 0.969898
+    }
+  },
+  "dataset": {
+    "original_total_images": 18160,
+    "clean_retained_images": 18146,
+    "num_classes": 10,
+    "split_counts": {
+      "train": {
+        "count": 12699,
+        "pct": 69.98,
+        "unified_groups": 5624
+      },
+      "val": {
+        "count": 2724,
+        "pct": 15.01,
+        "unified_groups": 1207
+      },
+      "test": {
+        "count": 2723,
+        "pct": 15.01,
+        "unified_groups": 1204
+      }
+    }
+  },
+  "selected_model": {
+    "architecture": "mobilenet_v3_small",
+    "checkpoint": "models/mobilenet_v3_small_best.pt",
+    "checkpoint_sha256": "038a59c326667e0387ae8fbbf857550d8611c1a4129abca41909990d8b097af5",
+    "selection_metric": "validation_macro_f1",
+    "selection_preserved_unchanged": true,
+    "input_size": 224,
+    "gradcam_target_layer": "backbone.features.12"
+  },
+  "model_comparison": [
+    {
+      "model_id": "majority_baseline",
+      "display_name": "Majority Baseline",
+      "input_resolution": "N/A",
+      "val_accuracy": 0.294787,
+      "val_macro_f1": 0.045534,
+      "test_accuracy": 0.294895,
+      "test_macro_precision": 0.02949,
+      "test_macro_recall": 0.1,
+      "test_macro_f1": 0.045547,
+      "test_weighted_f1": 0.134317,
+      "test_top3_accuracy": null,
+      "gap_acc_test_minus_val": 0.000108,
+      "gap_f1_test_minus_val": 1.3e-05,
+      "total_params": 0,
+      "checkpoint_size_mb": 0.0,
+      "training_duration_s": 0.0,
+      "cpu_e2e_bs1_mean_ms": 0.0
+    },
+    {
+      "model_id": "custom_cnn",
+      "display_name": "Custom CNN (160x160)",
+      "input_resolution": "160x160",
+      "val_accuracy": 0.967327,
+      "val_macro_f1": 0.959528,
+      "test_accuracy": 0.967315,
+      "test_macro_precision": 0.957775,
+      "test_macro_recall": 0.963158,
+      "test_macro_f1": 0.95979,
+      "test_weighted_f1": 0.96739,
+      "test_top3_accuracy": 0.998531,
+      "gap_acc_test_minus_val": -1.2e-05,
+      "gap_f1_test_minus_val": 0.000262,
+      "total_params": 391466,
+      "checkpoint_size_mb": 1.5077,
+      "training_duration_s": 2281.77,
+      "cpu_e2e_bs1_mean_ms": 6.486
+    },
+    {
+      "model_id": "mobilenet_v3_small",
+      "display_name": "MobileNetV3-Small (224x224)",
+      "input_resolution": "224x224",
+      "val_accuracy": 0.97467,
+      "val_macro_f1": 0.969898,
+      "test_accuracy": 0.981271,
+      "test_macro_precision": 0.974474,
+      "test_macro_recall": 0.979478,
+      "test_macro_f1": 0.976825,
+      "test_weighted_f1": 0.981391,
+      "test_top3_accuracy": 0.999266,
+      "gap_acc_test_minus_val": 0.006601,
+      "gap_f1_test_minus_val": 0.006927,
+      "total_params": 1528106,
+      "checkpoint_size_mb": 5.9544,
+      "training_duration_s": 940.99,
+      "cpu_e2e_bs1_mean_ms": 10.17
+    }
+  ],
+  "selected_model_test_metrics": {
+    "accuracy": 0.981271,
+    "macro_precision": 0.974474,
+    "macro_recall": 0.979478,
+    "macro_f1": 0.976825,
+    "weighted_f1": 0.981391,
+    "top3_accuracy": 0.999266,
+    "unweighted_cross_entropy_nll": 0.057168,
+    "weighted_cross_entropy": 0.063121
+  },
+  "selected_model_per_class": [
+    {
+      "class_index": 0,
+      "raw_dir_name": "Tomato___Bacterial_spot",
+      "canonical_label_en": "Bacterial Spot",
+      "display_label_vi": "Đốm vi khuẩn",
+      "precision": 0.990446,
+      "recall": 0.971875,
+      "f1_score": 0.981073,
+      "support": 320,
+      "predicted_count": 314
+    },
+    {
+      "class_index": 1,
+      "raw_dir_name": "Tomato___Early_blight",
+      "canonical_label_en": "Early Blight",
+      "display_label_vi": "Bệnh cháy lá sớm",
+      "precision": 0.922078,
+      "recall": 0.959459,
+      "f1_score": 0.940397,
+      "support": 148,
+      "predicted_count": 154
+    },
+    {
+      "class_index": 2,
+      "raw_dir_name": "Tomato___Late_blight",
+      "canonical_label_en": "Late Blight",
+      "display_label_vi": "Bệnh mốc sương",
+      "precision": 0.978873,
+      "recall": 0.975439,
+      "f1_score": 0.977153,
+      "support": 285,
+      "predicted_count": 284
+    },
+    {
+      "class_index": 3,
+      "raw_dir_name": "Tomato___Leaf_Mold",
+      "canonical_label_en": "Leaf Mold",
+      "display_label_vi": "Bệnh mốc lá",
+      "precision": 0.986207,
+      "recall": 0.993056,
+      "f1_score": 0.989619,
+      "support": 144,
+      "predicted_count": 145
+    },
+    {
+      "class_index": 4,
+      "raw_dir_name": "Tomato___Septoria_leaf_spot",
+      "canonical_label_en": "Septoria Leaf Spot",
+      "display_label_vi": "Đốm lá Septoria",
+      "precision": 0.984906,
+      "recall": 0.984906,
+      "f1_score": 0.984906,
+      "support": 265,
+      "predicted_count": 265
+    },
+    {
+      "class_index": 5,
+      "raw_dir_name": "Tomato___Spider_mites Two-spotted_spider_mite",
+      "canonical_label_en": "Spider Mites",
+      "display_label_vi": "Tổn thương do nhện đỏ",
+      "precision": 0.98,
+      "recall": 0.972222,
+      "f1_score": 0.976096,
+      "support": 252,
+      "predicted_count": 250
+    },
+    {
+      "class_index": 6,
+      "raw_dir_name": "Tomato___Target_Spot",
+      "canonical_label_en": "Target Spot",
+      "display_label_vi": "Bệnh đốm vòng",
+      "precision": 0.924107,
+      "recall": 0.976415,
+      "f1_score": 0.949541,
+      "support": 212,
+      "predicted_count": 224
+    },
+    {
+      "class_index": 7,
+      "raw_dir_name": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "canonical_label_en": "Tomato Yellow Leaf Curl Virus",
+      "display_label_vi": "Virus xoăn vàng lá cà chua",
+      "precision": 1.0,
+      "recall": 0.995019,
+      "f1_score": 0.997503,
+      "support": 803,
+      "predicted_count": 799
+    },
+    {
+      "class_index": 8,
+      "raw_dir_name": "Tomato___Tomato_mosaic_virus",
+      "canonical_label_en": "Tomato Mosaic Virus",
+      "display_label_vi": "Virus khảm cà chua",
+      "precision": 0.982456,
+      "recall": 1.0,
+      "f1_score": 0.99115,
+      "support": 56,
+      "predicted_count": 57
+    },
+    {
+      "class_index": 9,
+      "raw_dir_name": "Tomato___healthy",
+      "canonical_label_en": "Healthy",
+      "display_label_vi": "Lá khỏe mạnh",
+      "precision": 0.995671,
+      "recall": 0.966387,
+      "f1_score": 0.98081,
+      "support": 238,
+      "predicted_count": 231
+    }
+  ],
+  "selected_model_top_confusions": [
+    {
+      "true_class_index": 2,
+      "true_label_en": "Late Blight",
+      "true_label_vi": "Bệnh mốc sương",
+      "pred_class_index": 1,
+      "pred_label_en": "Early Blight",
+      "pred_label_vi": "Bệnh cháy lá sớm",
+      "count": 6
+    },
+    {
+      "true_class_index": 5,
+      "true_label_en": "Spider Mites",
+      "true_label_vi": "Tổn thương do nhện đỏ",
+      "pred_class_index": 6,
+      "pred_label_en": "Target Spot",
+      "pred_label_vi": "Bệnh đốm vòng",
+      "count": 6
+    },
+    {
+      "true_class_index": 9,
+      "true_label_en": "Healthy",
+      "true_label_vi": "Lá khỏe mạnh",
+      "pred_class_index": 6,
+      "pred_label_en": "Target Spot",
+      "pred_label_vi": "Bệnh đốm vòng",
+      "count": 6
+    },
+    {
+      "true_class_index": 0,
+      "true_label_en": "Bacterial Spot",
+      "true_label_vi": "Đốm vi khuẩn",
+      "pred_class_index": 1,
+      "pred_label_en": "Early Blight",
+      "pred_label_vi": "Bệnh cháy lá sớm",
+      "count": 3
+    },
+    {
+      "true_class_index": 0,
+      "true_label_en": "Bacterial Spot",
+      "true_label_vi": "Đốm vi khuẩn",
+      "pred_class_index": 2,
+      "pred_label_en": "Late Blight",
+      "pred_label_vi": "Bệnh mốc sương",
+      "count": 3
+    },
+    {
+      "true_class_index": 0,
+      "true_label_en": "Bacterial Spot",
+      "true_label_vi": "Đốm vi khuẩn",
+      "pred_class_index": 4,
+      "pred_label_en": "Septoria Leaf Spot",
+      "pred_label_vi": "Đốm lá Septoria",
+      "count": 2
+    },
+    {
+      "true_class_index": 1,
+      "true_label_en": "Early Blight",
+      "true_label_vi": "Bệnh cháy lá sớm",
+      "pred_class_index": 2,
+      "pred_label_en": "Late Blight",
+      "pred_label_vi": "Bệnh mốc sương",
+      "count": 2
+    },
+    {
+      "true_class_index": 1,
+      "true_label_en": "Early Blight",
+      "true_label_vi": "Bệnh cháy lá sớm",
+      "pred_class_index": 5,
+      "pred_label_en": "Spider Mites",
+      "pred_label_vi": "Tổn thương do nhện đỏ",
+      "count": 2
+    },
+    {
+      "true_class_index": 4,
+      "true_label_en": "Septoria Leaf Spot",
+      "true_label_vi": "Đốm lá Septoria",
+      "pred_class_index": 6,
+      "pred_label_en": "Target Spot",
+      "pred_label_vi": "Bệnh đốm vòng",
+      "count": 2
+    },
+    {
+      "true_class_index": 6,
+      "true_label_en": "Target Spot",
+      "true_label_vi": "Bệnh đốm vòng",
+      "pred_class_index": 1,
+      "pred_label_en": "Early Blight",
+      "pred_label_vi": "Bệnh cháy lá sớm",
+      "count": 2
+    },
+    {
+      "true_class_index": 6,
+      "true_label_en": "Target Spot",
+      "true_label_vi": "Bệnh đốm vòng",
+      "pred_class_index": 5,
+      "pred_label_en": "Spider Mites",
+      "pred_label_vi": "Tổn thương do nhện đỏ",
+      "count": 2
+    },
+    {
+      "true_class_index": 7,
+      "true_label_en": "Tomato Yellow Leaf Curl Virus",
+      "true_label_vi": "Virus xoăn vàng lá cà chua",
+      "pred_class_index": 0,
+      "pred_label_en": "Bacterial Spot",
+      "pred_label_vi": "Đốm vi khuẩn",
+      "count": 2
+    },
+    {
+      "true_class_index": 0,
+      "true_label_en": "Bacterial Spot",
+      "true_label_vi": "Đốm vi khuẩn",
+      "pred_class_index": 6,
+      "pred_label_en": "Target Spot",
+      "pred_label_vi": "Bệnh đốm vòng",
+      "count": 1
+    },
+    {
+      "true_class_index": 1,
+      "true_label_en": "Early Blight",
+      "true_label_vi": "Bệnh cháy lá sớm",
+      "pred_class_index": 3,
+      "pred_label_en": "Leaf Mold",
+      "pred_label_vi": "Bệnh mốc lá",
+      "count": 1
+    },
+    {
+      "true_class_index": 1,
+      "true_label_en": "Early Blight",
+      "true_label_vi": "Bệnh cháy lá sớm",
+      "pred_class_index": 6,
+      "pred_label_en": "Target Spot",
+      "pred_label_vi": "Bệnh đốm vòng",
+      "count": 1
+    }
+  ],
+  "custom_cnn_test_metrics": {
+    "accuracy": 0.967315,
+    "macro_precision": 0.957775,
+    "macro_recall": 0.963158,
+    "macro_f1": 0.95979,
+    "weighted_f1": 0.96739,
+    "top3_accuracy": 0.998531,
+    "unweighted_cross_entropy_nll": 0.110072,
+    "weighted_cross_entropy": 0.125675
+  },
+  "majority_baseline_test": {
+    "accuracy": 0.294895,
+    "macro_precision": 0.02949,
+    "macro_recall": 0.1,
+    "macro_f1": 0.045547,
+    "weighted_f1": 0.134317
+  },
+  "calibration_summary": {
+    "generated_at_utc": "2026-12-14T10:10:43.485394+00:00",
+    "note": "Raw Softmax scores ('Điểm dự đoán của mô hình') evaluated without fitting post-hoc calibration on held-out test data. High scores do not guarantee correctness.",
+    "mobilenet_v3_small": {
+      "unweighted_nll": 0.057168,
+      "num_bins": 15,
+      "n_samples": 2723,
+      "ece": 0.005626,
+      "mean_top1_score_all": 0.979546,
+      "mean_top1_score_correct": 0.984352,
+      "mean_top1_score_incorrect": 0.72776,
+      "bins": [
+        {
+          "bin_index": 0,
+          "bin_lower": 0.0,
+          "bin_upper": 0.066667,
+          "bin_midpoint": 0.033333,
+          "count": 0,
+          "accuracy": null,
+          "mean_score": null,
+          "abs_gap": null
+        },
+        {
+          "bin_index": 1,
+          "bin_lower": 0.066667,
+          "bin_upper": 0.133333,
+          "bin_midpoint": 0.1,
+          "count": 0,
+          "accuracy": null,
+          "mean_score": null,
+          "abs_gap": null
+        },
+        {
+          "bin_index": 2,
+          "bin_lower": 0.133333,
+          "bin_upper": 0.2,
+          "bin_midpoint": 0.166667,
+          "count": 0,
+          "accuracy": null,
+          "mean_score": null,
+          "abs_gap": null
+        },
+        {
+          "bin_index": 3,
+          "bin_lower": 0.2,
+          "bin_upper": 0.266667,
+          "bin_midpoint": 0.233333,
+          "count": 0,
+          "accuracy": null,
+          "mean_score": null,
+          "abs_gap": null
+        },
+        {
+          "bin_index": 4,
+          "bin_lower": 0.266667,
+          "bin_upper": 0.333333,
+          "bin_midpoint": 0.3,
+          "count": 0,
+          "accuracy": null,
+          "mean_score": null,
+          "abs_gap": null
+        },
+        {
+          "bin_index": 5,
+          "bin_lower": 0.333333,
+          "bin_upper": 0.4,
+          "bin_midpoint": 0.366667,
+          "count": 1,
+          "accuracy": 0.0,
+          "mean_score": 0.378831,
+          "abs_gap": 0.378831
+        },
+        {
+          "bin_index": 6,
+          "bin_lower": 0.4,
+          "bin_upper": 0.466667,
+          "bin_midpoint": 0.433333,
+          "count": 1,
+          "accuracy": 1.0,
+          "mean_score": 0.426457,
+          "abs_gap": 0.573543
+        },
+        {
+          "bin_index": 7,
+          "bin_lower": 0.466667,
+          "bin_upper": 0.533333,
+          "bin_midpoint": 0.5,
+          "count": 10,
+          "accuracy": 0.8,
+          "mean_score": 0.503304,
+          "abs_gap": 0.296696
+        },
+        {
+          "bin_index": 8,
+          "bin_lower": 0.533333,
+          "bin_upper": 0.6,
+          "bin_midpoint": 0.566667,
+          "count": 25,
+          "accuracy": 0.48,
+          "mean_score": 0.570283,
+          "abs_gap": 0.090283
+        },
+        {
+          "bin_index": 9,
+          "bin_lower": 0.6,
+          "bin_upper": 0.666667,
+          "bin_midpoint": 0.633333,
+          "count": 14,
+          "accuracy": 0.642857,
+          "mean_score": 0.629569,
+          "abs_gap": 0.013288
+        },
+        {
+          "bin_index": 10,
+          "bin_lower": 0.666667,
+          "bin_upper": 0.733333,
+          "bin_midpoint": 0.7,
+          "count": 22,
+          "accuracy": 0.772727,
+          "mean_score": 0.699711,
+          "abs_gap": 0.073017
+        },
+        {
+          "bin_index": 11,
+          "bin_lower": 0.733333,
+          "bin_upper": 0.8,
+          "bin_midpoint": 0.766667,
+          "count": 30,
+          "accuracy": 0.7,
+          "mean_score": 0.771701,
+          "abs_gap": 0.071701
+        },
+        {
+          "bin_index": 12,
+          "bin_lower": 0.8,
+          "bin_upper": 0.866667,
+          "bin_midpoint": 0.833333,
+          "count": 28,
+          "accuracy": 0.821429,
+          "mean_score": 0.840142,
+          "abs_gap": 0.018714
+        },
+        {
+          "bin_index": 13,
+          "bin_lower": 0.866667,
+          "bin_upper": 0.933333,
+          "bin_midpoint": 0.9,
+          "count": 81,
+          "accuracy": 0.925926,
+          "mean_score": 0.90352,
+          "abs_gap": 0.022406
+        },
+        {
+          "bin_index": 14,
+          "bin_lower": 0.933333,
+          "bin_upper": 1.0,
+          "bin_midpoint": 0.966667,
+          "count": 2511,
+          "accuracy": 0.998009,
+          "mean_score": 0.99687,
+          "abs_gap": 0.001139
+        }
+      ]
+    },
+    "custom_cnn": {
+      "unweighted_nll": 0.110072,
+      "num_bins": 15,
+      "n_samples": 2723,
+      "ece": 0.021394,
+      "mean_top1_score_all": 0.94609,
+      "mean_top1_score_correct": 0.955251,
+      "mean_top1_score_incorrect": 0.674961,
+      "bins": [
+        {
+          "bin_index": 0,
+          "bin_lower": 0.0,
+          "bin_upper": 0.066667,
+          "bin_midpoint": 0.033333,
+          "count": 0,
+          "accuracy": null,
+          "mean_score": null,
+          "abs_gap": null
+        },
+        {
+          "bin_index": 1,
+          "bin_lower": 0.066667,
+          "bin_upper": 0.133333,
+          "bin_midpoint": 0.1,
+          "count": 0,
+          "accuracy": null,
+          "mean_score": null,
+          "abs_gap": null
+        },
+        {
+          "bin_index": 2,
+          "bin_lower": 0.133333,
+          "bin_upper": 0.2,
+          "bin_midpoint": 0.166667,
+          "count": 0,
+          "accuracy": null,
+          "mean_score": null,
+          "abs_gap": null
+        },
+        {
+          "bin_index": 3,
+          "bin_lower": 0.2,
+          "bin_upper": 0.266667,
+          "bin_midpoint": 0.233333,
+          "count": 1,
+          "accuracy": 0.0,
+          "mean_score": 0.228853,
+          "abs_gap": 0.228853
+        },
+        {
+          "bin_index": 4,
+          "bin_lower": 0.266667,
+          "bin_upper": 0.333333,
+          "bin_midpoint": 0.3,
+          "count": 0,
+          "accuracy": null,
+          "mean_score": null,
+          "abs_gap": null
+        },
+        {
+          "bin_index": 5,
+          "bin_lower": 0.333333,
+          "bin_upper": 0.4,
+          "bin_midpoint": 0.366667,
+          "count": 4,
+          "accuracy": 0.75,
+          "mean_score": 0.369316,
+          "abs_gap": 0.380684
+        },
+        {
+          "bin_index": 6,
+          "bin_lower": 0.4,
+          "bin_upper": 0.466667,
+          "bin_midpoint": 0.433333,
+          "count": 17,
+          "accuracy": 0.470588,
+          "mean_score": 0.440383,
+          "abs_gap": 0.030205
+        },
+        {
+          "bin_index": 7,
+          "bin_lower": 0.466667,
+          "bin_upper": 0.533333,
+          "bin_midpoint": 0.5,
+          "count": 29,
+          "accuracy": 0.517241,
+          "mean_score": 0.509966,
+          "abs_gap": 0.007275
+        },
+        {
+          "bin_index": 8,
+          "bin_lower": 0.533333,
+          "bin_upper": 0.6,
+          "bin_midpoint": 0.566667,
+          "count": 39,
+          "accuracy": 0.769231,
+          "mean_score": 0.572152,
+          "abs_gap": 0.197079
+        },
+        {
+          "bin_index": 9,
+          "bin_lower": 0.6,
+          "bin_upper": 0.666667,
+          "bin_midpoint": 0.633333,
+          "count": 43,
+          "accuracy": 0.697674,
+          "mean_score": 0.636851,
+          "abs_gap": 0.060824
+        },
+        {
+          "bin_index": 10,
+          "bin_lower": 0.666667,
+          "bin_upper": 0.733333,
+          "bin_midpoint": 0.7,
+          "count": 42,
+          "accuracy": 0.809524,
+          "mean_score": 0.697229,
+          "abs_gap": 0.112295
+        },
+        {
+          "bin_index": 11,
+          "bin_lower": 0.733333,
+          "bin_upper": 0.8,
+          "bin_midpoint": 0.766667,
+          "count": 78,
+          "accuracy": 0.884615,
+          "mean_score": 0.771534,
+          "abs_gap": 0.113081
+        },
+        {
+          "bin_index": 12,
+          "bin_lower": 0.8,
+          "bin_upper": 0.866667,
+          "bin_midpoint": 0.833333,
+          "count": 98,
+          "accuracy": 0.897959,
+          "mean_score": 0.835357,
+          "abs_gap": 0.062602
+        },
+        {
+          "bin_index": 13,
+          "bin_lower": 0.866667,
+          "bin_upper": 0.933333,
+          "bin_midpoint": 0.9,
+          "count": 200,
+          "accuracy": 0.97,
+          "mean_score": 0.903948,
+          "abs_gap": 0.066052
+        },
+        {
+          "bin_index": 14,
+          "bin_lower": 0.933333,
+          "bin_upper": 1.0,
+          "bin_midpoint": 0.966667,
+          "count": 2172,
+          "accuracy": 0.995856,
+          "mean_score": 0.990057,
+          "abs_gap": 0.005799
+        }
+      ]
+    }
+  },
+  "inference_benchmark": {
+    "generated_at_utc": "2026-12-14T10:10:52.645109+00:00",
+    "device": "cpu",
+    "cpu_threads": 8,
+    "warmup_iterations": {
+      "bs1_cls": 10,
+      "bs1_gradcam": 5,
+      "bs32_fwd": 5
+    },
+    "cold_checkpoint_load_ms": {
+      "mobilenet_v3_small": 75.31,
+      "custom_cnn": 8.91
+    },
+    "mobilenet_v3_small": {
+      "decode_preprocess_bs1": {
+        "iterations": 50,
+        "batch_size": 1,
+        "mean_ms": 1.56,
+        "median_ms": 1.49,
+        "p95_ms": 1.808,
+        "throughput_img_per_s": 641.01
+      },
+      "model_forward_bs1": {
+        "iterations": 50,
+        "batch_size": 1,
+        "mean_ms": 6.114,
+        "median_ms": 6.135,
+        "p95_ms": 6.567,
+        "throughput_img_per_s": 163.55
+      },
+      "end_to_end_classification_bs1": {
+        "iterations": 50,
+        "batch_size": 1,
+        "mean_ms": 10.17,
+        "median_ms": 9.738,
+        "p95_ms": 12.583,
+        "throughput_img_per_s": 98.33
+      },
+      "gradcam_explain_only_bs1": {
+        "iterations": 30,
+        "batch_size": 1,
+        "mean_ms": 11.162,
+        "median_ms": 10.6,
+        "p95_ms": 14.257,
+        "throughput_img_per_s": 89.59
+      },
+      "end_to_end_with_gradcam_bs1": {
+        "iterations": 30,
+        "batch_size": 1,
+        "mean_ms": 21.308,
+        "median_ms": 20.367,
+        "p95_ms": 25.467,
+        "throughput_img_per_s": 46.93
+      },
+      "model_forward_bs32": {
+        "iterations": 15,
+        "batch_size": 32,
+        "mean_ms": 60.135,
+        "median_ms": 51.891,
+        "p95_ms": 91.533,
+        "throughput_img_per_s": 532.14
+      }
+    },
+    "custom_cnn": {
+      "decode_preprocess_bs1": {
+        "iterations": 50,
+        "batch_size": 1,
+        "mean_ms": 1.239,
+        "median_ms": 1.228,
+        "p95_ms": 1.293,
+        "throughput_img_per_s": 807.2
+      },
+      "model_forward_bs1": {
+        "iterations": 50,
+        "batch_size": 1,
+        "mean_ms": 3.607,
+        "median_ms": 3.571,
+        "p95_ms": 3.901,
+        "throughput_img_per_s": 277.22
+      },
+      "end_to_end_classification_bs1": {
+        "iterations": 50,
+        "batch_size": 1,
+        "mean_ms": 6.486,
+        "median_ms": 6.187,
+        "p95_ms": 7.607,
+        "throughput_img_per_s": 154.18
+      },
+      "model_forward_bs32": {
+        "iterations": 15,
+        "batch_size": 32,
+        "mean_ms": 126.329,
+        "median_ms": 124.114,
+        "p95_ms": 136.495,
+        "throughput_img_per_s": 253.31
+      }
+    }
+  },
+  "error_analysis_summary": {
+    "total_test_samples": 2723,
+    "total_errors": 51
+  },
+  "gradcam_verification": {
+    "verified_at_utc": "2026-12-14T10:10:46.299819+00:00",
+    "target_layer": "backbone.features.12",
+    "checks": {
+      "hooks_left_on_target_layer": 0,
+      "invalid_target_class_raises_value_error": true,
+      "zero_map_handled_safely": true,
+      "model_weights_unchanged": true,
+      "no_parameter_grad_accumulation": true
+    },
+    "examples": [
+      {
+        "category": "correct_diseased",
+        "sample_id": "PV_TOM_00305",
+        "relative_path": "data/raw/color/Tomato___Bacterial_spot/2622ba72-7a9b-4aa6-98c8-c35f2f186476___GCREC_Bact.Sp 5569.JPG",
+        "true_label_en": "Bacterial Spot",
+        "predicted_label_en": "Bacterial Spot",
+        "is_correct": true,
+        "top1_score": 1.0,
+        "target_layer_name": "backbone.features.12",
+        "activation_shape": [
+          1,
+          576,
+          7,
+          7
+        ],
+        "gradients_finite": true,
+        "heatmap_finite": true,
+        "is_nonzero_map": true,
+        "heatmap_range": [
+          0.0,
+          1.0
+        ],
+        "prediction_unchanged": true,
+        "panel_path": "outputs/gradcam/gradcam_correct_diseased_PV_TOM_00305.png"
+      },
+      {
+        "category": "incorrect_prediction",
+        "sample_id": "PV_TOM_04731",
+        "relative_path": "data/raw/color/Tomato___Late_blight/d674cbf6-0cdc-407a-97ea-c3f53f2c51e4___GH_HL Leaf 170.JPG",
+        "true_label_en": "Late Blight",
+        "predicted_label_en": "Healthy",
+        "is_correct": false,
+        "top1_score": 0.999992,
+        "target_layer_name": "backbone.features.12",
+        "activation_shape": [
+          1,
+          576,
+          7,
+          7
+        ],
+        "gradients_finite": true,
+        "heatmap_finite": true,
+        "is_nonzero_map": true,
+        "heatmap_range": [
+          0.0,
+          1.0
+        ],
+        "prediction_unchanged": true,
+        "panel_path": "outputs/gradcam/gradcam_incorrect_prediction_PV_TOM_04731.png"
+      },
+      {
+        "category": "minority_mosaic_virus",
+        "sample_id": "PV_TOM_16224",
+        "relative_path": "data/raw/color/Tomato___Tomato_mosaic_virus/1170f108-86a3-4bc6-8a06-c82e55178f91___PSU_CG 2327.JPG",
+        "true_label_en": "Tomato Mosaic Virus",
+        "predicted_label_en": "Tomato Mosaic Virus",
+        "is_correct": true,
+        "top1_score": 1.0,
+        "target_layer_name": "backbone.features.12",
+        "activation_shape": [
+          1,
+          576,
+          7,
+          7
+        ],
+        "gradients_finite": true,
+        "heatmap_finite": true,
+        "is_nonzero_map": true,
+        "heatmap_range": [
+          0.0,
+          1.0
+        ],
+        "prediction_unchanged": true,
+        "panel_path": "outputs/gradcam/gradcam_minority_mosaic_virus_PV_TOM_16224.png"
+      },
+      {
+        "category": "correct_healthy",
+        "sample_id": "PV_TOM_16808",
+        "relative_path": "data/raw/color/Tomato___healthy/264a08a7-74a4-4492-aff1-8a3ab8b35c46___GH_HL Leaf 314.1.JPG",
+        "true_label_en": "Healthy",
+        "predicted_label_en": "Healthy",
+        "is_correct": true,
+        "top1_score": 1.0,
+        "target_layer_name": "backbone.features.12",
+        "activation_shape": [
+          1,
+          576,
+          7,
+          7
+        ],
+        "gradients_finite": true,
+        "heatmap_finite": true,
+        "is_nonzero_map": true,
+        "heatmap_range": [
+          0.0,
+          1.0
+        ],
+        "prediction_unchanged": true,
+        "panel_path": "outputs/gradcam/gradcam_correct_healthy_PV_TOM_16808.png"
+      }
+    ]
+  },
+  "artifact_references": {
+    "mobilenet_combined_history": "outputs/training/mobilenet_combined_history.csv",
+    "custom_cnn_history": "outputs/training/custom_cnn_history.csv",
+    "mobilenet_confusion_matrix": "outputs/evaluation/mobilenet_confusion_matrix.csv",
+    "custom_cnn_confusion_matrix": "outputs/evaluation/custom_cnn_confusion_matrix.csv",
+    "mobilenet_classification_report": "outputs/evaluation/mobilenet_classification_report.csv",
+    "custom_cnn_classification_report": "outputs/evaluation/custom_cnn_classification_report.csv"
+  },
+  "limitations": [
+    "Incomplete physical-leaf identity metadata (20.73% unresolved) and 149 ambiguous pHash<=6 cross-split pairs mean residual same-leaf correlation cannot be ruled out.",
+    "PlantVillage laboratory/studio backgrounds do not generalize directly to uncontrolled field environments.",
+    "Closed-set 10-class tomato classifier: unrelated plants or unseen diseases may receive high prediction scores.",
+    "Raw Softmax scores ('Điểm dự đoán của mô hình') are not calibrated clinical/agricultural probabilities."
+  ]
+}

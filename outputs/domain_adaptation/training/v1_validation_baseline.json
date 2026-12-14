@@ -1,0 +1,196 @@
+{
+  "generated_at_utc": "2026-12-14T11:21:31.351025+00:00",
+  "v1_checkpoint_sha256": "038a59c326667e0387ae8fbbf857550d8611c1a4129abca41909990d8b097af5",
+  "plantvillage_val": {
+    "n_samples": 2724,
+    "supported_class_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "unweighted_loss": 0.091835,
+    "accuracy": 0.97467,
+    "supported_macro_precision": 0.967616,
+    "supported_macro_recall": 0.972552,
+    "supported_macro_f1": 0.969898,
+    "weighted_f1": 0.974827,
+    "all10_macro_f1": 0.969898,
+    "ge2_support_macro_f1": 0.969898,
+    "per_class": {
+      "0": {
+        "support": 319,
+        "predicted_count": 321,
+        "precision": 0.971963,
+        "recall": 0.978056,
+        "f1": 0.975
+      },
+      "1": {
+        "support": 151,
+        "predicted_count": 162,
+        "precision": 0.895062,
+        "recall": 0.960265,
+        "f1": 0.926518
+      },
+      "2": {
+        "support": 285,
+        "predicted_count": 278,
+        "precision": 0.982014,
+        "recall": 0.957895,
+        "f1": 0.969805
+      },
+      "3": {
+        "support": 144,
+        "predicted_count": 145,
+        "precision": 0.958621,
+        "recall": 0.965278,
+        "f1": 0.961938
+      },
+      "4": {
+        "support": 265,
+        "predicted_count": 263,
+        "precision": 0.977186,
+        "recall": 0.969811,
+        "f1": 0.973485
+      },
+      "5": {
+        "support": 252,
+        "predicted_count": 260,
+        "precision": 0.957692,
+        "recall": 0.988095,
+        "f1": 0.972656
+      },
+      "6": {
+        "support": 212,
+        "predicted_count": 215,
+        "precision": 0.934884,
+        "recall": 0.948113,
+        "f1": 0.941452
+      },
+      "7": {
+        "support": 803,
+        "predicted_count": 794,
+        "precision": 0.998741,
+        "recall": 0.987547,
+        "f1": 0.993112
+      },
+      "8": {
+        "support": 56,
+        "predicted_count": 56,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "9": {
+        "support": 237,
+        "predicted_count": 230,
+        "precision": 1.0,
+        "recall": 0.970464,
+        "f1": 0.985011
+      }
+    }
+  },
+  "plantdoc_val": {
+    "n_samples": 134,
+    "supported_class_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "unweighted_loss": 7.275373,
+    "accuracy": 0.283582,
+    "supported_macro_precision": 0.21087,
+    "supported_macro_recall": 0.216857,
+    "supported_macro_f1": 0.160553,
+    "weighted_f1": 0.219502,
+    "all10_macro_f1": 0.144498,
+    "ge2_support_macro_f1": 0.180622,
+    "per_class": {
+      "0": {
+        "support": 19,
+        "predicted_count": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "1": {
+        "support": 16,
+        "predicted_count": 52,
+        "precision": 0.230769,
+        "recall": 0.75,
+        "f1": 0.352941
+      },
+      "2": {
+        "support": 20,
+        "predicted_count": 54,
+        "precision": 0.240741,
+        "recall": 0.65,
+        "f1": 0.351351
+      },
+      "3": {
+        "support": 17,
+        "predicted_count": 5,
+        "precision": 0.4,
+        "recall": 0.117647,
+        "f1": 0.181818
+      },
+      "4": {
+        "support": 28,
+        "predicted_count": 19,
+        "precision": 0.526316,
+        "recall": 0.357143,
+        "f1": 0.425532
+      },
+      "5": {
+        "support": 1,
+        "predicted_count": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "6": {
+        "support": 0,
+        "predicted_count": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "7": {
+        "support": 13,
+        "predicted_count": 2,
+        "precision": 0.5,
+        "recall": 0.076923,
+        "f1": 0.133333
+      },
+      "8": {
+        "support": 9,
+        "predicted_count": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "9": {
+        "support": 11,
+        "predicted_count": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    }
+  },
+  "combined_selection_score_S_v1": 0.565226,
+  "formula": "S = 0.5 * PV_Val_MacroF1 + 0.5 * PD_Val_MacroF1 (PD_Val_MacroF1 uses 9 supported classes)",
+  "note": "PlantDoc Val includes 1 Spider Mites sample (class 5) which makes 9-class macro F1 sensitive by ~0.111 per single sample."
+}

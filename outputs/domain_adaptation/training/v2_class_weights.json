@@ -1,0 +1,107 @@
+{
+  "formula": "moderated_w_c = normalize_mean1(clip(sqrt(N_draws / (K * E_c)), 0.5, 2.0))",
+  "rationale": "Prevents double-compensating class imbalance because PV draws are already stratified (320/class) and PlantDoc Spider Mites (1 train image) is capped at 2 draws.",
+  "total_epoch_draws": 6400,
+  "weights": [
+    {
+      "class_index": 0,
+      "canonical_label_en": "Bacterial Spot",
+      "pv_draws": 320,
+      "pd_draws": 486,
+      "total_effective_draws": 806,
+      "sampling_prob_pct": 12.59,
+      "raw_inverse_freq_weight": 0.794045,
+      "moderated_weight": 0.851856
+    },
+    {
+      "class_index": 1,
+      "canonical_label_en": "Early Blight",
+      "pv_draws": 320,
+      "pd_draws": 378,
+      "total_effective_draws": 698,
+      "sampling_prob_pct": 10.91,
+      "raw_inverse_freq_weight": 0.916905,
+      "moderated_weight": 0.91539
+    },
+    {
+      "class_index": 2,
+      "canonical_label_en": "Late Blight",
+      "pv_draws": 320,
+      "pd_draws": 474,
+      "total_effective_draws": 794,
+      "sampling_prob_pct": 12.41,
+      "raw_inverse_freq_weight": 0.806045,
+      "moderated_weight": 0.858269
+    },
+    {
+      "class_index": 3,
+      "canonical_label_en": "Leaf Mold",
+      "pv_draws": 320,
+      "pd_draws": 402,
+      "total_effective_draws": 722,
+      "sampling_prob_pct": 11.28,
+      "raw_inverse_freq_weight": 0.886427,
+      "moderated_weight": 0.900047
+    },
+    {
+      "class_index": 4,
+      "canonical_label_en": "Septoria Leaf Spot",
+      "pv_draws": 320,
+      "pd_draws": 654,
+      "total_effective_draws": 974,
+      "sampling_prob_pct": 15.22,
+      "raw_inverse_freq_weight": 0.657084,
+      "moderated_weight": 0.774915
+    },
+    {
+      "class_index": 5,
+      "canonical_label_en": "Spider Mites",
+      "pv_draws": 320,
+      "pd_draws": 2,
+      "total_effective_draws": 322,
+      "sampling_prob_pct": 5.03,
+      "raw_inverse_freq_weight": 1.987578,
+      "moderated_weight": 1.347739
+    },
+    {
+      "class_index": 6,
+      "canonical_label_en": "Target Spot",
+      "pv_draws": 320,
+      "pd_draws": 0,
+      "total_effective_draws": 320,
+      "sampling_prob_pct": 5.0,
+      "raw_inverse_freq_weight": 2.0,
+      "moderated_weight": 1.351944
+    },
+    {
+      "class_index": 7,
+      "canonical_label_en": "Tomato Yellow Leaf Curl Virus",
+      "pv_draws": 320,
+      "pd_draws": 330,
+      "total_effective_draws": 650,
+      "sampling_prob_pct": 10.16,
+      "raw_inverse_freq_weight": 0.984615,
+      "moderated_weight": 0.948587
+    },
+    {
+      "class_index": 8,
+      "canonical_label_en": "Tomato Mosaic Virus",
+      "pv_draws": 320,
+      "pd_draws": 210,
+      "total_effective_draws": 530,
+      "sampling_prob_pct": 8.28,
+      "raw_inverse_freq_weight": 1.207547,
+      "moderated_weight": 1.050499
+    },
+    {
+      "class_index": 9,
+      "canonical_label_en": "Healthy",
+      "pv_draws": 320,
+      "pd_draws": 264,
+      "total_effective_draws": 584,
+      "sampling_prob_pct": 9.12,
+      "raw_inverse_freq_weight": 1.09589,
+      "moderated_weight": 1.000754
+    }
+  ]
+}

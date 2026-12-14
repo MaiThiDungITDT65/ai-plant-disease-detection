@@ -1,0 +1,81 @@
+{
+  "generated_at_utc": "2026-12-14T04:13:27.168765+00:00",
+  "random_seed": 42,
+  "target_ratios": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "clean_retained_total": 18146,
+  "splits": {
+    "train": {
+      "count": 12699,
+      "pct": 69.98,
+      "unified_groups": 5624
+    },
+    "val": {
+      "count": 2724,
+      "pct": 15.01,
+      "unified_groups": 1207
+    },
+    "test": {
+      "count": 2723,
+      "pct": 15.01,
+      "unified_groups": 1204
+    }
+  },
+  "checksums_sha256": {
+    "class_mapping.json": "ef54117848f22c514b13da50028a10fa247b6e1231386d9cd784af1a349ba8fe",
+    "dataset_manifest.csv": "d2f143f189f4f57b68d4166106233a1ef39eb63295d335221d09eb2c49532eb4",
+    "train.csv": "fbc50c0b68f994abfa5e06c75de304a8f05643b23375f8be55f421e89892115e",
+    "val.csv": "aef760994215a8e386386f20a92ea5dd75f940df663502043f40de426b62b99c",
+    "test.csv": "aba8da249e756a2a5f1a71854752ddc94d299bb824309aff244bc82eacbecebe"
+  },
+  "leakage_checks": {
+    "sample_id_overlaps": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "relative_path_overlaps": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "file_sha256_overlaps": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "pixel_hash_overlaps": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "verified_leaf_group_overlaps": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "unified_group_overlaps": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "accepted_near_duplicate_cross_split_edges": 0,
+    "classes_per_split": {
+      "train": 10,
+      "val": 10,
+      "test": 10
+    },
+    "excluded_samples_in_splits": {
+      "train": 0,
+      "val": 0,
+      "test": 0
+    },
+    "exact_count_reconciliation": true,
+    "ambiguous_candidates_cross_split_phash_le6": 149,
+    "ambiguous_candidates_cross_split_phash_le8": 990,
+    "all_hard_checks_passed": true
+  }
+}

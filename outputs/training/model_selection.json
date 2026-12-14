@@ -1,0 +1,99 @@
+{
+  "selected_architecture": "mobilenet_v3_small",
+  "selected_checkpoint": "models/mobilenet_v3_small_best.pt",
+  "checkpoint_sha256": "038a59c326667e0387ae8fbbf857550d8611c1a4129abca41909990d8b097af5",
+  "selection_metric": "validation_macro_f1",
+  "best_val_macro_f1": 0.969898,
+  "validation_accuracy": 0.97467,
+  "validation_macro_precision": 0.967616,
+  "validation_macro_recall": 0.972552,
+  "validation_weighted_f1": 0.974827,
+  "best_val_loss": 0.102104,
+  "best_epoch": 7,
+  "training_stage": "finetune",
+  "input_size": 224,
+  "normalization": {
+    "source": "imagenet_official",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "gradcam_target_layer": "backbone.features.12",
+  "class_mapping": [
+    {
+      "class_index": 0,
+      "raw_dir_name": "Tomato___Bacterial_spot",
+      "canonical_label_en": "Bacterial Spot",
+      "display_label_vi": "Đốm vi khuẩn"
+    },
+    {
+      "class_index": 1,
+      "raw_dir_name": "Tomato___Early_blight",
+      "canonical_label_en": "Early Blight",
+      "display_label_vi": "Bệnh cháy lá sớm"
+    },
+    {
+      "class_index": 2,
+      "raw_dir_name": "Tomato___Late_blight",
+      "canonical_label_en": "Late Blight",
+      "display_label_vi": "Bệnh mốc sương"
+    },
+    {
+      "class_index": 3,
+      "raw_dir_name": "Tomato___Leaf_Mold",
+      "canonical_label_en": "Leaf Mold",
+      "display_label_vi": "Bệnh mốc lá"
+    },
+    {
+      "class_index": 4,
+      "raw_dir_name": "Tomato___Septoria_leaf_spot",
+      "canonical_label_en": "Septoria Leaf Spot",
+      "display_label_vi": "Đốm lá Septoria"
+    },
+    {
+      "class_index": 5,
+      "raw_dir_name": "Tomato___Spider_mites Two-spotted_spider_mite",
+      "canonical_label_en": "Spider Mites",
+      "display_label_vi": "Tổn thương do nhện đỏ"
+    },
+    {
+      "class_index": 6,
+      "raw_dir_name": "Tomato___Target_Spot",
+      "canonical_label_en": "Target Spot",
+      "display_label_vi": "Bệnh đốm vòng"
+    },
+    {
+      "class_index": 7,
+      "raw_dir_name": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "canonical_label_en": "Tomato Yellow Leaf Curl Virus",
+      "display_label_vi": "Virus xoăn vàng lá cà chua"
+    },
+    {
+      "class_index": 8,
+      "raw_dir_name": "Tomato___Tomato_mosaic_virus",
+      "canonical_label_en": "Tomato Mosaic Virus",
+      "display_label_vi": "Virus khảm cà chua"
+    },
+    {
+      "class_index": 9,
+      "raw_dir_name": "Tomato___healthy",
+      "canonical_label_en": "Healthy",
+      "display_label_vi": "Lá khỏe mạnh"
+    }
+  ],
+  "manifest_checksums": {
+    "class_mapping.json": "ef54117848f22c514b13da50028a10fa247b6e1231386d9cd784af1a349ba8fe",
+    "train.csv": "fbc50c0b68f994abfa5e06c75de304a8f05643b23375f8be55f421e89892115e",
+    "val.csv": "aef760994215a8e386386f20a92ea5dd75f940df663502043f40de426b62b99c",
+    "test.csv": "aba8da249e756a2a5f1a71854752ddc94d299bb824309aff244bc82eacbecebe"
+  },
+  "selection_rationale": "Selected 'mobilenet_v3_small' (stage='finetune', epoch=7) because it achieved the highest validation macro F1 (0.969898) on the frozen validation split (n=2,724), compared against the competing trainable model and majority-class baseline.",
+  "selection_timestamp_utc": "2026-12-14T07:16:48.481301+00:00"
+}

@@ -1,0 +1,296 @@
+{
+  "exact_duplicate_summary": {
+    "readable_images_checked": 18160,
+    "exact_file_sha256_duplicate_excess_count": 14,
+    "decoded_pixel_hash_duplicate_excess_count": 14,
+    "same_label_clusters_count": 14,
+    "same_label_duplicates_excluded": 14,
+    "conflicting_label_clusters_count": 0,
+    "conflicting_label_samples_quarantined": 0,
+    "total_exact_duplicate_exclusions": 14,
+    "encoding_diff_only_clusters": 0,
+    "same_label_clusters": [
+      {
+        "duplicate_group_id": "EXACT_DUP_0001",
+        "class": "Tomato___Late_blight",
+        "representative_sample_id": "PV_TOM_03348",
+        "sample_ids": [
+          "PV_TOM_03348",
+          "PV_TOM_03481"
+        ],
+        "relative_paths": [
+          "data/raw/color/Tomato___Late_blight/1a69b38b-c4eb-42c4-9584-bcb14fb8db0c___GHLB2 Leaf 9011.JPG",
+          "data/raw/color/Tomato___Late_blight/2c47b891-3c97-48f1-a2cc-5aa53d3a1148___GHLB2 Leaf 9011.JPG"
+        ],
+        "unique_file_sha256_count": 1,
+        "unique_pixel_hash_count": 1,
+        "action": "retained_representative_only"
+      },
+      {
+        "duplicate_group_id": "EXACT_DUP_0002",
+        "class": "Tomato___Late_blight",
+        "representative_sample_id": "PV_TOM_03603",
+        "sample_ids": [
+          "PV_TOM_03603",
+          "PV_TOM_03830"
+        ],
+        "relative_paths": [
+          "data/raw/color/Tomato___Late_blight/3fae9c64-18f0-4a67-9f97-554248bb1bed___GHLB_PS Leaf 24 Day 16.jpg",
+          "data/raw/color/Tomato___Late_blight/5de6da85-f8c4-48c4-b463-3e6bd78884cc___GHLB_PS Leaf 24 Day 16.jpg"
+        ],
+        "unique_file_sha256_count": 1,
+        "unique_pixel_hash_count": 1,
+        "action": "retained_representative_only"
+      },
+      {
+        "duplicate_group_id": "EXACT_DUP_0003",
+        "class": "Tomato___Late_blight",
+        "representative_sample_id": "PV_TOM_03683",
+        "sample_ids": [
+          "PV_TOM_03683",
+          "PV_TOM_04529"
+        ],
+        "relative_paths": [
+          "data/raw/color/Tomato___Late_blight/48c55974-9fe9-4f4b-94f7-c8cd127d1e05___GHLB_PS Leaf 23.7 Day 13.jpg",
+          "data/raw/color/Tomato___Late_blight/bd4f09bd-ee85-4ab1-bce0-8cde3fdd7f1b___GHLB_PS Leaf 23.7 Day 13.jpg"
+        ],
+        "unique_file_sha256_count": 1,
+        "unique_pixel_hash_count": 1,
+        "action": "retained_representative_only"
+      },
+      {
+        "duplicate_group_id": "EXACT_DUP_0004",
+        "class": "Tomato___Late_blight",
+        "representative_sample_id": "PV_TOM_03775",
+        "sample_ids": [
+          "PV_TOM_03775",
+          "PV_TOM_04824"
+        ],
+        "relative_paths": [
+          "data/raw/color/Tomato___Late_blight/5688ea99-c949-41d0-bbab-9cbf0ffb8bcd___GHLB2 Leaf 8677.JPG",
+          "data/raw/color/Tomato___Late_blight/e20107e7-137f-400e-817f-5dc4c58e5d70___GHLB2 Leaf 8677.JPG"
+        ],
+        "unique_file_sha256_count": 1,
+        "unique_pixel_hash_count": 1,
+        "action": "retained_representative_only"
+      },
+      {
+        "duplicate_group_id": "EXACT_DUP_0005",
+        "class": "Tomato___Late_blight",
+        "representative_sample_id": "PV_TOM_03839",
+        "sample_ids": [
+          "PV_TOM_03839",
+          "PV_TOM_04858"
+        ],
+        "relative_paths": [
+          "data/raw/color/Tomato___Late_blight/5f21282c-e2ef-4c4a-ace1-b5701fe7effc___GHLB2 Leaf 8999.JPG",
+          "data/raw/color/Tomato___Late_blight/e5d707cd-077c-43af-bda9-6138e516ff51___GHLB2 Leaf 8999.JPG"
+        ],
+        "unique_file_sha256_count": 1,
+        "unique_pixel_hash_count": 1,
+        "action": "retained_representative_only"
+      },
+      {
+        "duplicate_group_id": "EXACT_DUP_0006",
+        "class": "Tomato___Late_blight",
+        "representative_sample_id": "PV_TOM_04114",
+        "sample_ids": [
+          "PV_TOM_04114",
+          "PV_TOM_04748"
+        ],
+        "relative_paths": [
+          "data/raw/color/Tomato___Late_blight/861d8b00-57a4-46b0-b51a-09d102dbe119___GHLB_PS Leaf 24 Day 13.jpg",
+          "data/raw/color/Tomato___Late_blight/d82b634e-9a19-497b-b698-aaf100d622a1___GHLB_PS Leaf 24 Day 13.jpg"
+        ],
+        "unique_file_sha256_count": 1,
+        "unique_pixel_hash_count": 1,
+        "action": "retained_representative_only"
+      },
+      {
+        "duplicate_group_id": "EXACT_DUP_0007",
+        "class": "Tomato___Late_blight",
+        "representative_sample_id": "PV_TOM_04258",
+        "sample_ids": [
+          "PV_TOM_04258",
+          "PV_TOM_04559"
+        ],
+        "relative_paths": [
+          "data/raw/color/Tomato___Late_blight/98586693-fe1f-4ea0-8e27-4501b61cf09b___GHLB_PS Leaf 23.5 Day 13.jpg",
+          "data/raw/color/Tomato___Late_blight/c1775bad-7c02-41fb-bb7d-f8df91d60ac3___GHLB_PS Leaf 23.5 Day 13.jpg"
+        ],
+        "unique_file_sha256_count": 1,
+        "unique_pixel_hash_count": 1,
+        "action": "retained_representative_only"
+      },
+      {
+        "duplicate_group_id": "EXACT_DUP_0008",
+        "class": "Tomato___Late_blight",
+        "representative_sample_id": "PV_TOM_04736",
+        "sample_ids": [
+          "PV_TOM_04736",
+          "PV_TOM_04747"
+        ],
+        "relative_paths": [
+          "data/raw/color/Tomato___Late_blight/d6e6897a-5083-4914-9903-804c5684a956___GHLB2 Leaf 102.JPG",
+          "data/raw/color/Tomato___Late_blight/d81682aa-746b-4e07-af2b-52ebb6f4c017___GHLB2 Leaf 102.JPG"
+        ],
+        "unique_file_sha256_count": 1,
+        "unique_pixel_hash_count": 1,
+        "action": "retained_representative_only"
+      },
+      {
+        "duplicate_group_id": "EXACT_DUP_0009",
+        "class": "Tomato___healthy",
+        "representative_sample_id": "PV_TOM_16604",
+        "sample_ids": [
+          "PV_TOM_16604",
+          "PV_TOM_16906"
+        ],
+        "relative_paths": [
+          "data/raw/color/Tomato___healthy/068e324c-faf6-40d6-8f83-578907f1cac5___GH_HL Leaf 466.1.JPG",
+          "data/raw/color/Tomato___healthy/34c81c57-e1fa-49dd-a49d-34fe8b2385fe___GH_HL Leaf 466.1.JPG"
+        ],
+        "unique_file_sha256_count": 1,
+        "unique_pixel_hash_count": 1,
+        "action": "retained_representative_only"
+      },
+      {
+        "duplicate_group_id": "EXACT_DUP_0010",
+        "class": "Tomato___healthy",
+        "representative_sample_id": "PV_TOM_16739",
+        "sample_ids": [
+          "PV_TOM_16739",
+          "PV_TOM_17874"
+        ],
+        "relative_paths": [
+          "data/raw/color/Tomato___healthy/1af0bfe1-4bcf-4b8b-be66-5d0953eb647e___GH_HL Leaf 482.2.JPG",
+          "data/raw/color/Tomato___healthy/cfd491d6-4af5-4728-8f0e-0d330a07174a___GH_HL Leaf 482.2.JPG"
+        ],
+        "unique_file_sha256_count": 1,
+        "unique_pixel_hash_count": 1,
+        "action": "retained_representative_only"
+      },
+      {
+        "duplicate_group_id": "EXACT_DUP_0011",
+        "class": "Tomato___healthy",
+        "representative_sample_id": "PV_TOM_16912",
+        "sample_ids": [
+          "PV_TOM_16912",
+          "PV_TOM_17089"
+        ],
+        "relative_paths": [
+          "data/raw/color/Tomato___healthy/37203047-d8ba-43f7-b31e-d496c41c569c___GH_HL Leaf 389.JPG",
+          "data/raw/color/Tomato___healthy/505465db-407b-4e0a-8110-7479dad5261c___GH_HL Leaf 389.JPG"
+        ],
+        "unique_file_sha256_count": 1,
+        "unique_pixel_hash_count": 1,
+        "action": "retained_representative_only"
+      },
+      {
+        "duplicate_group_id": "EXACT_DUP_0012",
+        "class": "Tomato___healthy",
+        "representative_sample_id": "PV_TOM_16916",
+        "sample_ids": [
+          "PV_TOM_16916",
+          "PV_TOM_18031"
+        ],
+        "relative_paths": [
+          "data/raw/color/Tomato___healthy/37aad83b-7ff8-4b35-b3ed-fb8e0f54910b___GH_HL Leaf 342.1.JPG",
+          "data/raw/color/Tomato___healthy/e786ac89-29fe-47e3-b49e-b9a9ee7edd9d___GH_HL Leaf 342.1.JPG"
+        ],
+        "unique_file_sha256_count": 1,
+        "unique_pixel_hash_count": 1,
+        "action": "retained_representative_only"
+      },
+      {
+        "duplicate_group_id": "EXACT_DUP_0013",
+        "class": "Tomato___healthy",
+        "representative_sample_id": "PV_TOM_17028",
+        "sample_ids": [
+          "PV_TOM_17028",
+          "PV_TOM_17613"
+        ],
+        "relative_paths": [
+          "data/raw/color/Tomato___healthy/488feb1c-4b9f-44e7-8aa6-4103a9601f5f___GH_HL Leaf 434.JPG",
+          "data/raw/color/Tomato___healthy/a5de43e7-fc2f-4a14-a8e6-c0f2f94c84f1___GH_HL Leaf 434.JPG"
+        ],
+        "unique_file_sha256_count": 1,
+        "unique_pixel_hash_count": 1,
+        "action": "retained_representative_only"
+      },
+      {
+        "duplicate_group_id": "EXACT_DUP_0014",
+        "class": "Tomato___healthy",
+        "representative_sample_id": "PV_TOM_17528",
+        "sample_ids": [
+          "PV_TOM_17528",
+          "PV_TOM_17889"
+        ],
+        "relative_paths": [
+          "data/raw/color/Tomato___healthy/9662364c-aaba-45e3-b907-10792d60578c___GH_HL Leaf 220.JPG",
+          "data/raw/color/Tomato___healthy/d2ce7896-6fa4-45e6-96c5-d162da0e3e1c___GH_HL Leaf 220.JPG"
+        ],
+        "unique_file_sha256_count": 1,
+        "unique_pixel_hash_count": 1,
+        "action": "retained_representative_only"
+      }
+    ],
+    "conflicting_label_clusters": []
+  },
+  "near_duplicate_threshold": {
+    "accepted_max_phash_dist": 4,
+    "accepted_max_dhash_dist": 6
+  },
+  "near_duplicate_threshold_sweep": [
+    {
+      "preset": "strict_0_2",
+      "max_phash_dist": 0,
+      "max_dhash_dist": 2,
+      "total_pairs": 0,
+      "same_class_pairs": 0,
+      "cross_class_pairs": 0,
+      "near_dup_clusters_count": 0,
+      "largest_near_dup_cluster_size": 1
+    },
+    {
+      "preset": "high_2_4",
+      "max_phash_dist": 2,
+      "max_dhash_dist": 4,
+      "total_pairs": 0,
+      "same_class_pairs": 0,
+      "cross_class_pairs": 0,
+      "near_dup_clusters_count": 0,
+      "largest_near_dup_cluster_size": 1
+    },
+    {
+      "preset": "high_4_6",
+      "max_phash_dist": 4,
+      "max_dhash_dist": 6,
+      "total_pairs": 6,
+      "same_class_pairs": 6,
+      "cross_class_pairs": 0,
+      "near_dup_clusters_count": 6,
+      "largest_near_dup_cluster_size": 2
+    },
+    {
+      "preset": "moderate_6_8",
+      "max_phash_dist": 6,
+      "max_dhash_dist": 8,
+      "total_pairs": 61,
+      "same_class_pairs": 60,
+      "cross_class_pairs": 1,
+      "near_dup_clusters_count": 58,
+      "largest_near_dup_cluster_size": 3
+    },
+    {
+      "preset": "broad_8_10",
+      "max_phash_dist": 8,
+      "max_dhash_dist": 10,
+      "total_pairs": 241,
+      "same_class_pairs": 225,
+      "cross_class_pairs": 16,
+      "near_dup_clusters_count": 204,
+      "largest_near_dup_cluster_size": 7
+    }
+  ]
+}

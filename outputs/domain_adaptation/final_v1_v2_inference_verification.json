@@ -1,0 +1,384 @@
+{
+  "verified_at_utc": "2026-12-14T14:00:29.722686+00:00",
+  "v1_checkpoint_sha256": "038a59c326667e0387ae8fbbf857550d8611c1a4129abca41909990d8b097af5",
+  "v2_checkpoint_sha256": "f4de054068c9979e32e9fe720318ee1a488763f0cfd137d4e74d2409b3e0363c",
+  "v1_hooks_remaining": 0,
+  "v2_hooks_remaining": 0,
+  "v1_param_delta": 0.0,
+  "v2_param_delta": 0.0,
+  "corrupted_input_rejected": true,
+  "samples_tested": 7,
+  "records": [
+    {
+      "category": "plantvillage_val",
+      "sample_id": "PV_TOM_09460",
+      "relative_path": "data/raw/color/Tomato___Target_Spot/04a27dd5-fdd0-40b7-aa5a-527e15f84a99___Com.G_TgS_FL 9679.JPG",
+      "ground_truth_index": 6,
+      "ground_truth_en": "Target Spot",
+      "v1": {
+        "predicted_index": 6,
+        "predicted_en": "Target Spot",
+        "predicted_vi": "Bệnh đốm vòng",
+        "top1_score": 0.994847,
+        "correct": true,
+        "top3": [
+          {
+            "en": "Target Spot",
+            "score": 0.994847
+          },
+          {
+            "en": "Spider Mites",
+            "score": 0.005103
+          },
+          {
+            "en": "Septoria Leaf Spot",
+            "score": 3.5e-05
+          }
+        ],
+        "gradcam_layer": "backbone.features.12",
+        "gradcam_nonzero": true
+      },
+      "v2": {
+        "predicted_index": 6,
+        "predicted_en": "Target Spot",
+        "predicted_vi": "Bệnh đốm vòng",
+        "top1_score": 0.898879,
+        "correct": true,
+        "top3": [
+          {
+            "en": "Target Spot",
+            "score": 0.898879
+          },
+          {
+            "en": "Spider Mites",
+            "score": 0.100843
+          },
+          {
+            "en": "Septoria Leaf Spot",
+            "score": 0.000149
+          }
+        ],
+        "gradcam_layer": "backbone.features.12",
+        "gradcam_nonzero": true
+      }
+    },
+    {
+      "category": "plantvillage_val",
+      "sample_id": "PV_TOM_16203",
+      "relative_path": "data/raw/color/Tomato___Tomato_mosaic_virus/03b6acc7-41a6-4670-b47c-bef6d4baea18___PSU_CG 2363.JPG",
+      "ground_truth_index": 8,
+      "ground_truth_en": "Tomato Mosaic Virus",
+      "v1": {
+        "predicted_index": 8,
+        "predicted_en": "Tomato Mosaic Virus",
+        "predicted_vi": "Virus khảm cà chua",
+        "top1_score": 0.999825,
+        "correct": true,
+        "top3": [
+          {
+            "en": "Tomato Mosaic Virus",
+            "score": 0.999825
+          },
+          {
+            "en": "Early Blight",
+            "score": 0.000169
+          },
+          {
+            "en": "Spider Mites",
+            "score": 5e-06
+          }
+        ],
+        "gradcam_layer": "backbone.features.12",
+        "gradcam_nonzero": true
+      },
+      "v2": {
+        "predicted_index": 8,
+        "predicted_en": "Tomato Mosaic Virus",
+        "predicted_vi": "Virus khảm cà chua",
+        "top1_score": 0.999552,
+        "correct": true,
+        "top3": [
+          {
+            "en": "Tomato Mosaic Virus",
+            "score": 0.999552
+          },
+          {
+            "en": "Early Blight",
+            "score": 0.000344
+          },
+          {
+            "en": "Spider Mites",
+            "score": 5.2e-05
+          }
+        ],
+        "gradcam_layer": "backbone.features.12",
+        "gradcam_nonzero": true
+      }
+    },
+    {
+      "category": "plantdoc_test_v2_corrected",
+      "sample_id": "EXT_PD_0687",
+      "relative_path": "data/external/plantdoc/test/Tomato leaf/1684.jpg",
+      "ground_truth_index": 9,
+      "ground_truth_en": "Healthy",
+      "v1": {
+        "predicted_index": 2,
+        "predicted_en": "Late Blight",
+        "predicted_vi": "Bệnh mốc sương",
+        "top1_score": 0.999367,
+        "correct": false,
+        "top3": [
+          {
+            "en": "Late Blight",
+            "score": 0.999367
+          },
+          {
+            "en": "Septoria Leaf Spot",
+            "score": 0.000613
+          },
+          {
+            "en": "Tomato Yellow Leaf Curl Virus",
+            "score": 1.5e-05
+          }
+        ],
+        "gradcam_layer": "backbone.features.12",
+        "gradcam_nonzero": true
+      },
+      "v2": {
+        "predicted_index": 9,
+        "predicted_en": "Healthy",
+        "predicted_vi": "Lá khỏe mạnh",
+        "top1_score": 0.984759,
+        "correct": true,
+        "top3": [
+          {
+            "en": "Healthy",
+            "score": 0.984759
+          },
+          {
+            "en": "Bacterial Spot",
+            "score": 0.013226
+          },
+          {
+            "en": "Leaf Mold",
+            "score": 0.000612
+          }
+        ],
+        "gradcam_layer": "backbone.features.12",
+        "gradcam_nonzero": true
+      }
+    },
+    {
+      "category": "plantdoc_test_v2_corrected",
+      "sample_id": "EXT_PD_0690",
+      "relative_path": "data/external/plantdoc/test/Tomato leaf/DSCN1015.JPG.jpg",
+      "ground_truth_index": 9,
+      "ground_truth_en": "Healthy",
+      "v1": {
+        "predicted_index": 2,
+        "predicted_en": "Late Blight",
+        "predicted_vi": "Bệnh mốc sương",
+        "top1_score": 0.97981,
+        "correct": false,
+        "top3": [
+          {
+            "en": "Late Blight",
+            "score": 0.97981
+          },
+          {
+            "en": "Early Blight",
+            "score": 0.020183
+          },
+          {
+            "en": "Tomato Yellow Leaf Curl Virus",
+            "score": 5e-06
+          }
+        ],
+        "gradcam_layer": "backbone.features.12",
+        "gradcam_nonzero": true
+      },
+      "v2": {
+        "predicted_index": 9,
+        "predicted_en": "Healthy",
+        "predicted_vi": "Lá khỏe mạnh",
+        "top1_score": 0.999774,
+        "correct": true,
+        "top3": [
+          {
+            "en": "Healthy",
+            "score": 0.999774
+          },
+          {
+            "en": "Leaf Mold",
+            "score": 0.000121
+          },
+          {
+            "en": "Late Blight",
+            "score": 7.6e-05
+          }
+        ],
+        "gradcam_layer": "backbone.features.12",
+        "gradcam_nonzero": true
+      }
+    },
+    {
+      "category": "plantdoc_test_v2_still_incorrect",
+      "sample_id": "EXT_PD_0684",
+      "relative_path": "data/external/plantdoc/test/Tomato Early blight leaf/earlyblight21_.jpg",
+      "ground_truth_index": 1,
+      "ground_truth_en": "Early Blight",
+      "v1": {
+        "predicted_index": 2,
+        "predicted_en": "Late Blight",
+        "predicted_vi": "Bệnh mốc sương",
+        "top1_score": 0.999981,
+        "correct": false,
+        "top3": [
+          {
+            "en": "Late Blight",
+            "score": 0.999981
+          },
+          {
+            "en": "Septoria Leaf Spot",
+            "score": 1.7e-05
+          },
+          {
+            "en": "Bacterial Spot",
+            "score": 1e-06
+          }
+        ],
+        "gradcam_layer": "backbone.features.12",
+        "gradcam_nonzero": true
+      },
+      "v2": {
+        "predicted_index": 0,
+        "predicted_en": "Bacterial Spot",
+        "predicted_vi": "Đốm vi khuẩn",
+        "top1_score": 0.428413,
+        "correct": false,
+        "top3": [
+          {
+            "en": "Bacterial Spot",
+            "score": 0.428413
+          },
+          {
+            "en": "Leaf Mold",
+            "score": 0.339496
+          },
+          {
+            "en": "Early Blight",
+            "score": 0.161478
+          }
+        ],
+        "gradcam_layer": "backbone.features.12",
+        "gradcam_nonzero": true
+      }
+    },
+    {
+      "category": "plantdoc_test_v2_still_incorrect",
+      "sample_id": "EXT_PD_0688",
+      "relative_path": "data/external/plantdoc/test/Tomato leaf/2013-08-20-06.jpg",
+      "ground_truth_index": 9,
+      "ground_truth_en": "Healthy",
+      "v1": {
+        "predicted_index": 3,
+        "predicted_en": "Leaf Mold",
+        "predicted_vi": "Bệnh mốc lá",
+        "top1_score": 0.981164,
+        "correct": false,
+        "top3": [
+          {
+            "en": "Leaf Mold",
+            "score": 0.981164
+          },
+          {
+            "en": "Early Blight",
+            "score": 0.013556
+          },
+          {
+            "en": "Tomato Yellow Leaf Curl Virus",
+            "score": 0.003581
+          }
+        ],
+        "gradcam_layer": "backbone.features.12",
+        "gradcam_nonzero": true
+      },
+      "v2": {
+        "predicted_index": 8,
+        "predicted_en": "Tomato Mosaic Virus",
+        "predicted_vi": "Virus khảm cà chua",
+        "top1_score": 0.37059,
+        "correct": false,
+        "top3": [
+          {
+            "en": "Tomato Mosaic Virus",
+            "score": 0.37059
+          },
+          {
+            "en": "Leaf Mold",
+            "score": 0.231491
+          },
+          {
+            "en": "Tomato Yellow Leaf Curl Virus",
+            "score": 0.180001
+          }
+        ],
+        "gradcam_layer": "backbone.features.12",
+        "gradcam_nonzero": true
+      }
+    },
+    {
+      "category": "plantdoc_test_v2_regressed",
+      "sample_id": "EXT_PD_0679",
+      "relative_path": "data/external/plantdoc/test/Tomato Early blight leaf/100983448.jpg",
+      "ground_truth_index": 1,
+      "ground_truth_en": "Early Blight",
+      "v1": {
+        "predicted_index": 1,
+        "predicted_en": "Early Blight",
+        "predicted_vi": "Bệnh cháy lá sớm",
+        "top1_score": 0.999999,
+        "correct": true,
+        "top3": [
+          {
+            "en": "Early Blight",
+            "score": 0.999999
+          },
+          {
+            "en": "Late Blight",
+            "score": 1e-06
+          },
+          {
+            "en": "Septoria Leaf Spot",
+            "score": 0.0
+          }
+        ],
+        "gradcam_layer": "backbone.features.12",
+        "gradcam_nonzero": true
+      },
+      "v2": {
+        "predicted_index": 0,
+        "predicted_en": "Bacterial Spot",
+        "predicted_vi": "Đốm vi khuẩn",
+        "top1_score": 0.666551,
+        "correct": false,
+        "top3": [
+          {
+            "en": "Bacterial Spot",
+            "score": 0.666551
+          },
+          {
+            "en": "Early Blight",
+            "score": 0.317735
+          },
+          {
+            "en": "Septoria Leaf Spot",
+            "score": 0.014148
+          }
+        ],
+        "gradcam_layer": "backbone.features.12",
+        "gradcam_nonzero": true
+      }
+    }
+  ]
+}

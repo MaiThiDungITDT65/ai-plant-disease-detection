@@ -1,0 +1,183 @@
+{
+  "generated_at_utc": "2026-12-14T14:01:22.354641+00:00",
+  "plantvillage_held_out_test": {
+    "n_samples": 2723,
+    "n_correct": 2672,
+    "n_incorrect": 51,
+    "accuracy": 0.981271,
+    "mean_top1_score_all": 0.979546,
+    "mean_top1_score_correct": 0.984352,
+    "mean_top1_score_incorrect": 0.72776,
+    "median_top1_score_correct": 0.999891,
+    "median_top1_score_incorrect": 0.728057,
+    "score_correctness_auroc": 0.960388,
+    "thresholds": [
+      {
+        "threshold": 0.7,
+        "incorrect_missed_above_or_equal": 28,
+        "incorrect_missed_pct": 54.9,
+        "incorrect_caught_below": 23,
+        "incorrect_caught_pct": 45.1,
+        "correct_flagged_below": 38,
+        "correct_flagged_pct": 1.42
+      },
+      {
+        "threshold": 0.85,
+        "incorrect_missed_above_or_equal": 12,
+        "incorrect_missed_pct": 23.53,
+        "incorrect_caught_below": 39,
+        "incorrect_caught_pct": 76.47,
+        "correct_flagged_below": 81,
+        "correct_flagged_pct": 3.03
+      },
+      {
+        "threshold": 0.9,
+        "incorrect_missed_above_or_equal": 10,
+        "incorrect_missed_pct": 19.61,
+        "incorrect_caught_below": 41,
+        "incorrect_caught_pct": 80.39,
+        "correct_flagged_below": 125,
+        "correct_flagged_pct": 4.68
+      },
+      {
+        "threshold": 0.95,
+        "incorrect_missed_above_or_equal": 5,
+        "incorrect_missed_pct": 9.8,
+        "incorrect_caught_below": 46,
+        "incorrect_caught_pct": 90.2,
+        "correct_flagged_below": 183,
+        "correct_flagged_pct": 6.85
+      },
+      {
+        "threshold": 0.99,
+        "incorrect_missed_above_or_equal": 2,
+        "incorrect_missed_pct": 3.92,
+        "incorrect_caught_below": 49,
+        "incorrect_caught_pct": 96.08,
+        "correct_flagged_below": 392,
+        "correct_flagged_pct": 14.67
+      }
+    ]
+  },
+  "plantdoc_held_out_test": {
+    "n_samples": 68,
+    "n_correct": 21,
+    "n_incorrect": 47,
+    "accuracy": 0.308824,
+    "mean_top1_score_all": 0.87276,
+    "mean_top1_score_correct": 0.931853,
+    "mean_top1_score_incorrect": 0.846357,
+    "median_top1_score_correct": 0.982703,
+    "median_top1_score_incorrect": 0.935168,
+    "score_correctness_auroc": 0.574975,
+    "thresholds": [
+      {
+        "threshold": 0.7,
+        "incorrect_missed_above_or_equal": 34,
+        "incorrect_missed_pct": 72.34,
+        "incorrect_caught_below": 13,
+        "incorrect_caught_pct": 27.66,
+        "correct_flagged_below": 2,
+        "correct_flagged_pct": 9.52
+      },
+      {
+        "threshold": 0.85,
+        "incorrect_missed_above_or_equal": 29,
+        "incorrect_missed_pct": 61.7,
+        "incorrect_caught_below": 18,
+        "incorrect_caught_pct": 38.3,
+        "correct_flagged_below": 4,
+        "correct_flagged_pct": 19.05
+      },
+      {
+        "threshold": 0.9,
+        "incorrect_missed_above_or_equal": 28,
+        "incorrect_missed_pct": 59.57,
+        "incorrect_caught_below": 19,
+        "incorrect_caught_pct": 40.43,
+        "correct_flagged_below": 4,
+        "correct_flagged_pct": 19.05
+      },
+      {
+        "threshold": 0.95,
+        "incorrect_missed_above_or_equal": 22,
+        "incorrect_missed_pct": 46.81,
+        "incorrect_caught_below": 25,
+        "incorrect_caught_pct": 53.19,
+        "correct_flagged_below": 6,
+        "correct_flagged_pct": 28.57
+      },
+      {
+        "threshold": 0.99,
+        "incorrect_missed_above_or_equal": 17,
+        "incorrect_missed_pct": 36.17,
+        "incorrect_caught_below": 30,
+        "incorrect_caught_pct": 63.83,
+        "correct_flagged_below": 12,
+        "correct_flagged_pct": 57.14
+      }
+    ]
+  },
+  "exploratory_user_pilot": {
+    "total_images": 8,
+    "correct_predictions": 3,
+    "incorrect_predictions": 5,
+    "observed_pilot_accuracy": 0.375,
+    "mean_score_correct_pct": 97.57,
+    "mean_score_incorrect_pct": 98.74,
+    "incorrect_exceeding_95_pct": 5,
+    "incorrect_exceeding_70_pct": 5,
+    "images_in_workspace": false,
+    "predicted_labels_recorded": false,
+    "formal_benchmark": false,
+    "note": "Exploratory user-reported internet test (8 images). Original image files and predicted class names are not stored in workspace; not used for formal external metrics or test-set tuning.",
+    "records": [
+      {
+        "expected_category": "Yellow Leaf Curl Virus",
+        "is_correct": true,
+        "top1_score_pct": 92.72
+      },
+      {
+        "expected_category": "Septoria Leaf Spot – Sample 1",
+        "is_correct": false,
+        "top1_score_pct": 99.96
+      },
+      {
+        "expected_category": "Septoria Leaf Spot – Sample 2",
+        "is_correct": true,
+        "top1_score_pct": 100.0
+      },
+      {
+        "expected_category": "Early Blight",
+        "is_correct": false,
+        "top1_score_pct": 96.17
+      },
+      {
+        "expected_category": "Late Blight",
+        "is_correct": true,
+        "top1_score_pct": 100.0
+      },
+      {
+        "expected_category": "Leaf Mold",
+        "is_correct": false,
+        "top1_score_pct": 97.81
+      },
+      {
+        "expected_category": "Tomato Mosaic Virus",
+        "is_correct": false,
+        "top1_score_pct": 99.8
+      },
+      {
+        "expected_category": "Healthy",
+        "is_correct": false,
+        "top1_score_pct": 99.97
+      }
+    ]
+  },
+  "why_070_threshold_fails": [
+    "Closed-set Softmax forces probabilities over 10 classes to sum to 1.0 even under severe domain shift or OOD inputs.",
+    "Training on cleanly separable PlantVillage studio data enlarges logit margins without out-of-distribution density constraints.",
+    "Domain-shift shortcuts bias external/internet images strongly toward a few dominant logit directions (e.g. Early Blight 29/68, Late Blight 25/68 on PlantDoc).",
+    "Empirically, top1_score separates correct vs incorrect fairly on PlantVillage (AUROC=0.960388) but degrades near chance on PlantDoc (AUROC=0.574975), where 0.70 misses 34/47 (72.34%) errors."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "decision_timestamp_utc": "2026-12-14T11:37:48.471676+00:00",
+  "selected_deployment_version": "v2",
+  "selected_architecture": "mobilenet_v3_small",
+  "selected_checkpoint": "models/mobilenet_v3_small_v2_best.pt",
+  "selected_checkpoint_sha256": "f4de054068c9979e32e9fe720318ee1a488763f0cfd137d4e74d2409b3e0363c",
+  "v2_accepted": true,
+  "v2_candidate_exists": true,
+  "rules_checked": {
+    "pv_val_floor_ge_094": true,
+    "pd_val_macro_f1_gt_v1": true,
+    "combined_score_S_gt_v1": true,
+    "checkpoint_reload_and_safety_ok": true
+  },
+  "v1_validation_summary": {
+    "pv_val_macro_f1": 0.969898,
+    "pd_val_macro_f1": 0.160553,
+    "combined_score_S": 0.565226
+  },
+  "v2_validation_summary": {
+    "best_epoch": 8,
+    "pv_val_macro_f1": 0.958151,
+    "pd_val_macro_f1": 0.440712,
+    "combined_score_S": 0.699431
+  },
+  "rationale": "V2 Epoch 8 satisfied PV_Val_MacroF1=0.958151 >= 0.94, improved PD_Val_MacroF1 (0.160553 -> 0.440712), and improved combined score S (0.565226 -> 0.699431) with all reload & Grad-CAM safety checks passed."
+}

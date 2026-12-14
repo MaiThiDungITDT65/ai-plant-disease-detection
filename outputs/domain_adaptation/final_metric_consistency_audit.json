@@ -1,0 +1,956 @@
+{
+  "generated_at_utc": "2026-12-14T13:58:49.922479+00:00",
+  "all_frozen_checksums_verified": true,
+  "checksums": {
+    "models/mobilenet_v3_small_best.pt": {
+      "expected_sha256": "038a59c326667e0387ae8fbbf857550d8611c1a4129abca41909990d8b097af5",
+      "actual_sha256": "038a59c326667e0387ae8fbbf857550d8611c1a4129abca41909990d8b097af5",
+      "size_bytes": 6243685,
+      "matched": true
+    },
+    "models/custom_cnn_best.pt": {
+      "expected_sha256": "1b55ec1e745bc9e764fb27bf36947a6c8ae8b51f175063d55063f7847b350127",
+      "actual_sha256": "1b55ec1e745bc9e764fb27bf36947a6c8ae8b51f175063d55063f7847b350127",
+      "size_bytes": 1580981,
+      "matched": true
+    },
+    "models/mobilenet_v3_small_v2_best.pt": {
+      "expected_sha256": "f4de054068c9979e32e9fe720318ee1a488763f0cfd137d4e74d2409b3e0363c",
+      "actual_sha256": "f4de054068c9979e32e9fe720318ee1a488763f0cfd137d4e74d2409b3e0363c",
+      "size_bytes": 6254995,
+      "matched": true
+    },
+    "data/manifests/train.csv": {
+      "expected_sha256": "fbc50c0b68f994abfa5e06c75de304a8f05643b23375f8be55f421e89892115e",
+      "actual_sha256": "fbc50c0b68f994abfa5e06c75de304a8f05643b23375f8be55f421e89892115e",
+      "size_bytes": 6463516,
+      "matched": true
+    },
+    "data/manifests/val.csv": {
+      "expected_sha256": "aef760994215a8e386386f20a92ea5dd75f940df663502043f40de426b62b99c",
+      "actual_sha256": "aef760994215a8e386386f20a92ea5dd75f940df663502043f40de426b62b99c",
+      "size_bytes": 1381098,
+      "matched": true
+    },
+    "data/manifests/test.csv": {
+      "expected_sha256": "aba8da249e756a2a5f1a71854752ddc94d299bb824309aff244bc82eacbecebe",
+      "actual_sha256": "aba8da249e756a2a5f1a71854752ddc94d299bb824309aff244bc82eacbecebe",
+      "size_bytes": 1383590,
+      "matched": true
+    },
+    "data/manifests/class_mapping.json": {
+      "expected_sha256": "ef54117848f22c514b13da50028a10fa247b6e1231386d9cd784af1a349ba8fe",
+      "actual_sha256": "ef54117848f22c514b13da50028a10fa247b6e1231386d9cd784af1a349ba8fe",
+      "size_bytes": 1955,
+      "matched": true
+    },
+    "data/manifests/external_plantdoc_train.csv": {
+      "expected_sha256": "92de2232a56b23d71476ffab4b1cba4c975f44fe3f75c8edd2396938e1abdb6a",
+      "actual_sha256": "92de2232a56b23d71476ffab4b1cba4c975f44fe3f75c8edd2396938e1abdb6a",
+      "size_bytes": 225041,
+      "matched": true
+    },
+    "data/manifests/external_plantdoc_val.csv": {
+      "expected_sha256": "65026e5007ed98ac255e545974146303517fe8eca6b0a6a404de1933ce093e3f",
+      "actual_sha256": "65026e5007ed98ac255e545974146303517fe8eca6b0a6a404de1933ce093e3f",
+      "size_bytes": 56756,
+      "matched": true
+    },
+    "data/manifests/external_plantdoc_test.csv": {
+      "expected_sha256": "9f31b804cd10fe69ae6474d85571a6f8c2e664501b16cd77e93fccda97b001df",
+      "actual_sha256": "9f31b804cd10fe69ae6474d85571a6f8c2e664501b16cd77e93fccda97b001df",
+      "size_bytes": 28138,
+      "matched": true
+    },
+    "data/manifests/external_plantdoc_manifest.csv": {
+      "expected_sha256": "72f5f4cb46bdb65daffabd8bb196e134fb43890722e5b53f8c0f593814606be1",
+      "actual_sha256": "72f5f4cb46bdb65daffabd8bb196e134fb43890722e5b53f8c0f593814606be1",
+      "size_bytes": 313534,
+      "matched": true
+    },
+    "data/manifests/external_plantdoc_class_mapping.json": {
+      "expected_sha256": "2af942978e29d9c0cbc10b70bf742398e7caf68cb21bda18ae90ed7646abf636",
+      "actual_sha256": "2af942978e29d9c0cbc10b70bf742398e7caf68cb21bda18ae90ed7646abf636",
+      "size_bytes": 4043,
+      "matched": true
+    },
+    "outputs/training/model_selection.json": {
+      "expected_sha256": "b14de781997f209b69174f038a18dbd4d431bd1b38fda4ccb6ba6ef8ea667290",
+      "actual_sha256": "b14de781997f209b69174f038a18dbd4d431bd1b38fda4ccb6ba6ef8ea667290",
+      "size_bytes": 3443,
+      "matched": true
+    },
+    "outputs/domain_adaptation/deployment_selection.json": {
+      "actual_sha256": "355d789cbd2fc6266b27f1d0dfd6cb3d30140c7f7ce072d0961a1947d05b2fff",
+      "size_bytes": 1082,
+      "matched": true
+    }
+  },
+  "recomputed_from_predictions": {
+    "v1_plantvillage_test": {
+      "prediction_csv": "outputs/evaluation/mobilenet_test_predictions.csv",
+      "n_samples": 2723,
+      "correct": 2672,
+      "incorrect": 51,
+      "accuracy": 0.981271,
+      "macro_precision_10": 0.974474,
+      "macro_recall_10": 0.979478,
+      "macro_f1_10": 0.976825,
+      "weighted_f1": 0.981391,
+      "supports_10": [
+        320,
+        148,
+        285,
+        144,
+        265,
+        252,
+        212,
+        803,
+        56,
+        238
+      ],
+      "per_class_f1_10": [
+        0.981073,
+        0.940397,
+        0.977153,
+        0.989619,
+        0.984906,
+        0.976096,
+        0.949541,
+        0.997503,
+        0.99115,
+        0.98081
+      ],
+      "confusion_matrix": [
+        [
+          311,
+          3,
+          3,
+          0,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          142,
+          2,
+          1,
+          0,
+          2,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          278,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          143,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          261,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          245,
+          6,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          1,
+          2,
+          207,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          799,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          56,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          6,
+          0,
+          0,
+          230
+        ]
+      ],
+      "top3_accuracy": 0.999266,
+      "ece_15_bins_from_csv": 0.005626,
+      "correctness_auroc_from_csv": 0.960388
+    },
+    "custom_cnn_plantvillage_test": {
+      "prediction_csv": "outputs/evaluation/custom_cnn_test_predictions.csv",
+      "n_samples": 2723,
+      "correct": 2634,
+      "incorrect": 89,
+      "accuracy": 0.967315,
+      "macro_precision_10": 0.957775,
+      "macro_recall_10": 0.963158,
+      "macro_f1_10": 0.95979,
+      "weighted_f1": 0.96739,
+      "supports_10": [
+        320,
+        148,
+        285,
+        144,
+        265,
+        252,
+        212,
+        803,
+        56,
+        238
+      ],
+      "per_class_f1_10": [
+        0.984227,
+        0.881789,
+        0.92446,
+        0.969697,
+        0.964844,
+        0.961089,
+        0.94431,
+        0.991347,
+        0.982456,
+        0.993684
+      ],
+      "confusion_matrix": [
+        [
+          312,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          1,
+          138,
+          5,
+          0,
+          0,
+          0,
+          3,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          19,
+          257,
+          3,
+          0,
+          0,
+          0,
+          5,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          144,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          8,
+          5,
+          247,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          247,
+          3,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          0,
+          0,
+          13,
+          195,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          802,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          56,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          236
+        ]
+      ],
+      "top3_accuracy": 0.998531,
+      "ece_15_bins_from_csv": 0.021394,
+      "correctness_auroc_from_csv": 0.932891
+    },
+    "v1_plantdoc_test": {
+      "prediction_csv": "outputs/external_evaluation/v1_plantdoc_test_predictions.csv",
+      "n_samples": 68,
+      "correct": 21,
+      "incorrect": 47,
+      "accuracy": 0.308824,
+      "macro_precision_10": 0.109586,
+      "macro_recall_10": 0.214343,
+      "macro_f1_10": 0.135439,
+      "weighted_f1": 0.199985,
+      "supports_10": [
+        8,
+        9,
+        10,
+        6,
+        11,
+        0,
+        0,
+        6,
+        10,
+        8
+      ],
+      "per_class_f1_10": [
+        0.0,
+        0.421053,
+        0.457143,
+        0.0,
+        0.47619,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "confusion_matrix": [
+        [
+          0,
+          4,
+          2,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          4,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          1,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          2,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          5,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "macro_precision_supported": 0.136983,
+      "macro_recall_supported": 0.267929,
+      "macro_f1_supported": 0.169298,
+      "top3_accuracy": 0.529412,
+      "ece_15_bins_from_csv": 0.563937,
+      "correctness_auroc_from_csv": 0.574975
+    },
+    "v2_plantvillage_test": {
+      "prediction_csv": "outputs/domain_adaptation/evaluation/v2_plantvillage_test_predictions.csv",
+      "n_samples": 2723,
+      "correct": 2634,
+      "incorrect": 89,
+      "accuracy": 0.967315,
+      "macro_precision_10": 0.949832,
+      "macro_recall_10": 0.96352,
+      "macro_f1_10": 0.956219,
+      "weighted_f1": 0.967424,
+      "supports_10": [
+        320,
+        148,
+        285,
+        144,
+        265,
+        252,
+        212,
+        803,
+        56,
+        238
+      ],
+      "per_class_f1_10": [
+        0.959248,
+        0.891892,
+        0.96649,
+        0.959732,
+        0.9606,
+        0.960317,
+        0.948113,
+        0.993734,
+        0.941176,
+        0.980892
+      ],
+      "confusion_matrix": [
+        [
+          306,
+          5,
+          2,
+          0,
+          5,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          132,
+          4,
+          4,
+          2,
+          5,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          6,
+          274,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          143,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          2,
+          4,
+          256,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          242,
+          4,
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          4,
+          3,
+          201,
+          0,
+          0,
+          1
+        ],
+        [
+          8,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          793,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          56,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          3,
+          0,
+          1,
+          231
+        ]
+      ],
+      "top3_accuracy": 0.999633,
+      "ece_15_bins_from_csv": 0.007658,
+      "correctness_auroc_from_csv": 0.947679
+    },
+    "v2_plantdoc_test": {
+      "prediction_csv": "outputs/domain_adaptation/evaluation/v2_plantdoc_test_predictions.csv",
+      "n_samples": 68,
+      "correct": 34,
+      "incorrect": 34,
+      "accuracy": 0.5,
+      "macro_precision_10": 0.421941,
+      "macro_recall_10": 0.399949,
+      "macro_f1_10": 0.389535,
+      "weighted_f1": 0.489288,
+      "supports_10": [
+        8,
+        9,
+        10,
+        6,
+        11,
+        0,
+        0,
+        6,
+        10,
+        8
+      ],
+      "per_class_f1_10": [
+        0.26087,
+        0.625,
+        0.608696,
+        0.307692,
+        0.695652,
+        0.0,
+        0.0,
+        0.769231,
+        0.166667,
+        0.461538
+      ],
+      "confusion_matrix": [
+        [
+          3,
+          0,
+          2,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          7,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          3,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          1,
+          2,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          3
+        ]
+      ],
+      "macro_precision_supported": 0.527427,
+      "macro_recall_supported": 0.499937,
+      "macro_f1_supported": 0.486918,
+      "top3_accuracy": 0.764706,
+      "ece_15_bins_from_csv": 0.217445,
+      "correctness_auroc_from_csv": 0.766436
+    }
+  },
+  "paired_changes_verified": {
+    "plantvillage_test": {
+      "n": 2723,
+      "both_correct": 2620,
+      "v1_wrong_v2_right": 14,
+      "v1_right_v2_wrong": 52,
+      "both_wrong": 37
+    },
+    "plantdoc_test": {
+      "n": 68,
+      "both_correct": 16,
+      "v1_wrong_v2_right": 18,
+      "v1_right_v2_wrong": 5,
+      "both_wrong": 29
+    }
+  },
+  "external_plantdoc_inventory_reconciliation": {
+    "raw_total_images": 746,
+    "raw_decoded_formats": {
+      "JPEG": 745,
+      "PNG": 1
+    },
+    "raw_color_modes": {
+      "RGB": 745,
+      "RGBA": 1
+    },
+    "inclusion_status_counts": {
+      "included": 736,
+      "excluded": 10
+    },
+    "retained_decoded_formats": {
+      "JPEG": 735,
+      "PNG": 1
+    },
+    "note": "735 JPEG + 1 PNG is the breakdown on the 736 retained images; all 10 excluded duplicates were JPEG (raw total: 745 JPEG + 1 PNG)."
+  },
+  "reconciliation_findings": {
+    "target_spot_v1_f1_discrepancy": {
+      "authoritative_value": 0.949541,
+      "authoritative_support": 212,
+      "authoritative_source": "outputs/evaluation/mobilenet_classification_report.csv & recomputed from outputs/evaluation/mobilenet_test_predictions.csv",
+      "documented_error_location": "README.md (Phase 5-6 prose wrote 0.9461 and Support 211; also misstated 5 class supports and TYLCV/ToMV rounded F1s in README prose)",
+      "classification": "genuine_documentation_error",
+      "resolution": "Correct README.md prose/table values to match authoritative experimental CSV/JSON artifacts without altering any original experimental outputs."
+    },
+    "v1_plantdoc_auroc_rounding_note": {
+      "csv_derived_value": 0.574975,
+      "float32_array_value": 0.574468,
+      "difference": 0.000507,
+      "classification": "harmless_numerical_rounding_difference",
+      "cause": "6-decimal rounding in saved CSV top1_score introduces score ties near 1.0 on n=68 vs unrounded float32 softmax arrays."
+    },
+    "v2_plantvillage_auroc_rounding_note": {
+      "csv_derived_value": 0.947679,
+      "float32_array_value": 0.947676,
+      "difference": 3e-06,
+      "classification": "harmless_numerical_rounding_difference"
+    }
+  }
+}

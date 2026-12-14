@@ -1,0 +1,179 @@
+{
+  "generated_at_utc": "2026-12-14T14:01:19.867096+00:00",
+  "random_seed": 42,
+  "raw_total_images": 746,
+  "readable_images": 746,
+  "unreadable_images": 0,
+  "plantvillage_exact_overlaps": 0,
+  "plantvillage_near_dup_strict_overlaps": 0,
+  "plantvillage_near_dup_phash_le6_candidates": 1,
+  "conflicting_label_exact_duplicates_removed": 4,
+  "same_label_exact_duplicates_within_split_removed": 2,
+  "exact_duplicates_crossing_official_test_removed": 2,
+  "near_duplicates_crossing_official_test_removed": 2,
+  "accepted_near_duplicate_edges_within_plantdoc": 18,
+  "ambiguous_phash_le6_pairs_within_plantdoc": 19,
+  "clean_retained_total": 736,
+  "total_unified_groups_retained": 720,
+  "splits": {
+    "external_train": {
+      "count": 534,
+      "unified_groups": 520
+    },
+    "external_val": {
+      "count": 134,
+      "unified_groups": 132
+    },
+    "external_test": {
+      "count": 68,
+      "unified_groups": 68
+    }
+  },
+  "integrity_checks": {
+    "sample_id_overlaps": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "relative_path_overlaps": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "file_sha256_overlaps": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "pixel_hash_overlaps": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "ext_group_id_overlaps": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "accepted_near_duplicate_cross_split_edges": 0
+  },
+  "checksums_sha256": {
+    "external_plantdoc_class_mapping.json": "2af942978e29d9c0cbc10b70bf742398e7caf68cb21bda18ae90ed7646abf636",
+    "external_plantdoc_manifest.csv": "72f5f4cb46bdb65daffabd8bb196e134fb43890722e5b53f8c0f593814606be1",
+    "external_plantdoc_train.csv": "92de2232a56b23d71476ffab4b1cba4c975f44fe3f75c8edd2396938e1abdb6a",
+    "external_plantdoc_val.csv": "65026e5007ed98ac255e545974146303517fe8eca6b0a6a404de1933ce093e3f",
+    "external_plantdoc_test.csv": "9f31b804cd10fe69ae6474d85571a6f8c2e664501b16cd77e93fccda97b001df"
+  },
+  "per_class_summary": [
+    {
+      "class_index": 0,
+      "external_folder_name": "Tomato leaf bacterial spot",
+      "canonical_label_en": "Bacterial Spot",
+      "display_label_vi": "Đốm vi khuẩn",
+      "official_train_raw": 101,
+      "official_test_raw": 9,
+      "external_train_clean": 81,
+      "external_val_clean": 19,
+      "external_test_clean": 8
+    },
+    {
+      "class_index": 1,
+      "external_folder_name": "Tomato Early blight leaf",
+      "canonical_label_en": "Early Blight",
+      "display_label_vi": "Bệnh cháy lá sớm",
+      "official_train_raw": 79,
+      "official_test_raw": 9,
+      "external_train_clean": 63,
+      "external_val_clean": 16,
+      "external_test_clean": 9
+    },
+    {
+      "class_index": 2,
+      "external_folder_name": "Tomato leaf late blight",
+      "canonical_label_en": "Late Blight",
+      "display_label_vi": "Bệnh mốc sương",
+      "official_train_raw": 101,
+      "official_test_raw": 10,
+      "external_train_clean": 79,
+      "external_val_clean": 20,
+      "external_test_clean": 10
+    },
+    {
+      "class_index": 3,
+      "external_folder_name": "Tomato mold leaf",
+      "canonical_label_en": "Leaf Mold",
+      "display_label_vi": "Bệnh mốc lá",
+      "official_train_raw": 85,
+      "official_test_raw": 6,
+      "external_train_clean": 67,
+      "external_val_clean": 17,
+      "external_test_clean": 6
+    },
+    {
+      "class_index": 4,
+      "external_folder_name": "Tomato Septoria leaf spot",
+      "canonical_label_en": "Septoria Leaf Spot",
+      "display_label_vi": "Đốm lá Septoria",
+      "official_train_raw": 140,
+      "official_test_raw": 11,
+      "external_train_clean": 109,
+      "external_val_clean": 28,
+      "external_test_clean": 11
+    },
+    {
+      "class_index": 5,
+      "external_folder_name": "Tomato two spotted spider mites leaf",
+      "canonical_label_en": "Spider Mites",
+      "display_label_vi": "Tổn thương do nhện đỏ",
+      "official_train_raw": 2,
+      "official_test_raw": 0,
+      "external_train_clean": 1,
+      "external_val_clean": 1,
+      "external_test_clean": 0
+    },
+    {
+      "class_index": 6,
+      "external_folder_name": null,
+      "canonical_label_en": "Target Spot",
+      "display_label_vi": "Bệnh đốm vòng",
+      "official_train_raw": 0,
+      "official_test_raw": 0,
+      "external_train_clean": 0,
+      "external_val_clean": 0,
+      "external_test_clean": 0
+    },
+    {
+      "class_index": 7,
+      "external_folder_name": "Tomato leaf yellow virus",
+      "canonical_label_en": "Tomato Yellow Leaf Curl Virus",
+      "display_label_vi": "Virus xoăn vàng lá cà chua",
+      "official_train_raw": 70,
+      "official_test_raw": 6,
+      "external_train_clean": 55,
+      "external_val_clean": 13,
+      "external_test_clean": 6
+    },
+    {
+      "class_index": 8,
+      "external_folder_name": "Tomato leaf mosaic virus",
+      "canonical_label_en": "Tomato Mosaic Virus",
+      "display_label_vi": "Virus khảm cà chua",
+      "official_train_raw": 44,
+      "official_test_raw": 10,
+      "external_train_clean": 35,
+      "external_val_clean": 9,
+      "external_test_clean": 10
+    },
+    {
+      "class_index": 9,
+      "external_folder_name": "Tomato leaf",
+      "canonical_label_en": "Healthy",
+      "display_label_vi": "Lá khỏe mạnh",
+      "official_train_raw": 55,
+      "official_test_raw": 8,
+      "external_train_clean": 44,
+      "external_val_clean": 11,
+      "external_test_clean": 8
+    }
+  ]
+}

@@ -1,0 +1,409 @@
+{
+  "evaluated_at_utc": "2026-12-14T11:38:51.563611+00:00",
+  "v2_checkpoint_sha256": "f4de054068c9979e32e9fe720318ee1a488763f0cfd137d4e74d2409b3e0363c",
+  "deployment_decision": {
+    "decision_timestamp_utc": "2026-12-14T11:37:48.471676+00:00",
+    "selected_deployment_version": "v2",
+    "selected_architecture": "mobilenet_v3_small",
+    "selected_checkpoint": "models/mobilenet_v3_small_v2_best.pt",
+    "selected_checkpoint_sha256": "f4de054068c9979e32e9fe720318ee1a488763f0cfd137d4e74d2409b3e0363c",
+    "v2_accepted": true,
+    "v2_candidate_exists": true,
+    "rules_checked": {
+      "pv_val_floor_ge_094": true,
+      "pd_val_macro_f1_gt_v1": true,
+      "combined_score_S_gt_v1": true,
+      "checkpoint_reload_and_safety_ok": true
+    },
+    "v1_validation_summary": {
+      "pv_val_macro_f1": 0.969898,
+      "pd_val_macro_f1": 0.160553,
+      "combined_score_S": 0.565226
+    },
+    "v2_validation_summary": {
+      "best_epoch": 8,
+      "pv_val_macro_f1": 0.958151,
+      "pd_val_macro_f1": 0.440712,
+      "combined_score_S": 0.699431
+    },
+    "rationale": "V2 Epoch 8 satisfied PV_Val_MacroF1=0.958151 >= 0.94, improved PD_Val_MacroF1 (0.160553 -> 0.440712), and improved combined score S (0.565226 -> 0.699431) with all reload & Grad-CAM safety checks passed."
+  },
+  "comparison_table": [
+    {
+      "domain": "PlantVillage Held-Out Test (n=2,723, 10 classes)",
+      "model_version": "V1",
+      "accuracy": 0.981271,
+      "macro_f1_supported": 0.976825,
+      "macro_f1_all10": 0.976825,
+      "weighted_f1": 0.981391,
+      "top3_accuracy": 0.999266,
+      "ece_15_bins": 0.005626,
+      "nll": 0.057168,
+      "correct_count": 2672,
+      "incorrect_count": 51
+    },
+    {
+      "domain": "PlantVillage Held-Out Test (n=2,723, 10 classes)",
+      "model_version": "V2",
+      "accuracy": 0.967315,
+      "macro_f1_supported": 0.956219,
+      "macro_f1_all10": 0.956219,
+      "weighted_f1": 0.967424,
+      "top3_accuracy": 0.999633,
+      "ece_15_bins": 0.007658,
+      "nll": 0.096268,
+      "correct_count": 2634,
+      "incorrect_count": 89
+    },
+    {
+      "domain": "PlantDoc Held-Out Test (n=68, 8 ground-truth classes, unmasked)",
+      "model_version": "V1",
+      "accuracy": 0.308824,
+      "macro_f1_supported": 0.169298,
+      "macro_f1_all10": 0.135439,
+      "weighted_f1": 0.199985,
+      "top3_accuracy": 0.529412,
+      "ece_15_bins": 0.563937,
+      "nll": 8.762336,
+      "correct_count": 21,
+      "incorrect_count": 47
+    },
+    {
+      "domain": "PlantDoc Held-Out Test (n=68, 8 ground-truth classes, unmasked)",
+      "model_version": "V2",
+      "accuracy": 0.5,
+      "macro_f1_supported": 0.486918,
+      "macro_f1_all10": 0.389535,
+      "weighted_f1": 0.489288,
+      "top3_accuracy": 0.764706,
+      "ece_15_bins": 0.217445,
+      "nll": 1.879654,
+      "correct_count": 34,
+      "incorrect_count": 34
+    }
+  ],
+  "paired_analysis": {
+    "generated_at_utc": "2026-12-14T11:38:24.289455+00:00",
+    "note": "Retrospective comparison on frozen test benchmarks (V1 test results were already observed in Phase 4/6.5A).",
+    "plantvillage_test": {
+      "n_samples": 2723,
+      "n_groups": 1204,
+      "n_bootstrap": 5000,
+      "both_correct": 2620,
+      "v1_wrong_v2_right": 14,
+      "v1_right_v2_wrong": 52,
+      "both_wrong": 37,
+      "accuracy_diff_v2_minus_v1": -0.013955,
+      "bootstrap_95ci_diff": [
+        -0.020726,
+        -0.007521
+      ]
+    },
+    "plantdoc_test": {
+      "n_samples": 68,
+      "n_groups": 68,
+      "n_bootstrap": 5000,
+      "both_correct": 16,
+      "v1_wrong_v2_right": 18,
+      "v1_right_v2_wrong": 5,
+      "both_wrong": 29,
+      "accuracy_diff_v2_minus_v1": 0.191176,
+      "bootstrap_95ci_diff": [
+        0.058824,
+        0.323529
+      ]
+    }
+  },
+  "temperature_scaling": {
+    "generated_at_utc": "2026-12-14T11:38:38.103729+00:00",
+    "fitted_on": "Balanced Validation Sets Only (0.5 * NLL(PV_Val) + 0.5 * NLL(PD_Val)); test sets untouched",
+    "fitted_temperature": 1.858669,
+    "plantvillage_val": {
+      "raw": {
+        "nll": 0.105483,
+        "ece_15_bins": 0.01041
+      },
+      "temp_scaled": {
+        "nll": 0.164302,
+        "ece_15_bins": 0.076723
+      }
+    },
+    "plantdoc_val": {
+      "raw": {
+        "nll": 1.761039,
+        "ece_15_bins": 0.275164
+      },
+      "temp_scaled": {
+        "nll": 1.394195,
+        "ece_15_bins": 0.103994
+      }
+    },
+    "plantvillage_test_retrospective": {
+      "raw": {
+        "nll": 0.096268,
+        "ece_15_bins": 0.007658
+      },
+      "temp_scaled": {
+        "nll": 0.156412,
+        "ece_15_bins": 0.074119
+      }
+    },
+    "plantdoc_test_retrospective": {
+      "raw": {
+        "nll": 1.879654,
+        "ece_15_bins": 0.217445
+      },
+      "temp_scaled": {
+        "nll": 1.468095,
+        "ece_15_bins": 0.146935
+      }
+    },
+    "disclaimer": "Temperature scaling does not alter argmax predictions or detect OOD images; uncalibrated raw Softmax metrics remain primary."
+  },
+  "robustness_comparison": [
+    {
+      "scenario_id": "clean_val_subset",
+      "label": "Clean PlantVillage Val (n=100)",
+      "v1_accuracy": 0.96,
+      "v2_accuracy": 0.93,
+      "acc_delta_v2_minus_v1": -0.03,
+      "v1_macro_f1": 0.95934,
+      "v2_macro_f1": 0.929825,
+      "f1_delta_v2_minus_v1": -0.029515,
+      "v2_mean_top1_score": 0.957521
+    },
+    {
+      "scenario_id": "brightness_0.6x",
+      "label": "Brightness 0.6× (Darker)",
+      "v1_accuracy": 0.92,
+      "v2_accuracy": 0.93,
+      "acc_delta_v2_minus_v1": 0.01,
+      "v1_macro_f1": 0.920283,
+      "v2_macro_f1": 0.930507,
+      "f1_delta_v2_minus_v1": 0.010224,
+      "v2_mean_top1_score": 0.941214
+    },
+    {
+      "scenario_id": "brightness_1.4x",
+      "label": "Brightness 1.4× (Brighter)",
+      "v1_accuracy": 0.94,
+      "v2_accuracy": 0.94,
+      "acc_delta_v2_minus_v1": 0.0,
+      "v1_macro_f1": 0.93995,
+      "v2_macro_f1": 0.938543,
+      "f1_delta_v2_minus_v1": -0.001407,
+      "v2_mean_top1_score": 0.944147
+    },
+    {
+      "scenario_id": "contrast_0.6x",
+      "label": "Contrast 0.6× (Low)",
+      "v1_accuracy": 0.91,
+      "v2_accuracy": 0.92,
+      "acc_delta_v2_minus_v1": 0.01,
+      "v1_macro_f1": 0.909854,
+      "v2_macro_f1": 0.919496,
+      "f1_delta_v2_minus_v1": 0.009642,
+      "v2_mean_top1_score": 0.933556
+    },
+    {
+      "scenario_id": "contrast_1.4x",
+      "label": "Contrast 1.4× (High)",
+      "v1_accuracy": 0.93,
+      "v2_accuracy": 0.94,
+      "acc_delta_v2_minus_v1": 0.01,
+      "v1_macro_f1": 0.930072,
+      "v2_macro_f1": 0.940056,
+      "f1_delta_v2_minus_v1": 0.009984,
+      "v2_mean_top1_score": 0.939831
+    },
+    {
+      "scenario_id": "jpeg_q50",
+      "label": "JPEG Compression (q=50)",
+      "v1_accuracy": 0.95,
+      "v2_accuracy": 0.92,
+      "acc_delta_v2_minus_v1": -0.03,
+      "v1_macro_f1": 0.949449,
+      "v2_macro_f1": 0.920292,
+      "f1_delta_v2_minus_v1": -0.029157,
+      "v2_mean_top1_score": 0.939897
+    },
+    {
+      "scenario_id": "jpeg_q20",
+      "label": "JPEG Compression (q=20)",
+      "v1_accuracy": 0.91,
+      "v2_accuracy": 0.9,
+      "acc_delta_v2_minus_v1": -0.01,
+      "v1_macro_f1": 0.90969,
+      "v2_macro_f1": 0.898252,
+      "f1_delta_v2_minus_v1": -0.011438,
+      "v2_mean_top1_score": 0.915071
+    },
+    {
+      "scenario_id": "scale_0.65_neutral_bg",
+      "label": "Scale 0.65× (Neutral Studio Border)",
+      "v1_accuracy": 0.64,
+      "v2_accuracy": 0.88,
+      "acc_delta_v2_minus_v1": 0.24,
+      "v1_macro_f1": 0.628492,
+      "v2_macro_f1": 0.87737,
+      "f1_delta_v2_minus_v1": 0.248878,
+      "v2_mean_top1_score": 0.889423
+    },
+    {
+      "scenario_id": "scale_0.65_cluttered_bg",
+      "label": "Scale 0.65× (Cluttered Surround)",
+      "v1_accuracy": 0.47,
+      "v2_accuracy": 0.64,
+      "acc_delta_v2_minus_v1": 0.17,
+      "v1_macro_f1": 0.418948,
+      "v2_macro_f1": 0.618012,
+      "f1_delta_v2_minus_v1": 0.199064,
+      "v2_mean_top1_score": 0.817725
+    },
+    {
+      "scenario_id": "bg_substituted_foliage_noise",
+      "label": "Background Substitution (Synthetic Clutter)",
+      "v1_accuracy": 0.66,
+      "v2_accuracy": 0.87,
+      "acc_delta_v2_minus_v1": 0.21,
+      "v1_macro_f1": 0.679436,
+      "v2_macro_f1": 0.870665,
+      "f1_delta_v2_minus_v1": 0.191229,
+      "v2_mean_top1_score": 0.879164
+    }
+  ],
+  "gradcam_verification": {
+    "verified_at_utc": "2026-12-14T11:38:47.744827+00:00",
+    "target_layer": "backbone.features.12",
+    "hooks_remaining": 0,
+    "model_weights_unchanged": true,
+    "parameter_grad_accumulation": false,
+    "examples": [
+      {
+        "sample_id": "EXT_PD_0687",
+        "true_label_en": "Healthy",
+        "v1_pred_en": "Late Blight",
+        "v1_score": 0.9994,
+        "v2_pred_en": "Healthy",
+        "v2_score": 0.9848,
+        "target_layer": "backbone.features.12",
+        "activation_shape": [
+          1,
+          576,
+          7,
+          7
+        ],
+        "gradients_finite": true,
+        "heatmap_finite": true,
+        "is_nonzero_map": true,
+        "prediction_consistent": true
+      },
+      {
+        "sample_id": "EXT_PD_0690",
+        "true_label_en": "Healthy",
+        "v1_pred_en": "Late Blight",
+        "v1_score": 0.9798,
+        "v2_pred_en": "Healthy",
+        "v2_score": 0.9998,
+        "target_layer": "backbone.features.12",
+        "activation_shape": [
+          1,
+          576,
+          7,
+          7
+        ],
+        "gradients_finite": true,
+        "heatmap_finite": true,
+        "is_nonzero_map": true,
+        "prediction_consistent": true
+      },
+      {
+        "sample_id": "EXT_PD_0678",
+        "true_label_en": "Early Blight",
+        "v1_pred_en": "Early Blight",
+        "v1_score": 0.6637,
+        "v2_pred_en": "Early Blight",
+        "v2_score": 0.5103,
+        "target_layer": "backbone.features.12",
+        "activation_shape": [
+          1,
+          576,
+          7,
+          7
+        ],
+        "gradients_finite": true,
+        "heatmap_finite": true,
+        "is_nonzero_map": true,
+        "prediction_consistent": true
+      },
+      {
+        "sample_id": "EXT_PD_0679",
+        "true_label_en": "Early Blight",
+        "v1_pred_en": "Early Blight",
+        "v1_score": 1.0,
+        "v2_pred_en": "Bacterial Spot",
+        "v2_score": 0.6666,
+        "target_layer": "backbone.features.12",
+        "activation_shape": [
+          1,
+          576,
+          7,
+          7
+        ],
+        "gradients_finite": true,
+        "heatmap_finite": true,
+        "is_nonzero_map": true,
+        "prediction_consistent": true
+      }
+    ]
+  },
+  "inference_benchmark": {
+    "generated_at_utc": "2026-12-14T11:38:50.427187+00:00",
+    "device": "cpu",
+    "cpu_threads": 8,
+    "checkpoint_sha256": "f4de054068c9979e32e9fe720318ee1a488763f0cfd137d4e74d2409b3e0363c",
+    "checkpoint_size_mb": 5.9652,
+    "total_params": 1528106,
+    "cold_checkpoint_load_ms": 61.64,
+    "model_forward_bs1": {
+      "iterations": 50,
+      "batch_size": 1,
+      "mean_ms": 6.161,
+      "median_ms": 6.026,
+      "p95_ms": 6.999,
+      "throughput_img_per_s": 162.3
+    },
+    "end_to_end_classification_bs1": {
+      "iterations": 50,
+      "batch_size": 1,
+      "mean_ms": 8.903,
+      "median_ms": 8.855,
+      "p95_ms": 9.832,
+      "throughput_img_per_s": 112.32
+    },
+    "gradcam_explain_only_bs1": {
+      "iterations": 30,
+      "batch_size": 1,
+      "mean_ms": 11.492,
+      "median_ms": 10.965,
+      "p95_ms": 14.332,
+      "throughput_img_per_s": 87.02
+    },
+    "end_to_end_with_gradcam_bs1": {
+      "iterations": 30,
+      "batch_size": 1,
+      "mean_ms": 21.216,
+      "median_ms": 20.192,
+      "p95_ms": 24.986,
+      "throughput_img_per_s": 47.13
+    },
+    "model_forward_bs32": {
+      "iterations": 15,
+      "batch_size": 32,
+      "mean_ms": 49.762,
+      "median_ms": 49.52,
+      "p95_ms": 53.294,
+      "throughput_img_per_s": 643.06
+    }
+  }
+}

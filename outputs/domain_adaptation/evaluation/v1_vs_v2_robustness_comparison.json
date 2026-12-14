@@ -1,0 +1,116 @@
+{
+  "generated_at_utc": "2026-12-14T11:38:46.613658+00:00",
+  "source_split": "val.csv (identical 100 validation images, seed=42)",
+  "scenarios": [
+    {
+      "scenario_id": "clean_val_subset",
+      "label": "Clean PlantVillage Val (n=100)",
+      "v1_accuracy": 0.96,
+      "v2_accuracy": 0.93,
+      "acc_delta_v2_minus_v1": -0.03,
+      "v1_macro_f1": 0.95934,
+      "v2_macro_f1": 0.929825,
+      "f1_delta_v2_minus_v1": -0.029515,
+      "v2_mean_top1_score": 0.957521
+    },
+    {
+      "scenario_id": "brightness_0.6x",
+      "label": "Brightness 0.6× (Darker)",
+      "v1_accuracy": 0.92,
+      "v2_accuracy": 0.93,
+      "acc_delta_v2_minus_v1": 0.01,
+      "v1_macro_f1": 0.920283,
+      "v2_macro_f1": 0.930507,
+      "f1_delta_v2_minus_v1": 0.010224,
+      "v2_mean_top1_score": 0.941214
+    },
+    {
+      "scenario_id": "brightness_1.4x",
+      "label": "Brightness 1.4× (Brighter)",
+      "v1_accuracy": 0.94,
+      "v2_accuracy": 0.94,
+      "acc_delta_v2_minus_v1": 0.0,
+      "v1_macro_f1": 0.93995,
+      "v2_macro_f1": 0.938543,
+      "f1_delta_v2_minus_v1": -0.001407,
+      "v2_mean_top1_score": 0.944147
+    },
+    {
+      "scenario_id": "contrast_0.6x",
+      "label": "Contrast 0.6× (Low)",
+      "v1_accuracy": 0.91,
+      "v2_accuracy": 0.92,
+      "acc_delta_v2_minus_v1": 0.01,
+      "v1_macro_f1": 0.909854,
+      "v2_macro_f1": 0.919496,
+      "f1_delta_v2_minus_v1": 0.009642,
+      "v2_mean_top1_score": 0.933556
+    },
+    {
+      "scenario_id": "contrast_1.4x",
+      "label": "Contrast 1.4× (High)",
+      "v1_accuracy": 0.93,
+      "v2_accuracy": 0.94,
+      "acc_delta_v2_minus_v1": 0.01,
+      "v1_macro_f1": 0.930072,
+      "v2_macro_f1": 0.940056,
+      "f1_delta_v2_minus_v1": 0.009984,
+      "v2_mean_top1_score": 0.939831
+    },
+    {
+      "scenario_id": "jpeg_q50",
+      "label": "JPEG Compression (q=50)",
+      "v1_accuracy": 0.95,
+      "v2_accuracy": 0.92,
+      "acc_delta_v2_minus_v1": -0.03,
+      "v1_macro_f1": 0.949449,
+      "v2_macro_f1": 0.920292,
+      "f1_delta_v2_minus_v1": -0.029157,
+      "v2_mean_top1_score": 0.939897
+    },
+    {
+      "scenario_id": "jpeg_q20",
+      "label": "JPEG Compression (q=20)",
+      "v1_accuracy": 0.91,
+      "v2_accuracy": 0.9,
+      "acc_delta_v2_minus_v1": -0.01,
+      "v1_macro_f1": 0.90969,
+      "v2_macro_f1": 0.898252,
+      "f1_delta_v2_minus_v1": -0.011438,
+      "v2_mean_top1_score": 0.915071
+    },
+    {
+      "scenario_id": "scale_0.65_neutral_bg",
+      "label": "Scale 0.65× (Neutral Studio Border)",
+      "v1_accuracy": 0.64,
+      "v2_accuracy": 0.88,
+      "acc_delta_v2_minus_v1": 0.24,
+      "v1_macro_f1": 0.628492,
+      "v2_macro_f1": 0.87737,
+      "f1_delta_v2_minus_v1": 0.248878,
+      "v2_mean_top1_score": 0.889423
+    },
+    {
+      "scenario_id": "scale_0.65_cluttered_bg",
+      "label": "Scale 0.65× (Cluttered Surround)",
+      "v1_accuracy": 0.47,
+      "v2_accuracy": 0.64,
+      "acc_delta_v2_minus_v1": 0.17,
+      "v1_macro_f1": 0.418948,
+      "v2_macro_f1": 0.618012,
+      "f1_delta_v2_minus_v1": 0.199064,
+      "v2_mean_top1_score": 0.817725
+    },
+    {
+      "scenario_id": "bg_substituted_foliage_noise",
+      "label": "Background Substitution (Synthetic Clutter)",
+      "v1_accuracy": 0.66,
+      "v2_accuracy": 0.87,
+      "acc_delta_v2_minus_v1": 0.21,
+      "v1_macro_f1": 0.679436,
+      "v2_macro_f1": 0.870665,
+      "f1_delta_v2_minus_v1": 0.191229,
+      "v2_mean_top1_score": 0.879164
+    }
+  ]
+}

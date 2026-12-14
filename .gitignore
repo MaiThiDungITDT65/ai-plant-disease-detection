@@ -1,0 +1,79 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test and tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Raw dataset, temporary download folders, and processed/augmented copies
+data/raw/
+data/external/
+data/_tmp*/
+data/processed/
+data/augmented/
+outputs/gradcam/
+
+# Raw PlantVillage & PlantDoc photo derivatives kept local-only
+outputs/plots/sample_grid.png
+outputs/plots/augmentation_examples.png
+outputs/plots/v2_augmentation_examples.png
+outputs/plots/near_duplicate_candidates.png
+outputs/plots/misclassification_examples.png
+assets/screenshots/prediction.png
+assets/screenshots/gradcam.png
+assets/screenshots/prediction_v2.png
+assets/screenshots/gradcam_v2.png
+assets/screenshots/prediction_v1_vs_v2.png
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+
+# Pretrained weights, caches, and large model checkpoints
+.cache/
+models/*.pt
+models/*.pth
+models/*.ckpt
+models/*.onnx
+models/*.bin
+models/*.safetensors
+models/checkpoints/
+models/reproductions/
+outputs/reproductions/
+
+# Private uploads, logs, and temporary files
+uploads/
+logs/
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# IDE configuration
+.vscode/
+.idea/
+*.swp
+
+# Credentials and secrets
+.env
+.env.*
+kaggle.json
+*.pem
+*.key
+
+# Project tracking files (local only)
+PROJECT_SPEC.md
+PROGRESS.md

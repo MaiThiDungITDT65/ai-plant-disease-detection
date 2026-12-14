@@ -1,0 +1,85 @@
+{
+  "verified_at_utc": "2026-12-14T11:38:47.744827+00:00",
+  "target_layer": "backbone.features.12",
+  "hooks_remaining": 0,
+  "model_weights_unchanged": true,
+  "parameter_grad_accumulation": false,
+  "examples": [
+    {
+      "sample_id": "EXT_PD_0687",
+      "true_label_en": "Healthy",
+      "v1_pred_en": "Late Blight",
+      "v1_score": 0.9994,
+      "v2_pred_en": "Healthy",
+      "v2_score": 0.9848,
+      "target_layer": "backbone.features.12",
+      "activation_shape": [
+        1,
+        576,
+        7,
+        7
+      ],
+      "gradients_finite": true,
+      "heatmap_finite": true,
+      "is_nonzero_map": true,
+      "prediction_consistent": true
+    },
+    {
+      "sample_id": "EXT_PD_0690",
+      "true_label_en": "Healthy",
+      "v1_pred_en": "Late Blight",
+      "v1_score": 0.9798,
+      "v2_pred_en": "Healthy",
+      "v2_score": 0.9998,
+      "target_layer": "backbone.features.12",
+      "activation_shape": [
+        1,
+        576,
+        7,
+        7
+      ],
+      "gradients_finite": true,
+      "heatmap_finite": true,
+      "is_nonzero_map": true,
+      "prediction_consistent": true
+    },
+    {
+      "sample_id": "EXT_PD_0678",
+      "true_label_en": "Early Blight",
+      "v1_pred_en": "Early Blight",
+      "v1_score": 0.6637,
+      "v2_pred_en": "Early Blight",
+      "v2_score": 0.5103,
+      "target_layer": "backbone.features.12",
+      "activation_shape": [
+        1,
+        576,
+        7,
+        7
+      ],
+      "gradients_finite": true,
+      "heatmap_finite": true,
+      "is_nonzero_map": true,
+      "prediction_consistent": true
+    },
+    {
+      "sample_id": "EXT_PD_0679",
+      "true_label_en": "Early Blight",
+      "v1_pred_en": "Early Blight",
+      "v1_score": 1.0,
+      "v2_pred_en": "Bacterial Spot",
+      "v2_score": 0.6666,
+      "target_layer": "backbone.features.12",
+      "activation_shape": [
+        1,
+        576,
+        7,
+        7
+      ],
+      "gradients_finite": true,
+      "heatmap_finite": true,
+      "is_nonzero_map": true,
+      "prediction_consistent": true
+    }
+  ]
+}

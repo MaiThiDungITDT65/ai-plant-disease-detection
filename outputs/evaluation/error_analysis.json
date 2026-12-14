@@ -1,0 +1,324 @@
+{
+  "model": "mobilenet_v3_small",
+  "total_test_samples": 2723,
+  "total_errors": 51,
+  "correct_high_score": [
+    {
+      "sample_id": "PV_TOM_00305",
+      "relative_path": "data/raw/color/Tomato___Bacterial_spot/2622ba72-7a9b-4aa6-98c8-c35f2f186476___GCREC_Bact.Sp 5569.JPG",
+      "true_class_index": 0,
+      "true_label_en": "Bacterial Spot",
+      "true_label_vi": "Đốm vi khuẩn",
+      "pred_class_index": 0,
+      "pred_label_en": "Bacterial Spot",
+      "pred_label_vi": "Đốm vi khuẩn",
+      "is_correct": true,
+      "top1_score": 1.0,
+      "top3_classes": [
+        {
+          "label_en": "Bacterial Spot",
+          "score": 1.0
+        },
+        {
+          "label_en": "Target Spot",
+          "score": 0.0
+        },
+        {
+          "label_en": "Early Blight",
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "sample_id": "PV_TOM_00712",
+      "relative_path": "data/raw/color/Tomato___Bacterial_spot/5a198510-9f1e-4699-b747-d0b1c0892756___UF.GRC_BS_Lab Leaf 0768.JPG",
+      "true_class_index": 0,
+      "true_label_en": "Bacterial Spot",
+      "true_label_vi": "Đốm vi khuẩn",
+      "pred_class_index": 0,
+      "pred_label_en": "Bacterial Spot",
+      "pred_label_vi": "Đốm vi khuẩn",
+      "is_correct": true,
+      "top1_score": 1.0,
+      "top3_classes": [
+        {
+          "label_en": "Bacterial Spot",
+          "score": 1.0
+        },
+        {
+          "label_en": "Late Blight",
+          "score": 0.0
+        },
+        {
+          "label_en": "Septoria Leaf Spot",
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "sample_id": "PV_TOM_01261",
+      "relative_path": "data/raw/color/Tomato___Bacterial_spot/9a9e2a16-a9b3-44b9-8de8-be36b76b03ee___GCREC_Bact.Sp 5549.JPG",
+      "true_class_index": 0,
+      "true_label_en": "Bacterial Spot",
+      "true_label_vi": "Đốm vi khuẩn",
+      "pred_class_index": 0,
+      "pred_label_en": "Bacterial Spot",
+      "pred_label_vi": "Đốm vi khuẩn",
+      "is_correct": true,
+      "top1_score": 1.0,
+      "top3_classes": [
+        {
+          "label_en": "Bacterial Spot",
+          "score": 1.0
+        },
+        {
+          "label_en": "Early Blight",
+          "score": 0.0
+        },
+        {
+          "label_en": "Target Spot",
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "sample_id": "PV_TOM_01285",
+      "relative_path": "data/raw/color/Tomato___Bacterial_spot/9f2c6d36-700b-4eec-9478-31cfaaed166e___UF.GRC_BS_Lab Leaf 0723.JPG",
+      "true_class_index": 0,
+      "true_label_en": "Bacterial Spot",
+      "true_label_vi": "Đốm vi khuẩn",
+      "pred_class_index": 0,
+      "pred_label_en": "Bacterial Spot",
+      "pred_label_vi": "Đốm vi khuẩn",
+      "is_correct": true,
+      "top1_score": 1.0,
+      "top3_classes": [
+        {
+          "label_en": "Bacterial Spot",
+          "score": 1.0
+        },
+        {
+          "label_en": "Tomato Yellow Leaf Curl Virus",
+          "score": 0.0
+        },
+        {
+          "label_en": "Early Blight",
+          "score": 0.0
+        }
+      ]
+    }
+  ],
+  "incorrect_high_score": [
+    {
+      "sample_id": "PV_TOM_04731",
+      "relative_path": "data/raw/color/Tomato___Late_blight/d674cbf6-0cdc-407a-97ea-c3f53f2c51e4___GH_HL Leaf 170.JPG",
+      "true_class_index": 2,
+      "true_label_en": "Late Blight",
+      "true_label_vi": "Bệnh mốc sương",
+      "pred_class_index": 9,
+      "pred_label_en": "Healthy",
+      "pred_label_vi": "Lá khỏe mạnh",
+      "is_correct": false,
+      "top1_score": 0.999992,
+      "top3_classes": [
+        {
+          "label_en": "Healthy",
+          "score": 0.999992
+        },
+        {
+          "label_en": "Late Blight",
+          "score": 8e-06
+        },
+        {
+          "label_en": "Target Spot",
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "sample_id": "PV_TOM_02048",
+      "relative_path": "data/raw/color/Tomato___Bacterial_spot/f67df1b4-1b28-48c4-96cb-1c31d3ce7e66___UF.GRC_BS_Lab Leaf 0368.JPG",
+      "true_class_index": 0,
+      "true_label_en": "Bacterial Spot",
+      "true_label_vi": "Đốm vi khuẩn",
+      "pred_class_index": 2,
+      "pred_label_en": "Late Blight",
+      "pred_label_vi": "Bệnh mốc sương",
+      "is_correct": false,
+      "top1_score": 0.995559,
+      "top3_classes": [
+        {
+          "label_en": "Late Blight",
+          "score": 0.995559
+        },
+        {
+          "label_en": "Bacterial Spot",
+          "score": 0.004338
+        },
+        {
+          "label_en": "Spider Mites",
+          "score": 9.7e-05
+        }
+      ]
+    },
+    {
+      "sample_id": "PV_TOM_09320",
+      "relative_path": "data/raw/color/Tomato___Spider_mites Two-spotted_spider_mite/f03ba5ea-8380-4386-9e30-2e588a27d94a___Com.G_SpM_FL 9526.JPG",
+      "true_class_index": 5,
+      "true_label_en": "Spider Mites",
+      "true_label_vi": "Tổn thương do nhện đỏ",
+      "pred_class_index": 6,
+      "pred_label_en": "Target Spot",
+      "pred_label_vi": "Bệnh đốm vòng",
+      "is_correct": false,
+      "top1_score": 0.969657,
+      "top3_classes": [
+        {
+          "label_en": "Target Spot",
+          "score": 0.969657
+        },
+        {
+          "label_en": "Spider Mites",
+          "score": 0.026247
+        },
+        {
+          "label_en": "Early Blight",
+          "score": 0.003904
+        }
+      ]
+    },
+    {
+      "sample_id": "PV_TOM_04726",
+      "relative_path": "data/raw/color/Tomato___Late_blight/d61d71af-a2aa-442b-9dd4-37cf1f86e4c5___RS_Late.B 5609.JPG",
+      "true_class_index": 2,
+      "true_label_en": "Late Blight",
+      "true_label_vi": "Bệnh mốc sương",
+      "pred_class_index": 1,
+      "pred_label_en": "Early Blight",
+      "pred_label_vi": "Bệnh cháy lá sớm",
+      "is_correct": false,
+      "top1_score": 0.96847,
+      "top3_classes": [
+        {
+          "label_en": "Early Blight",
+          "score": 0.96847
+        },
+        {
+          "label_en": "Late Blight",
+          "score": 0.027267
+        },
+        {
+          "label_en": "Septoria Leaf Spot",
+          "score": 0.003158
+        }
+      ]
+    }
+  ],
+  "incorrect_low_score": [
+    {
+      "sample_id": "PV_TOM_00421",
+      "relative_path": "data/raw/color/Tomato___Bacterial_spot/355edec8-e1bd-4f57-afa3-cbf03c2f06b1___GCREC_Bact.Sp 3353.JPG",
+      "true_class_index": 0,
+      "true_label_en": "Bacterial Spot",
+      "true_label_vi": "Đốm vi khuẩn",
+      "pred_class_index": 4,
+      "pred_label_en": "Septoria Leaf Spot",
+      "pred_label_vi": "Đốm lá Septoria",
+      "is_correct": false,
+      "top1_score": 0.378831,
+      "top3_classes": [
+        {
+          "label_en": "Septoria Leaf Spot",
+          "score": 0.378831
+        },
+        {
+          "label_en": "Bacterial Spot",
+          "score": 0.320203
+        },
+        {
+          "label_en": "Early Blight",
+          "score": 0.300943
+        }
+      ]
+    },
+    {
+      "sample_id": "PV_TOM_00205",
+      "relative_path": "data/raw/color/Tomato___Bacterial_spot/191ae7fa-8ca5-4654-a01d-c4f497bb7377___UF.GRC_BS_Lab Leaf 0615.JPG",
+      "true_class_index": 0,
+      "true_label_en": "Bacterial Spot",
+      "true_label_vi": "Đốm vi khuẩn",
+      "pred_class_index": 2,
+      "pred_label_en": "Late Blight",
+      "pred_label_vi": "Bệnh mốc sương",
+      "is_correct": false,
+      "top1_score": 0.525484,
+      "top3_classes": [
+        {
+          "label_en": "Late Blight",
+          "score": 0.525484
+        },
+        {
+          "label_en": "Bacterial Spot",
+          "score": 0.474108
+        },
+        {
+          "label_en": "Septoria Leaf Spot",
+          "score": 0.000289
+        }
+      ]
+    },
+    {
+      "sample_id": "PV_TOM_02127",
+      "relative_path": "data/raw/color/Tomato___Bacterial_spot/ffcf0c9e-f932-4836-b160-47277fbe124c___GCREC_Bact.Sp 3776.JPG",
+      "true_class_index": 0,
+      "true_label_en": "Bacterial Spot",
+      "true_label_vi": "Đốm vi khuẩn",
+      "pred_class_index": 6,
+      "pred_label_en": "Target Spot",
+      "pred_label_vi": "Bệnh đốm vòng",
+      "is_correct": false,
+      "top1_score": 0.529993,
+      "top3_classes": [
+        {
+          "label_en": "Target Spot",
+          "score": 0.529993
+        },
+        {
+          "label_en": "Spider Mites",
+          "score": 0.231641
+        },
+        {
+          "label_en": "Bacterial Spot",
+          "score": 0.127745
+        }
+      ]
+    },
+    {
+      "sample_id": "PV_TOM_14472",
+      "relative_path": "data/raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/ac1c027e-d105-4e69-bc18-83baeade2268___UF.GRC_YLCV_Lab 08488.JPG",
+      "true_class_index": 7,
+      "true_label_en": "Tomato Yellow Leaf Curl Virus",
+      "true_label_vi": "Virus xoăn vàng lá cà chua",
+      "pred_class_index": 0,
+      "pred_label_en": "Bacterial Spot",
+      "pred_label_vi": "Đốm vi khuẩn",
+      "is_correct": false,
+      "top1_score": 0.534173,
+      "top3_classes": [
+        {
+          "label_en": "Bacterial Spot",
+          "score": 0.534173
+        },
+        {
+          "label_en": "Tomato Yellow Leaf Curl Virus",
+          "score": 0.446025
+        },
+        {
+          "label_en": "Septoria Leaf Spot",
+          "score": 0.018096
+        }
+      ]
+    }
+  ],
+  "minority_class_errors": []
+}

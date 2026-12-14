@@ -1,0 +1,1506 @@
+{
+  "project_name": "AI Plant Disease Detection (PlantCare AI) — Public GitHub Release",
+  "repository_url": "https://github.com/MaiThiDungITDT65/ai-plant-disease-detection",
+  "author": "Mai Thi Dung",
+  "excluded_categories_summary": {
+    "raw_plantvillage_dataset": "data/raw/ (18,160 PlantVillage images, CC BY-SA 3.0 without root LICENSE)",
+    "raw_plantdoc_dataset_and_cache": "data/external/ (746 PlantDoc tomato images + 1024px train/val cache; third-party web photo rights unverified)",
+    "trained_model_checkpoints": "models/*.pt and models/reproductions/ (V1, V2, Custom CNN kept local-only; reproduction commands provided via --reproduction-mode)",
+    "raw_photo_derived_visuals": [
+      "outputs/gradcam/",
+      "outputs/plots/sample_grid.png",
+      "outputs/plots/augmentation_examples.png",
+      "outputs/plots/v2_augmentation_examples.png",
+      "outputs/plots/near_duplicate_candidates.png",
+      "outputs/plots/misclassification_examples.png",
+      "assets/screenshots/prediction.png",
+      "assets/screenshots/gradcam.png",
+      "assets/screenshots/prediction_v2.png",
+      "assets/screenshots/gradcam_v2.png",
+      "assets/screenshots/prediction_v1_vs_v2.png"
+    ],
+    "local_runtime_and_tracking": [
+      ".venv/",
+      ".git/",
+      ".pytest_cache/",
+      "**/__pycache__/",
+      "outputs/reproductions/",
+      "PROJECT_SPEC.md",
+      "PROGRESS.md"
+    ]
+  },
+  "manifest_note": "Excludes its own SHA-256 hash to prevent self-referential hashing; docs/PUBLICATION_MANIFEST.json itself is committed alongside all 183 listed entries (total 184 published files).",
+  "public_png_breakdown": {
+    "aggregate_plots": 29,
+    "screenshots": 7,
+    "total_pngs": 36
+  },
+  "total_approved_entries": 183,
+  "total_published_files_including_self": 184,
+  "files": [
+    {
+      "relative_path": ".gitignore",
+      "size_bytes": 1305,
+      "sha256": "b11515cdddf97a553a0d68d0428ad98084b61419d0403268c5282d07d6233d01",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": ".streamlit/config.toml",
+      "size_bytes": 581,
+      "sha256": "72ca9f537001708aca2766dc01e9a505c17d56ea391be74943fffaa71fc38efb",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "CaiDat_Windows.bat",
+      "size_bytes": 2078,
+      "sha256": "50657fee694c2d05c9e90f91e363573050f605a3febcef10f5181af96cd738e2",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "KhoiDong_Windows.bat",
+      "size_bytes": 1354,
+      "sha256": "ad4f163996529ae5b520a7c551c8d33150402859be14462b5c7c8db94c5b481e",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "README.md",
+      "size_bytes": 26052,
+      "sha256": "ec5751953bbb134a9cc64426d37028427ce4541af522849015d37321ccd74a2a",
+      "public_eligibility": "approved",
+      "category": "documentation",
+      "license_or_attribution": "Original technical documentation & citations (Mohanty et al. 2016; Singh et al. 2020)"
+    },
+    {
+      "relative_path": "app.py",
+      "size_bytes": 2126,
+      "sha256": "9b3ae7502bc3bc3b1f6a1f6485c77322f09290acb6bef07eb99f764e4446a1be",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "app_pages/data_analysis.py",
+      "size_bytes": 17521,
+      "sha256": "b176a351b649e6e26ce7b66235ea63bad1ff21c88f34314fb14976ccba1815d6",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "app_pages/model_evaluation.py",
+      "size_bytes": 31902,
+      "sha256": "72a5b51aadf38a1ee7197a00e23a0c5506e5b612aa60823c0d75171f7851b59e",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "app_pages/overview.py",
+      "size_bytes": 14965,
+      "sha256": "8fe3f26b4d26e050fefd39e77c3bc8f03a73d9f82352a4747d2b25d0d53b3e23",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "app_pages/predict_disease.py",
+      "size_bytes": 18457,
+      "sha256": "6a8432f63c4f562d950ce29cfa78983d8e5d1816f03a26579c0daf89c7031787",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "assets/plantcare_logo.svg",
+      "size_bytes": 543,
+      "sha256": "c44e73bfb95e6c8699a8d7572e1cb56d6182c3c6b7b7b04c5089c1a9916e93e1",
+      "public_eligibility": "approved",
+      "category": "original_ui_asset",
+      "license_or_attribution": "Original vector icon created for PlantCare AI"
+    },
+    {
+      "relative_path": "assets/screenshots/confusion_matrix.png",
+      "size_bytes": 312541,
+      "sha256": "19127c17101995ed4ffcbaae2a52cc02abb78f41c1a008e5bc3b87d0cd78838e",
+      "public_eligibility": "approved",
+      "category": "approved_aggregate_screenshot",
+      "license_or_attribution": "Aggregate-only Streamlit UI screenshot (zero raw PlantVillage/PlantDoc leaf photos)"
+    },
+    {
+      "relative_path": "assets/screenshots/data_analysis.png",
+      "size_bytes": 257558,
+      "sha256": "cf42e9881bcab0c271d5c119055ee2662847f5d21d14b90294a9cd910219f701",
+      "public_eligibility": "approved",
+      "category": "approved_aggregate_screenshot",
+      "license_or_attribution": "Aggregate-only Streamlit UI screenshot (zero raw PlantVillage/PlantDoc leaf photos)"
+    },
+    {
+      "relative_path": "assets/screenshots/generalization_comparison.png",
+      "size_bytes": 332358,
+      "sha256": "c797a9385d3897123e6806f3414dca39575787ddc27a201a773ed4b15cf8020a",
+      "public_eligibility": "approved",
+      "category": "approved_aggregate_screenshot",
+      "license_or_attribution": "Aggregate-only Streamlit UI screenshot (zero raw PlantVillage/PlantDoc leaf photos)"
+    },
+    {
+      "relative_path": "assets/screenshots/mobile_view.png",
+      "size_bytes": 170013,
+      "sha256": "45e8983f7a2a19b5d120d655d5c0b3e0b5d84032613556d7fa77ca1c9f51b531",
+      "public_eligibility": "approved",
+      "category": "approved_aggregate_screenshot",
+      "license_or_attribution": "Aggregate-only Streamlit UI screenshot (zero raw PlantVillage/PlantDoc leaf photos)"
+    },
+    {
+      "relative_path": "assets/screenshots/model_evaluation.png",
+      "size_bytes": 354957,
+      "sha256": "d94d61b1adc9977e3b501a6be10dba2d8c70193f4db70cec8e1a317c7a16c6da",
+      "public_eligibility": "approved",
+      "category": "approved_aggregate_screenshot",
+      "license_or_attribution": "Aggregate-only Streamlit UI screenshot (zero raw PlantVillage/PlantDoc leaf photos)"
+    },
+    {
+      "relative_path": "assets/screenshots/overview.png",
+      "size_bytes": 385567,
+      "sha256": "20308683315a31600095a632ac3bae37c7d3f00d6a3f4d72c1a08288d620f72f",
+      "public_eligibility": "approved",
+      "category": "approved_aggregate_screenshot",
+      "license_or_attribution": "Aggregate-only Streamlit UI screenshot (zero raw PlantVillage/PlantDoc leaf photos)"
+    },
+    {
+      "relative_path": "assets/screenshots/robustness_comparison.png",
+      "size_bytes": 408839,
+      "sha256": "111b974b9771fbade7f30037da2f81fa2912e3a8523679ce3d362e4fcd841c32",
+      "public_eligibility": "approved",
+      "category": "approved_aggregate_screenshot",
+      "license_or_attribution": "Aggregate-only Streamlit UI screenshot (zero raw PlantVillage/PlantDoc leaf photos)"
+    },
+    {
+      "relative_path": "data/dataset_provenance.json",
+      "size_bytes": 6676,
+      "sha256": "6c41569793ea8d27e6b7e5286ad73f6809f4ca2228f5449c99d35ba1b4ebbcad",
+      "public_eligibility": "approved",
+      "category": "audit_and_split_manifest",
+      "license_or_attribution": "Reproducibility metadata/manifests (zero raw image pixels)"
+    },
+    {
+      "relative_path": "data/external_plantdoc_provenance.json",
+      "size_bytes": 10042,
+      "sha256": "a8596d68565dc82cad3b029d796861db88e41df5b87421cf4674e65a449a0ca6",
+      "public_eligibility": "approved",
+      "category": "audit_and_split_manifest",
+      "license_or_attribution": "Reproducibility metadata/manifests (zero raw image pixels)"
+    },
+    {
+      "relative_path": "data/manifests/class_mapping.json",
+      "size_bytes": 1955,
+      "sha256": "ef54117848f22c514b13da50028a10fa247b6e1231386d9cd784af1a349ba8fe",
+      "public_eligibility": "approved",
+      "category": "audit_and_split_manifest",
+      "license_or_attribution": "Reproducibility metadata/manifests (zero raw image pixels)"
+    },
+    {
+      "relative_path": "data/manifests/dataset_manifest.csv",
+      "size_bytes": 9234637,
+      "sha256": "d2f143f189f4f57b68d4166106233a1ef39eb63295d335221d09eb2c49532eb4",
+      "public_eligibility": "approved",
+      "category": "audit_and_split_manifest",
+      "license_or_attribution": "Reproducibility metadata/manifests (zero raw image pixels)"
+    },
+    {
+      "relative_path": "data/manifests/duplicate_clusters.json",
+      "size_bytes": 10966,
+      "sha256": "74f199cffc85b29c96ef7719e6e7e1b877175446f5c4cbc151384f75815076f9",
+      "public_eligibility": "approved",
+      "category": "audit_and_split_manifest",
+      "license_or_attribution": "Reproducibility metadata/manifests (zero raw image pixels)"
+    },
+    {
+      "relative_path": "data/manifests/excluded_samples.csv",
+      "size_bytes": 7522,
+      "sha256": "d285e8e2ddb1e1de95928ee0d91fc89e742f606c196442759739484f71b09908",
+      "public_eligibility": "approved",
+      "category": "audit_and_split_manifest",
+      "license_or_attribution": "Reproducibility metadata/manifests (zero raw image pixels)"
+    },
+    {
+      "relative_path": "data/manifests/external_plantdoc_class_mapping.json",
+      "size_bytes": 4043,
+      "sha256": "2af942978e29d9c0cbc10b70bf742398e7caf68cb21bda18ae90ed7646abf636",
+      "public_eligibility": "approved",
+      "category": "audit_and_split_manifest",
+      "license_or_attribution": "Reproducibility metadata/manifests (zero raw image pixels)"
+    },
+    {
+      "relative_path": "data/manifests/external_plantdoc_manifest.csv",
+      "size_bytes": 313534,
+      "sha256": "72f5f4cb46bdb65daffabd8bb196e134fb43890722e5b53f8c0f593814606be1",
+      "public_eligibility": "approved",
+      "category": "audit_and_split_manifest",
+      "license_or_attribution": "Reproducibility metadata/manifests (zero raw image pixels)"
+    },
+    {
+      "relative_path": "data/manifests/external_plantdoc_split_summary.json",
+      "size_bytes": 5775,
+      "sha256": "c2b0fa93adf73aa5c6bd274288472632e3078c3b32e27e9a1c28d47ec572eb18",
+      "public_eligibility": "approved",
+      "category": "audit_and_split_manifest",
+      "license_or_attribution": "Reproducibility metadata/manifests (zero raw image pixels)"
+    },
+    {
+      "relative_path": "data/manifests/external_plantdoc_test.csv",
+      "size_bytes": 28138,
+      "sha256": "9f31b804cd10fe69ae6474d85571a6f8c2e664501b16cd77e93fccda97b001df",
+      "public_eligibility": "approved",
+      "category": "audit_and_split_manifest",
+      "license_or_attribution": "Reproducibility metadata/manifests (zero raw image pixels)"
+    },
+    {
+      "relative_path": "data/manifests/external_plantdoc_train.csv",
+      "size_bytes": 225041,
+      "sha256": "92de2232a56b23d71476ffab4b1cba4c975f44fe3f75c8edd2396938e1abdb6a",
+      "public_eligibility": "approved",
+      "category": "audit_and_split_manifest",
+      "license_or_attribution": "Reproducibility metadata/manifests (zero raw image pixels)"
+    },
+    {
+      "relative_path": "data/manifests/external_plantdoc_val.csv",
+      "size_bytes": 56756,
+      "sha256": "65026e5007ed98ac255e545974146303517fe8eca6b0a6a404de1933ce093e3f",
+      "public_eligibility": "approved",
+      "category": "audit_and_split_manifest",
+      "license_or_attribution": "Reproducibility metadata/manifests (zero raw image pixels)"
+    },
+    {
+      "relative_path": "data/manifests/split_summary.json",
+      "size_bytes": 2099,
+      "sha256": "b8943b73284c99067f981f2d2885c54d24a066c3a08ba62a8501c86617a3fae4",
+      "public_eligibility": "approved",
+      "category": "audit_and_split_manifest",
+      "license_or_attribution": "Reproducibility metadata/manifests (zero raw image pixels)"
+    },
+    {
+      "relative_path": "data/manifests/test.csv",
+      "size_bytes": 1383590,
+      "sha256": "aba8da249e756a2a5f1a71854752ddc94d299bb824309aff244bc82eacbecebe",
+      "public_eligibility": "approved",
+      "category": "audit_and_split_manifest",
+      "license_or_attribution": "Reproducibility metadata/manifests (zero raw image pixels)"
+    },
+    {
+      "relative_path": "data/manifests/train.csv",
+      "size_bytes": 6463516,
+      "sha256": "fbc50c0b68f994abfa5e06c75de304a8f05643b23375f8be55f421e89892115e",
+      "public_eligibility": "approved",
+      "category": "audit_and_split_manifest",
+      "license_or_attribution": "Reproducibility metadata/manifests (zero raw image pixels)"
+    },
+    {
+      "relative_path": "data/manifests/val.csv",
+      "size_bytes": 1381098,
+      "sha256": "aef760994215a8e386386f20a92ea5dd75f940df663502043f40de426b62b99c",
+      "public_eligibility": "approved",
+      "category": "audit_and_split_manifest",
+      "license_or_attribution": "Reproducibility metadata/manifests (zero raw image pixels)"
+    },
+    {
+      "relative_path": "docs/ARTIFACTS_AND_LICENSES.md",
+      "size_bytes": 10752,
+      "sha256": "603112b35470f78b62fbd38cef29926cb338071de898195110dd6ce2153e5146",
+      "public_eligibility": "approved",
+      "category": "documentation",
+      "license_or_attribution": "Original technical documentation & citations (Mohanty et al. 2016; Singh et al. 2020)"
+    },
+    {
+      "relative_path": "docs/DATASET_AUDIT.md",
+      "size_bytes": 8000,
+      "sha256": "6a10af420ce2e5ebd2477299fa2e81841645e872d81363a38360cf2e98e0ec65",
+      "public_eligibility": "approved",
+      "category": "documentation",
+      "license_or_attribution": "Original technical documentation & citations (Mohanty et al. 2016; Singh et al. 2020)"
+    },
+    {
+      "relative_path": "docs/DATASET_PROVENANCE.md",
+      "size_bytes": 5441,
+      "sha256": "5e162791b0c811640df374989354cf190a41b85f174803b4b757e36b706ddedc",
+      "public_eligibility": "approved",
+      "category": "documentation",
+      "license_or_attribution": "Original technical documentation & citations (Mohanty et al. 2016; Singh et al. 2020)"
+    },
+    {
+      "relative_path": "docs/DOMAIN_ADAPTATION.md",
+      "size_bytes": 12001,
+      "sha256": "29d53727862c6c9bd93d387fa30657b0c153e0bf0dd366b8c8956c5153e4e460",
+      "public_eligibility": "approved",
+      "category": "documentation",
+      "license_or_attribution": "Original technical documentation & citations (Mohanty et al. 2016; Singh et al. 2020)"
+    },
+    {
+      "relative_path": "docs/EXPERIMENTAL_PROTOCOL.md",
+      "size_bytes": 4506,
+      "sha256": "acf1db97a2d6aae410be3f562b8df00e8636fc72f106b3772830f31f4a09a41a",
+      "public_eligibility": "approved",
+      "category": "documentation",
+      "license_or_attribution": "Original technical documentation & citations (Mohanty et al. 2016; Singh et al. 2020)"
+    },
+    {
+      "relative_path": "docs/INFERENCE_AND_GRADCAM.md",
+      "size_bytes": 5397,
+      "sha256": "68fed9bc5e16ed436c41b558265ea30e0450012f275bb5cb4ac00455d90377c6",
+      "public_eligibility": "approved",
+      "category": "documentation",
+      "license_or_attribution": "Original technical documentation & citations (Mohanty et al. 2016; Singh et al. 2020)"
+    },
+    {
+      "relative_path": "docs/MODEL_ARCHITECTURES.md",
+      "size_bytes": 3780,
+      "sha256": "c63cec74dc36e2da33693314b45dd83499f2e01bb3d58fa6f2da2cd04bed9a63",
+      "public_eligibility": "approved",
+      "category": "documentation",
+      "license_or_attribution": "Original technical documentation & citations (Mohanty et al. 2016; Singh et al. 2020)"
+    },
+    {
+      "relative_path": "docs/MODEL_EVALUATION.md",
+      "size_bytes": 6854,
+      "sha256": "5370e5e7e38aba09838a70fe4c75dac47ecc9c07d0a91e6357c508f1a424a367",
+      "public_eligibility": "approved",
+      "category": "documentation",
+      "license_or_attribution": "Original technical documentation & citations (Mohanty et al. 2016; Singh et al. 2020)"
+    },
+    {
+      "relative_path": "docs/REAL_WORLD_GENERALIZATION_AUDIT.md",
+      "size_bytes": 18643,
+      "sha256": "1f10a21ddb33e148d62bf1ab04b6f952908583f288bc893d1f0abad692413ca5",
+      "public_eligibility": "approved",
+      "category": "documentation",
+      "license_or_attribution": "Original technical documentation & citations (Mohanty et al. 2016; Singh et al. 2020)"
+    },
+    {
+      "relative_path": "docs/TRAINING_PROTOCOL.md",
+      "size_bytes": 6256,
+      "sha256": "db233633e124c34fe87565d7db5f3f332d4522937bc913afeffe0245379f89e4",
+      "public_eligibility": "approved",
+      "category": "documentation",
+      "license_or_attribution": "Original technical documentation & citations (Mohanty et al. 2016; Singh et al. 2020)"
+    },
+    {
+      "relative_path": "evaluate.py",
+      "size_bytes": 836,
+      "sha256": "3a6df4800d49c7460f1f791dac43b1370052a9b492056635118785965ec8bacc",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "evaluate_domain_adaptation.py",
+      "size_bytes": 3237,
+      "sha256": "60646e41f5aed5726c919916ba6826f4b66b12c515bf980865bf1bac498ab12d",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "outputs/class_distribution.csv",
+      "size_bytes": 967,
+      "sha256": "33dd3c6d40f9102dffc6d470aba38dc5f65309b2a51535d8668a85befb18f0c9",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/class_weights.json",
+      "size_bytes": 3036,
+      "sha256": "e60c72f5b30186711b0ce8795fe35e99f1cf5ee30c498d619ad0589a502375fe",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/data_audit_summary.json",
+      "size_bytes": 8430,
+      "sha256": "5e455d6aae0113222a1d2ece603b505ee3b2cf8091cb922573d8b802cf1f2fbb",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/dataloader_benchmark.json",
+      "size_bytes": 2300,
+      "sha256": "9fcb4bd5b9010caaf4aad50aa8637222a8c3f58ed12a85277ba5fbb4bbe7d88b",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/dataset_statistics.json",
+      "size_bytes": 12504,
+      "sha256": "26930ebe16eab4ce17516e97c0a8b7643d7a4fb94abb4e1c175992da3731a775",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/domain_adaptation/deployment_selection.json",
+      "size_bytes": 1082,
+      "sha256": "355d789cbd2fc6266b27f1d0dfd6cb3d30140c7f7ce072d0961a1947d05b2fff",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/domain_adaptation/evaluation/v1_vs_v2_comparison.csv",
+      "size_bytes": 662,
+      "sha256": "dbd6e197d7f78390d1317308e3bbb5ea34ca5021012f49176595aec43f959c7b",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/domain_adaptation/evaluation/v1_vs_v2_overconfidence_analysis.json",
+      "size_bytes": 6570,
+      "sha256": "426bfa670bfc1579fca68461ce98b1d0e59194385cb52ffe9fa4a7e835fdd598",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/domain_adaptation/evaluation/v1_vs_v2_paired_analysis.json",
+      "size_bytes": 834,
+      "sha256": "7ed733d2d8bb7f28eee5d1815675d0a2d25627bb62b7ad6d7c7da3ed8853e7d9",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/domain_adaptation/evaluation/v1_vs_v2_robustness_comparison.json",
+      "size_bytes": 3580,
+      "sha256": "cb36f6c9b63a7840d73e1227d24e4697298a914da45e01d9fd0be8221840ae14",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/domain_adaptation/evaluation/v2_evaluation_summary.json",
+      "size_bytes": 12308,
+      "sha256": "d2cf44113a80661bbbaffac969fda010b559074759abb2649eeae2a332bde790",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/domain_adaptation/evaluation/v2_gradcam_verification.json",
+      "size_bytes": 2145,
+      "sha256": "8a73f9eee7bc4abc836c5bbb64d918f2c260215512f2d618871fd438ca4b2e94",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/domain_adaptation/evaluation/v2_inference_benchmark.json",
+      "size_bytes": 1244,
+      "sha256": "e651a25e79abe2d014c085520fc78ba8c885b03a80878ac614d21921c057127d",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/domain_adaptation/evaluation/v2_plantdoc_classification_report.csv",
+      "size_bytes": 821,
+      "sha256": "dd5fb216c8b6ebe2b50b66d388e5c0771647210ed178d554831851b24dcdcf34",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/domain_adaptation/evaluation/v2_plantdoc_confusion_matrix.csv",
+      "size_bytes": 744,
+      "sha256": "c69c99b63fd408c29c89736af5a8a1b3e2f67e310ddac933b989c5297795c906",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/domain_adaptation/evaluation/v2_plantdoc_test_metrics.json",
+      "size_bytes": 7425,
+      "sha256": "b01d87603fc45e928ad1d735082a34617ea3f5bd842e80368918d8593ba3ffb3",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/domain_adaptation/evaluation/v2_plantdoc_test_predictions.csv",
+      "size_bytes": 15304,
+      "sha256": "1e01b04eec55188ef67aa2da0ae05a3ca423a8a20b1e3abb45165353606cb906",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/domain_adaptation/evaluation/v2_plantvillage_classification_report.csv",
+      "size_bytes": 902,
+      "sha256": "188f9b3303bc04831cc96131119e32110cd61d88b5fbf9f07ef576ca380354b2",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/domain_adaptation/evaluation/v2_plantvillage_confusion_matrix.csv",
+      "size_bytes": 763,
+      "sha256": "e0939a94d90a1538418a036ad9fe1087e5a18a711d86336c4248bc876464c4f3",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/domain_adaptation/evaluation/v2_plantvillage_test_metrics.json",
+      "size_bytes": 7479,
+      "sha256": "aabb165b8f1c377739f715778eba8dafdd5189a20a14f529162e164413e814b4",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/domain_adaptation/evaluation/v2_plantvillage_test_predictions.csv",
+      "size_bytes": 694929,
+      "sha256": "dae670139d877942fd733aac3297b655f04b2b2d4134fda62a0f327de73859dd",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/domain_adaptation/evaluation/v2_temperature_scaling.json",
+      "size_bytes": 1141,
+      "sha256": "fd2080725bbdda1e9006ffa96fe3f08b01c24ad5f44f4ea9721ca2d6eee78eb0",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/domain_adaptation/external_cache_summary.json",
+      "size_bytes": 54002,
+      "sha256": "adf74484413a3ac477b3691954851c2b5f9d5bc599383376e2f2ffcd33eaee39",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/domain_adaptation/final_metric_consistency_audit.json",
+      "size_bytes": 19338,
+      "sha256": "a0c2501fede9c30a337df946a4413783329190e026253872fbb1017708c93f43",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/domain_adaptation/final_v1_v2_inference_verification.json",
+      "size_bytes": 10752,
+      "sha256": "0860383890398dce9438271122a9799742febb1440449fcf52748c8755ed6b11",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/domain_adaptation/training/v1_validation_baseline.json",
+      "size_bytes": 4635,
+      "sha256": "dd088af9b664d7f0d39fdcaaf2fadd033db0a6e10aa3105160f190d2a20d9006",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/domain_adaptation/training/v2_checkpoint_selection.json",
+      "size_bytes": 2081,
+      "sha256": "49d5948e0a8d36d814005735449523e59961958dfe40248eb87dece4c8dbd850",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/domain_adaptation/training/v2_class_weights.json",
+      "size_bytes": 3182,
+      "sha256": "a76e4330dbe6bb88d739cd303c84aa0ae1804c64fe18f41c8591f8444f73b185",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/domain_adaptation/training/v2_training_benchmark.json",
+      "size_bytes": 730,
+      "sha256": "b7a6aecc58b0534cab04307ad689f387532a9c227bc672df3866f3967b0b5f7e",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/domain_adaptation/training/v2_training_config.json",
+      "size_bytes": 8103,
+      "sha256": "c88d1b4dfa7942c9cd546fef8e0c06f94c37f2d8cf769987154f51330496f106",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/domain_adaptation/training/v2_training_history.csv",
+      "size_bytes": 2060,
+      "sha256": "a3d325f72ad27198551177b7ecf4e3f48593508588e33be9b364cfbce1bca2b5",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/evaluation/calibration_summary.json",
+      "size_bytes": 8238,
+      "sha256": "c183ebcbf55792a7d673eb1e5153e83a2d8d0bd2dc7dbfd9394b6a9c7f657ca0",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/evaluation/custom_cnn_classification_report.csv",
+      "size_bytes": 1109,
+      "sha256": "e6b4097a7ca1617f67515ad4a743cd626e43def2b26f9974ffb930b4aedd3f95",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/evaluation/custom_cnn_confusion_matrix.csv",
+      "size_bytes": 765,
+      "sha256": "1f2baaac81f30b41700ef7236870112d4217593e7fd3e04b96bdf5dd4d5026c0",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/evaluation/custom_cnn_test_metrics.json",
+      "size_bytes": 14962,
+      "sha256": "eb0204f20fbc4495b1591bca0d58735480b8a11d4c5773d15099e5e3a6995c2a",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/evaluation/custom_cnn_test_predictions.csv",
+      "size_bytes": 933161,
+      "sha256": "be4b836158c8da4479a043c6ef2d422dc14e837be936dbc48de2733c5cca97a1",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/evaluation/error_analysis.json",
+      "size_bytes": 9614,
+      "sha256": "6c34ca3307e53161b6614004cda9a3a7c55412c9e68c8674dc4c648dc0087c86",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/evaluation/evaluation_summary.json",
+      "size_bytes": 28784,
+      "sha256": "eb5a60f0ead6084ba7005b7497c331e3c3e26f9af9d7e27cdee37c59bbfc1180",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/evaluation/gradcam_verification.json",
+      "size_bytes": 3453,
+      "sha256": "5d1a714c9df486c8affd46790092e70563e3f4c5b85308fe6059805c2e5b8618",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/evaluation/inference_benchmark.json",
+      "size_bytes": 2400,
+      "sha256": "3250a75eb1a4a9176d8a18f8d26176072067157a2981a91227e3b14186b486a9",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/evaluation/majority_baseline_test.json",
+      "size_bytes": 3440,
+      "sha256": "1b14234336771ffbf27a6f0eb32780e61adc4b3de8ddc0c443781dfda4b151a7",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/evaluation/mobilenet_classification_report.csv",
+      "size_bytes": 1113,
+      "sha256": "4542f0a2d1ed7f2ef694c7531257eecedf7810d53121d48c03542830f731257c",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/evaluation/mobilenet_confusion_matrix.csv",
+      "size_bytes": 763,
+      "sha256": "b58aeffc6b2468b5a25c608bf49a2deb45bef87c4b2b1615413b59702c7c4f44",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/evaluation/mobilenet_test_metrics.json",
+      "size_bytes": 14939,
+      "sha256": "9fd9e868a1911dc882f242df24d9382de7d0c4e2ac7e6cec6fedb1359989a02a",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/evaluation/mobilenet_test_predictions.csv",
+      "size_bytes": 890440,
+      "sha256": "72a4d755a5127fcb218fcb3e3fbbe938a86ac9380ae528e00d70d7060e693005",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/evaluation/model_comparison_test.csv",
+      "size_bytes": 746,
+      "sha256": "50c36a3f1ae46a66357ff1c594fe403729e16740ee630c02e1d336560b233135",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/external_evaluation/inference_equivalence_audit.json",
+      "size_bytes": 12686,
+      "sha256": "594ac1dc40af0fd438cf27448595692c923b641279ec2a57221ffc9ed7ff85ca",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/external_evaluation/plantdoc_audit_summary.json",
+      "size_bytes": 12694,
+      "sha256": "e3cb5f35ceb04fba3ad34c5c9e95d6e97f321c30db9491d397679665576c513d",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/external_evaluation/v1_plantdoc_classification_report.csv",
+      "size_bytes": 775,
+      "sha256": "3fd57425c336824ddef6e1adda663e324023339e0786bb07de11e9f6f565a18c",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/external_evaluation/v1_plantdoc_confusion_matrix.csv",
+      "size_bytes": 744,
+      "sha256": "66768b67bbbbe0d4d9b5049ed9a1835e8a1ec1ece7391f43f8435b54c212220f",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/external_evaluation/v1_plantdoc_error_analysis.json",
+      "size_bytes": 10696,
+      "sha256": "6e75949e6e8afee62be8c2211d8852f6b729fb2c92e0efccf01e899c80d71cfd",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/external_evaluation/v1_plantdoc_overconfidence_analysis.json",
+      "size_bytes": 6157,
+      "sha256": "7cbc9032f9c874d7fd03af30b306054506bcca1d0f1a5d2c3537ca40aa37b763",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/external_evaluation/v1_plantdoc_test_metrics.json",
+      "size_bytes": 7221,
+      "sha256": "5a9f033ab70503f0d3d05d4871e7034e3d39f9f43071106c78bc3c5d5b508b16",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/external_evaluation/v1_plantdoc_test_predictions.csv",
+      "size_bytes": 16591,
+      "sha256": "15aa07ce92d819d73cb75a69d93b1c0064ecb15e3c45fb0d7f06e56fc7a6c49d",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/external_evaluation/v1_robustness_diagnostics.json",
+      "size_bytes": 2644,
+      "sha256": "0bfd25a3c02a8647947f1ba4682cc4df823825be92c783b858034ba853aa5c29",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/leakage_audit_report.json",
+      "size_bytes": 2174,
+      "sha256": "0f5aea1812716320bd3166bc6d2f9b75893ffd9871a1df55c2327f948166fa36",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/metadata_coverage.csv",
+      "size_bytes": 960,
+      "sha256": "826e3d20c37ea116294d2d7be6686b634294713b7173bbf2fcc45455c84ab706",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/near_duplicate_audit.csv",
+      "size_bytes": 857226,
+      "sha256": "95c2a0bee323a9e386cc5b8c5a7f8d69deaa9d544099463db07134c636bde01a",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/phase1_benchmark.json",
+      "size_bytes": 3171,
+      "sha256": "aa546f4dcb0b9a6c46b462e328963426bcdaa4194013caeb8882e15676cf7d4a",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/plots/class_distribution_clean.png",
+      "size_bytes": 100085,
+      "sha256": "35edf4ab57920dc5e03ef5247794a76954a32e4db606d35bebbce8b2fbd4cf49",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/plots/class_distribution_original.png",
+      "size_bytes": 99864,
+      "sha256": "6be781e95926e0faf724baad1ee2beeab01eb8b163fbc7434cc70f1596118984",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/plots/class_weights.png",
+      "size_bytes": 109367,
+      "sha256": "630e5473fdfbb8a63dc5980cff255d35dfa1bec1b4e04774dbbedebfcdcde4d9",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/plots/custom_cnn_confusion_matrix.png",
+      "size_bytes": 124537,
+      "sha256": "abff4735083d970e1778fb99beb7e3320c3b6a6fd6deb307911d9b9e4b9ec851",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/plots/custom_cnn_confusion_matrix_normalized.png",
+      "size_bytes": 135206,
+      "sha256": "deee9b2512d2057529a61e1bcc3db52bb15c0c40d644b8411926aed0a16ded8c",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/plots/custom_cnn_learning_curves.png",
+      "size_bytes": 247976,
+      "sha256": "b7db59a1d0c245810f1ebc8bd1c7f9b16569f236c4375a1c84b16b8f2bd517be",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/plots/file_size_distribution.png",
+      "size_bytes": 96291,
+      "sha256": "729c7ac3d34e5bbe3a3d067b2d7b1a14f1569ec6b1ed441fd95a3b039d88f700",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/plots/group_size_distribution.png",
+      "size_bytes": 49985,
+      "sha256": "db2037b74de491c4e8b4075cd902156650db36ae1e36167ad71ec4c8815bceca",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/plots/image_dimensions.png",
+      "size_bytes": 49181,
+      "sha256": "782dc5b5fd783de9df6b7d8064730e54d65e90b6931ef8de7834f59117d803e5",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/plots/inference_latency_comparison.png",
+      "size_bytes": 68432,
+      "sha256": "285bdc089f6a043af6e7982ea90f8ef8222a32fa29813eaa67ab2de964d7fb7f",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/plots/metadata_coverage.png",
+      "size_bytes": 84118,
+      "sha256": "7142a289085ece8797b9ac7c01a8b5c0d2c0341af06e48270befdb2cda7bed25",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/plots/mobilenet_confusion_matrix.png",
+      "size_bytes": 123741,
+      "sha256": "c1ce6c9952c323caa7ce9a9e0192b35ecb81ca7736086f1b5f70bc9e73501f63",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/plots/mobilenet_confusion_matrix_normalized.png",
+      "size_bytes": 135906,
+      "sha256": "5fc1be7d186b701350295a148db9506a55ab7eef285f0d7eb70c29634465ddca",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/plots/mobilenet_learning_curves.png",
+      "size_bytes": 256588,
+      "sha256": "c7521748414afc83be1ea2fe0699d215d147eeb34e6a746056e5112338a172f5",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/plots/model_validation_comparison.png",
+      "size_bytes": 84396,
+      "sha256": "0a488ec3d00abd4455c91f6603f40f1aedc34df4293fd0db81c197e19459e7ea",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/plots/per_class_f1_comparison.png",
+      "size_bytes": 105155,
+      "sha256": "600055bcc40fd37bf2a808bb04d0cbfde84ccd4366092113765aa7ae48978b38",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/plots/prediction_score_distribution.png",
+      "size_bytes": 60346,
+      "sha256": "6a4fdd635e02150d24ab9f5e422bf8ac395f364ef3011f2166e3d23a4d3650c7",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/plots/reliability_diagram.png",
+      "size_bytes": 111413,
+      "sha256": "483580145c9b130a7f6a42762f65139c518727cbb0f7ee1afa246dcdfcdfb4f3",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/plots/split_distribution.png",
+      "size_bytes": 103684,
+      "sha256": "c5ec0b669a330da5526c6f26e0deddc01a17a0c6d8e2d60c5a55c706b40d92c3",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/plots/test_model_comparison.png",
+      "size_bytes": 77053,
+      "sha256": "bbee363e2eb8e9308c5ff30e8e2462eb82bfd4f7e37c0ea6258af96cc0a32451",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/plots/v1_plantdoc_confusion_matrix.png",
+      "size_bytes": 137927,
+      "sha256": "c65e887dede264005ecb9e97d9940c9744e3d1e159a5a2ad73e3fc884fcef4fc",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/plots/v1_plantvillage_vs_plantdoc_comparison.png",
+      "size_bytes": 76244,
+      "sha256": "fcbb3070c0b3d67df89ce194ea524aef9360c757a9e8528a7a3a388eb19f3f6e",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/plots/v1_robustness_diagnostics.png",
+      "size_bytes": 124158,
+      "sha256": "d9e5c192977824c85ad3786141459e186fe9e20208388c4daa133a29a417b887",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/plots/v1_vs_v2_calibration_overconfidence.png",
+      "size_bytes": 140914,
+      "sha256": "89a56b81f9e646e352328ac6e40891df958b61cc5f8bdc6a58c802b3a53ab3cf",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/plots/v1_vs_v2_cross_domain_comparison.png",
+      "size_bytes": 89379,
+      "sha256": "9f7f590097d994f55f4bf14bd3518f7a2d32bac92ed1bb0c15bd4196015ade2b",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/plots/v1_vs_v2_plantdoc_per_class_f1.png",
+      "size_bytes": 80276,
+      "sha256": "ec86f77a89bc8ea311296b28a951640a4522d0cc0a27edf9ba8abfda68506630",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/plots/v1_vs_v2_robustness_comparison.png",
+      "size_bytes": 95757,
+      "sha256": "fd97c51518984d57b58a05e2745534c2945030d450058fc2af3008b1434bda95",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/plots/v2_learning_curves.png",
+      "size_bytes": 224317,
+      "sha256": "a85bcdd8f22cb077c93ddc63989eaa9eddac47f7fb3f6ce3e9e029973863fecb",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/plots/v2_plantdoc_confusion_matrix.png",
+      "size_bytes": 139588,
+      "sha256": "2df5791ce672ebe7848021c733ff9b0f9db2d787ad0fad82007fdcfa9810c060",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/split_distribution.csv",
+      "size_bytes": 1148,
+      "sha256": "b06e4f6dc26f945fdbd3088f3a5bfcc9b479d519fe15ea061ce658c01ccd3109",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/training/checkpoint_reload_verification.json",
+      "size_bytes": 1216,
+      "sha256": "7466a5fde3df15fcf55a1c3d8e441caf7e24aa033bb2746e41813360f479cc69",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/training/custom_cnn_config.json",
+      "size_bytes": 2860,
+      "sha256": "596b7707644f7367ac2602aa3fe39d6961890c4a3575b0d183c6abf85df3ca70",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/training/custom_cnn_history.csv",
+      "size_bytes": 2400,
+      "sha256": "f2ffec6c3e445d7293826ce8cf40c0866bd692d7b0479afd625f48efc91693f8",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/training/majority_baseline_validation.json",
+      "size_bytes": 579,
+      "sha256": "fb0282becd864d1bc629702d64e27dd75836304fbf902f5b2b1fa234dfd0a94d",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/training/mobilenet_combined_history.csv",
+      "size_bytes": 2424,
+      "sha256": "0a41980a29bc15e403288c22d7047fa44e1ab153174fb73d6ff954cbfc6eeb0f",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/training/mobilenet_config.json",
+      "size_bytes": 2639,
+      "sha256": "dc88fd8034595c777daf1cdbb40ab155c0c3632187ce3b48f721417f65a3e9ff",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/training/mobilenet_finetune_history.csv",
+      "size_bytes": 1694,
+      "sha256": "335ea0ac161916f5ac16e258818bfcd2bd1f777dafa2a7d3f21f225634825d0d",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/training/mobilenet_frozen_config.json",
+      "size_bytes": 2531,
+      "sha256": "55b31eb0e50d170ee39ad55c87eb0a2d1113e8aeeafb1a2749604f90ca890ca8",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/training/mobilenet_frozen_history.csv",
+      "size_bytes": 941,
+      "sha256": "48a7f866a712f328f98723b93e7b7b4d9e7a84da1db90f0e2793ef28324bcc22",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/training/model_comparison_validation.csv",
+      "size_bytes": 585,
+      "sha256": "ba93ce4654e9262158fdbeaf37229c37155d5c40bd5ac55682449863637d46fb",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/training/model_selection.json",
+      "size_bytes": 3443,
+      "sha256": "b14de781997f209b69174f038a18dbd4d431bd1b38fda4ccb6ba6ef8ea667290",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/training/training_benchmark.json",
+      "size_bytes": 4113,
+      "sha256": "a273541524251a8e6e2813c8bd622fb6fdcfd12ec7aa343bf947505dcc650bf3",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "outputs/training/training_summary.json",
+      "size_bytes": 8012,
+      "sha256": "37a8260934781938840b2d69264b6bd29f98cbd13acf86667c61ca6e3547d47a",
+      "public_eligibility": "approved",
+      "category": "aggregate_experimental_result",
+      "license_or_attribution": "Aggregate numeric metrics, V1/V2 histories, audit reports & 29 non-photographic plots"
+    },
+    {
+      "relative_path": "predict.py",
+      "size_bytes": 5349,
+      "sha256": "f6a1d968488c2ceb9ded350421f9e03a861eee0ca52f8eb8e11e467b0d3ac619",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "requirements-lock.txt",
+      "size_bytes": 1382,
+      "sha256": "719227b642ec37f61ca93e586c541ae3ec6dbe4c18eeefd1659f531fdee45b42",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "requirements.txt",
+      "size_bytes": 788,
+      "sha256": "e2f09f614e94403878e363eea66b1da13abffcb52bb14000dcfbff2e083cf250",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "scripts/audit_and_evaluate_plantdoc.py",
+      "size_bytes": 1704,
+      "sha256": "a1fb315ba50fb0d539e68b8ace555fb08635d3c8bdfce81374663b16571b59ea",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "scripts/audit_inference_equivalence.py",
+      "size_bytes": 10522,
+      "sha256": "2c36f7a6fe1d6974d51a9453419fd1d5965613c53b67608f410e1ea5ad3a7ab4",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "scripts/benchmark_dataloader.py",
+      "size_bytes": 8256,
+      "sha256": "68ac42d3e96d5829f993612379746d10fea8b99566d8e8d4b6d8511cbc05fb13",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "scripts/download_dataset.py",
+      "size_bytes": 15957,
+      "sha256": "e35e2d74dbfd53783e1794af80c766548fb1673601a35a00f6db9e9e592d7250",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "scripts/download_plantdoc.py",
+      "size_bytes": 9766,
+      "sha256": "adc6b9d5ce7dbb47e86379fc168b4c2be8c940c5750dbc6656e59cf96ee37083",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "scripts/prepare_dataset.py",
+      "size_bytes": 38006,
+      "sha256": "e172e1d3e41bb68c59070cc13e45d2fc0fb5a2da530ac5f7bf19825da9f2d901",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "src/__init__.py",
+      "size_bytes": 73,
+      "sha256": "e336ad9e7ee104c40fa50b6537c83e3cbbe8a0d8064c1ba9ba0c1b7591242a3e",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "src/artifact_loader.py",
+      "size_bytes": 30795,
+      "sha256": "55977040d35ea35fcfa1959d558f65757667607c27df82804d25df89a62c3ceb",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "src/config.py",
+      "size_bytes": 7953,
+      "sha256": "9d18efb9d88f097bdd2dfc92e7a7e5ffa4a21a6fdd1974ff374d7786afc6ab94",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "src/data_processing.py",
+      "size_bytes": 43710,
+      "sha256": "54a680a871f3718ae460fa155cbfdd767655483a4af2d0160faf99dccfcdbd42",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "src/dataset.py",
+      "size_bytes": 3600,
+      "sha256": "ff1b39f2fbb530dbc9b50f5d1824b17f21c90475c995da07a2477f69c862f3dc",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "src/domain_adaptation.py",
+      "size_bytes": 71629,
+      "sha256": "143ad677e16b3599f924a240f1fb052e6214e9443ffd7b7520b1618f1825a596",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "src/domain_adaptation_eval.py",
+      "size_bytes": 53009,
+      "sha256": "696107f4549c616f28e87f5215ae755af27db0165c268c7ec668cf0a4093e5e7",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "src/evaluation.py",
+      "size_bytes": 55565,
+      "sha256": "bb93d9fed880d8dd96f5e87c82f68eddec5cab78ae20f5e3c0ca1aaf79efab68",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "src/external_evaluation.py",
+      "size_bytes": 57131,
+      "sha256": "8ba9dbc1d2e52c494ae38f88af81a4945bb8ef5f3e2b060708782169f3374c0b",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "src/gradcam.py",
+      "size_bytes": 8156,
+      "sha256": "655b5aa2317697c702f07d6fc8f31531c603f324823ef92248d62f794b2f8c67",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "src/inference.py",
+      "size_bytes": 12227,
+      "sha256": "206c5c264b7800bf2f0246b5ed8626a582803e36fb1551ed860886abc95a5247",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "src/metrics.py",
+      "size_bytes": 3042,
+      "sha256": "dd40ffdfd0f483070a26298700609789f1cd128617f0dd1995e48b8e1c68521f",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "src/models.py",
+      "size_bytes": 11504,
+      "sha256": "b47f6a4676a41f533e27ec59910498cc7de195abbf7bb9ece40effdcb5ac6d1c",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "src/trainer.py",
+      "size_bytes": 48476,
+      "sha256": "811be05dad94e92a2c7c821c96feee48efcbf7973cb12bec7246653b999e0c2b",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "src/transforms.py",
+      "size_bytes": 4311,
+      "sha256": "c633cfe6ef953e3dd1076ff2f65853454e662325158c48602768cca80c2f62b0",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "src/ui_components.py",
+      "size_bytes": 26023,
+      "sha256": "5a7ab0307337c3865ea0756883e58a48886bb5cf1b441f623a0330cf0e8673df",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "tests/test_data_pipeline.py",
+      "size_bytes": 12764,
+      "sha256": "fed45919fdb2f575ebe16cc03a87d0af54abc0710b9b4395efde4ab75fd3198b",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "tests/test_domain_adaptation.py",
+      "size_bytes": 13152,
+      "sha256": "2cc619f2f51782a8ea214b38249385acd6453d2e9c015790365aeb526775ba33",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "tests/test_environment_smoke.py",
+      "size_bytes": 5605,
+      "sha256": "e13106b96594f98c18ae79857e413e7212fa8c3372472f1be78b1984c072ec1e",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "tests/test_evaluation_and_inference.py",
+      "size_bytes": 8957,
+      "sha256": "6d87b1a4dc5af175c009ed258d868875ed477c545151216a57d19de8f983b7d8",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "tests/test_generalization_audit.py",
+      "size_bytes": 5196,
+      "sha256": "380729015c7c4ce7d3f6727e38af48f0e815246cfc2abcfe9658c7a5d39d92d8",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "tests/test_manifest_integrity.py",
+      "size_bytes": 3083,
+      "sha256": "0370df629fc2795696f64b6c4e341f7a1fd1780c6079bf42541b1e75410b12e5",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "tests/test_streamlit_app.py",
+      "size_bytes": 17531,
+      "sha256": "133db2ee6df1641e6b0c29775be27429ed47bc9afced64934c77f29912124d54",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "tests/test_training_pipeline.py",
+      "size_bytes": 9171,
+      "sha256": "6672b5a828ca029e16fcfb46ddace599f93af7fc04705e93dbed4f3140a3dbfd",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "train.py",
+      "size_bytes": 7590,
+      "sha256": "595c343c2f456c2a91f4b5c1d7519b4d51e8c3739ee40eca3fc866556ff6115a",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    },
+    {
+      "relative_path": "train_domain_adaptation.py",
+      "size_bytes": 5575,
+      "sha256": "a1971534efa17c75c256e87efdc95deac5a0f54b7c0e150c7c276ff8512107de",
+      "public_eligibility": "approved",
+      "category": "original_source_and_config",
+      "license_or_attribution": "Original author source/config/tests (Mai Thi Dung); dependencies listed by name/version only"
+    }
+  ]
+}

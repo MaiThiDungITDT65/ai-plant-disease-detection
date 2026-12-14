@@ -1,0 +1,11 @@
+class_index,raw_dir_name,canonical_label_en,original_count,direct_leaf_map,verified_alias,verified_csv,verified_filename_group,unresolved,resolved_total,resolved_pct,distinct_leaf_groups
+0,Tomato___Bacterial_spot,Bacterial Spot,2127,2127,0,0,0,0,2127,100.0,532
+1,Tomato___Early_blight,Early Blight,1000,999,1,0,0,0,1000,100.0,250
+2,Tomato___Late_blight,Late Blight,1909,920,0,0,989,0,1909,100.0,942
+3,Tomato___Leaf_Mold,Leaf Mold,952,952,0,0,0,0,952,100.0,238
+4,Tomato___Septoria_leaf_spot,Septoria Leaf Spot,1771,1000,0,0,0,771,1000,56.47,250
+5,Tomato___Spider_mites Two-spotted_spider_mite,Spider Mites,1676,1676,0,0,0,0,1676,100.0,419
+6,Tomato___Target_Spot,Target Spot,1404,0,1404,0,0,0,1404,100.0,351
+7,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato Yellow Leaf Curl Virus,5357,2738,0,0,0,2619,2738,51.11,685
+8,Tomato___Tomato_mosaic_virus,Tomato Mosaic Virus,373,0,0,0,0,373,0,0.0,0
+9,Tomato___healthy,Healthy,1591,999,0,0,590,2,1589,99.87,610

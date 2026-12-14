@@ -1,0 +1,21 @@
+{
+  "model_name": "majority_class_baseline",
+  "evaluated_split": "val",
+  "n_train": 12699,
+  "n_val": 2724,
+  "majority_class": {
+    "class_index": 7,
+    "raw_dir_name": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "canonical_label_en": "Tomato Yellow Leaf Curl Virus",
+    "display_label_vi": "Virus xoăn vàng lá cà chua",
+    "train_count": 3751,
+    "train_prior": 0.295378
+  },
+  "validation_metrics": {
+    "accuracy": 0.294787,
+    "macro_precision": 0.029479,
+    "macro_recall": 0.1,
+    "macro_f1": 0.045534,
+    "weighted_f1": 0.13423
+  }
+}

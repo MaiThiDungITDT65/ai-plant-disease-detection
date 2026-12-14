@@ -1,0 +1,83 @@
+{
+  "generated_at_utc": "2026-12-14T04:13:27.171276+00:00",
+  "hard_integrity_checks": {
+    "sample_id_overlaps": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "relative_path_overlaps": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "file_sha256_overlaps": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "pixel_hash_overlaps": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "verified_leaf_group_overlaps": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "unified_group_overlaps": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "accepted_near_duplicate_cross_split_edges": 0,
+    "classes_per_split": {
+      "train": 10,
+      "val": 10,
+      "test": 10
+    },
+    "excluded_samples_in_splits": {
+      "train": 0,
+      "val": 0,
+      "test": 0
+    },
+    "exact_count_reconciliation": true,
+    "ambiguous_candidates_cross_split_phash_le6": 149,
+    "ambiguous_candidates_cross_split_phash_le8": 990,
+    "all_hard_checks_passed": true
+  },
+  "cross_class_leaf_group_ids": [
+    "fn::gh_hl::leaf_170",
+    "fn::gh_hl::leaf_173"
+  ],
+  "cross_class_unified_groups": [
+    {
+      "unified_group_id": "UG_01609",
+      "size": 2,
+      "origin": "verified_leaf_group",
+      "classes": [
+        "Tomato___Late_blight",
+        "Tomato___healthy"
+      ],
+      "sample_ids": [
+        "PV_TOM_04638",
+        "PV_TOM_16695"
+      ]
+    },
+    {
+      "unified_group_id": "UG_01638",
+      "size": 2,
+      "origin": "verified_leaf_group",
+      "classes": [
+        "Tomato___Late_blight",
+        "Tomato___healthy"
+      ],
+      "sample_ids": [
+        "PV_TOM_04731",
+        "PV_TOM_17439"
+      ]
+    }
+  ],
+  "unresolved_images_note": "3765 original images lack verified physical-leaf metadata; they are grouped only via exact/near-duplicate matches where present, or assigned singleton split groups. Therefore, complete physical-leaf independence cannot be guaranteed for unresolved subsets."
+}
