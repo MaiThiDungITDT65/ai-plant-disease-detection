@@ -72,8 +72,8 @@
     },
     {
       "relative_path": "README.md",
-      "size_bytes": 26052,
-      "sha256": "ec5751953bbb134a9cc64426d37028427ce4541af522849015d37321ccd74a2a",
+      "size_bytes": 28915,
+      "sha256": "5c3726b15c45a298c786be5ffdac8c93b08f275e804dd4d9ad5eeb813ab8d83c",
       "public_eligibility": "approved",
       "category": "documentation",
       "license_or_attribution": "Original technical documentation & citations (Mohanty et al. 2016; Singh et al. 2020)"

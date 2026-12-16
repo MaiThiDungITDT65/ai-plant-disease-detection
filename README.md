@@ -1,12 +1,60 @@
 # PlantCare AI — Hệ thống nhận diện bệnh trên lá cà chua bằng học sâu và AI giải thích được
 
+Nguyên mẫu phân loại 10 lớp bệnh trên lá cà chua ứng dụng học sâu (Deep Learning), thích nghi miền (Domain Adaptation) và AI giải thích được (Grad-CAM).
+
 **Explainable Tomato Leaf Disease Classification Using Deep Learning**
 
-> **Lưu ý học thuật:** Đây là nguyên mẫu phân loại ảnh **tập đóng 10 lớp lá cà chua** phục vụ mục đích nghiên cứu học thuật và portfolio kỹ thuật AI. Dự án **chưa được kiểm chứng độc lập trên quy mô đồng ruộng thực tế**, **không** phải công cụ chẩn đoán bệnh học nông nghiệp chuyên nghiệp và **không** thay thế tư vấn của chuyên gia bảo vệ thực vật.
+> **English Summary**
+>
+> **PlantCare AI** is an end-to-end, leakage-aware deep learning portfolio prototype for classifying 10 tomato leaf categories (PyTorch CPU on AMD Ryzen 7 8845H, Python `3.12.10`). Starting from `18,160` PlantVillage RGB images (`18,146` clean after removing `14` exact duplicates, grouped into `8,035` split-isolated Union-Find components, `seed = 42`), two models were compared against a majority baseline (`29.49%` test accuracy): a `Custom CNN` (`160×160`, `391,466` params) achieved `96.73%` test accuracy / `0.9598` macro F1, while `MobileNetV3-Small V1` (`224×224`, `1,528,106` params, 2-stage ImageNet transfer learning) was selected strictly via validation macro F1 (`0.9699`) and reached `98.13%` test accuracy (`0.9768` macro F1, `0.0056` ECE) in the laboratory domain.
+>
+> When audited against real-world web photographs from **PlantDoc** (`746` raw -> `736` clean images across `720` unified groups; `534` Train / `134` Val / `68` held-out Test covering 8 ground-truth classes, missing `Target Spot` and with 0 Test `Spider Mites`), `V1` dropped to `30.88%` accuracy (`21/68`, `0.1693` macro F1 across 8 classes, `0.5639` ECE) despite `0` inference-pipeline bugs. Through balanced **50% PlantVillage / 50% PlantDoc** mixed-domain fine-tuning with explicit zoom-out multi-scale placement and foreground-preserving background diversification, **MobileNetV3-Small V2** passed validation acceptance criteria (`PV_Val Macro F1 = 0.9582 >= 0.94`, `PD_Val Macro F1 = 0.4407`) prior to test access. On frozen retrospective benchmarks, `V2` retained `96.73%` accuracy (`0.9562` macro F1, `99.96%` Top-3) on PlantVillage Test (`n=2,723`) while improving PlantDoc Test (`n=68`, unmasked 10-class output) to **`50.00%` accuracy** (`34/68`, `+19.12 pp`), **`0.4869` macro F1 (8 classes)**, **`76.47%` Top-3**, and **`0.2174` ECE**, with `8.90 ms` CPU classification latency (`21.22 ms` with genuine `backbone.features.12` Grad-CAM). The public repository excludes trained checkpoints and raw datasets (providing `--reproduction-mode` for isolated local reproduction, without claiming bit-exact checkpoint reproducibility), renders `29` aggregate plots, `7` aggregate-only screenshots, and passes `78` automated pytest tests. This prototype is strictly educational without independent field validation or a reliable OOD detector.
+
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-CPU-EE4C2C?logo=pytorch&logoColor=white)
+![MobileNetV3](https://img.shields.io/badge/Model-MobileNetV3--Small-1E3A8A)
+![Streamlit](https://img.shields.io/badge/Streamlit-1.68-FF4B4B?logo=streamlit&logoColor=white)
+![Grad-CAM](https://img.shields.io/badge/XAI-Grad--CAM-2E7D32)
+
+---
+
+## Tech Stack — Công nghệ sử dụng
+
+| Nhóm công nghệ | Công nghệ sử dụng |
+| :--- | :--- |
+| **Ngôn ngữ lập trình** | Python (`3.12`) |
+| **Học sâu (Deep Learning)** | PyTorch (CPU), Torchvision |
+| **Kiến trúc mô hình** | Custom CNN (`CustomTomatoCNN`), MobileNetV3-Small (`V1`, `V2`) |
+| **Thị giác máy tính** | Image Classification (10 lớp), Data Augmentation |
+| **Kỹ thuật huấn luyện** | Transfer Learning, Fine-tuning, Domain Adaptation |
+| **AI giải thích được (Explainable AI)** | Grad-CAM (`backbone.features.12`) |
+| **Phân tích dữ liệu & Đánh giá** | NumPy, Pandas, Scikit-learn |
+| **Trực quan hóa** | Matplotlib, Plotly |
+| **Ứng dụng Web** | Streamlit |
+| **Kiểm thử** | Pytest |
+| **Bộ dữ liệu tham chiếu** | PlantVillage, PlantDoc *(không phân phối ảnh gốc trong kho công khai)* |
+
+---
+
+## Mục lục
+
+1. [Tổng quan bài toán và hành trình kỹ thuật](#1-tổng-quan-bài-toán-và-hành-trình-kỹ-thuật)
+2. [Kết quả thực nghiệm đã kiểm chứng (V1 vs V2)](#2-kết-quả-thực-nghiệm-đã-kiểm-chứng-v1-vs-v2)
+3. [Ảnh chụp giao diện ứng dụng thực tế](#3-ảnh-chụp-giao-diện-ứng-dụng-thực-tế)
+4. [Kiến trúc hệ thống và luồng thực nghiệm đầu cuối](#4-kiến-trúc-hệ-thống-và-luồng-thực-nghiệm-đầu-cuối)
+5. [Mười lớp lá cà chua và phân bố dữ liệu đã đối chiếu](#5-mười-lớp-lá-cà-chua-và-phân-bố-dữ-liệu-đã-đối-chiếu)
+6. [Kiểm toán dữ liệu, Kiến trúc & Kết quả từng lớp tiêu biểu](#6-kiểm-toán-dữ-liệu-kiến-trúc--kết-quả-từng-lớp-tiêu-biểu)
+7. [Cấu trúc kho mã nguồn công khai](#7-cấu-trúc-kho-mã-nguồn-công-khai)
+8. [Cài đặt và Khởi chạy nhanh](#8-cài-đặt-và-khởi-chạy-nhanh)
+9. [Tái lập toàn bộ thực nghiệm và Kiểm thử](#9-tái-lập-toàn-bộ-thực-nghiệm-và-kiểm-thử)
+10. [Hạn chế còn lại và Công bố minh bạch](#10-hạn-chế-còn-lại-và-công-bố-minh-bạch)
+11. [Nguồn dữ liệu, Tài liệu tham khảo và Tác giả](#11-nguồn-dữ-liệu-tài-liệu-tham-khảo-và-tác-giả)
 
 ---
 
 ## 1. Tổng quan bài toán và hành trình kỹ thuật
+
+> **Lưu ý học thuật:** Đây là nguyên mẫu phân loại ảnh **tập đóng 10 lớp lá cà chua** phục vụ mục đích nghiên cứu học thuật và portfolio kỹ thuật AI. Dự án **chưa được kiểm chứng độc lập trên quy mô đồng ruộng thực tế**, **không** phải công cụ chẩn đoán bệnh học nông nghiệp chuyên nghiệp và **không** thay thế tư vấn của chuyên gia bảo vệ thực vật.
 
 Việc phân loại bệnh trên lá cà chua bằng thị giác máy tính đối mặt với nhiều thách thức thực nghiệm: độ mất cân bằng lớp cao (`14.36×`), nguy cơ rò rỉ dữ liệu nếu chia ngẫu nhiên các ảnh chụp cùng một lá vật lý hoặc ảnh trùng lặp, hiện tượng suy giảm tổng quát hóa ngoài phòng thí nghiệm (**Domain Shift** và **tự tin sai quá mức** trên ảnh web/thực địa), cùng nhu cầu giải thích trực quan vùng ảnh ảnh hưởng bằng Grad-CAM.
 
@@ -228,11 +276,3 @@ $env:PLANTCARE_MODEL_CHECKPOINT="models\reproductions\local_v2\mobilenet_v3_smal
 - **PlantDoc Dataset (`CC-BY-4.0`):** Singh, D., Jain, N., Jain, P., Kayal, P., Kumawat, S., & Batra, N. (2020). *PlantDoc: A Dataset for Visual Plant Disease Detection*. ACM India CoDS-COMAD 2020. DOI: `10.1145/3371158.3371196`. Kho mã nguồn: [pratikkayal/PlantDoc-Dataset](https://github.com/pratikkayal/PlantDoc-Dataset).
 - **Tài liệu triệu chứng tham khảo:** University of Minnesota Extension (*Tomato diseases and disorders*), Cornell University (*Vegetable MD Online — Tomato*), UF/IFAS Extension (*Tomato Leaf Diseases*).
 - **Tác giả:** Mai Thi Dung — GitHub: [@MaiThiDungITDT65](https://github.com/MaiThiDungITDT65) — Kho lưu trữ: [https://github.com/MaiThiDungITDT65/ai-plant-disease-detection](https://github.com/MaiThiDungITDT65/ai-plant-disease-detection) (Tháng 12/2026).
-
----
-
-## English Summary
-
-**PlantCare AI** is an end-to-end, leakage-aware deep learning portfolio prototype for classifying 10 tomato leaf categories (PyTorch CPU on AMD Ryzen 7 8845H, Python `3.12.10`). Starting from `18,160` PlantVillage RGB images (`18,146` clean after removing `14` exact duplicates, grouped into `8,035` split-isolated Union-Find components, `seed = 42`), two models were compared against a majority baseline (`29.49%` test accuracy): a `Custom CNN` (`160×160`, `391,466` params) achieved `96.73%` test accuracy / `0.9598` macro F1, while `MobileNetV3-Small V1` (`224×224`, `1,528,106` params, 2-stage ImageNet transfer learning) was selected strictly via validation macro F1 (`0.9699`) and reached `98.13%` test accuracy (`0.9768` macro F1, `0.0056` ECE) in the laboratory domain.
-
-When audited against real-world web photographs from **PlantDoc** (`746` raw -> `736` clean images across `720` unified groups; `534` Train / `134` Val / `68` held-out Test covering 8 ground-truth classes, missing `Target Spot` and with 0 Test `Spider Mites`), `V1` dropped to `30.88%` accuracy (`21/68`, `0.1693` macro F1 across 8 classes, `0.5639` ECE) despite `0` inference-pipeline bugs. Through balanced **50% PlantVillage / 50% PlantDoc** mixed-domain fine-tuning with explicit zoom-out multi-scale placement and foreground-preserving background diversification, **MobileNetV3-Small V2** passed validation acceptance criteria (`PV_Val Macro F1 = 0.9582 >= 0.94`, `PD_Val Macro F1 = 0.4407`) prior to test access. On frozen retrospective benchmarks, `V2` retained `96.73%` accuracy (`0.9562` macro F1, `99.96%` Top-3) on PlantVillage Test (`n=2,723`) while improving PlantDoc Test (`n=68`, unmasked 10-class output) to **`50.00%` accuracy** (`34/68`, `+19.12 pp`), **`0.4869` macro F1 (8 classes)**, **`76.47%` Top-3**, and **`0.2174` ECE**, with `8.90 ms` CPU classification latency (`21.22 ms` with genuine `backbone.features.12` Grad-CAM). The public repository excludes trained checkpoints and raw datasets (providing `--reproduction-mode` for isolated local reproduction, without claiming bit-exact checkpoint reproducibility), renders `29` aggregate plots, `7` aggregate-only screenshots, and passes `78` automated pytest tests. This prototype is strictly educational without independent field validation or a reliable OOD detector.
